@@ -1,0 +1,34 @@
+{
+  "provinceId": "quang-ngai",
+  "name": "Quảng Ngãi",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "quang-ngai-specialty-1",
+        "name": "Kẹo gương",
+        "description": "Đặc sản nổi tiếng của Quảng Ngãi.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-ngai-specialty-2",
+        "name": "Mạch nha Thi Phổ",
+        "description": "Đặc sản nổi tiếng của Quảng Ngãi.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-ngai-specialty-3",
+        "name": "Hành tím Lý Sơn",
+        "description": "Đặc sản nổi tiếng của Quảng Ngãi.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

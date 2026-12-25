@@ -1,0 +1,34 @@
+{
+  "provinceId": "an-giang",
+  "name": "An Giang",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "an-giang-specialty-1",
+        "name": "Mắm Châu Đốc",
+        "description": "Đặc sản nổi tiếng của An Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "an-giang-specialty-2",
+        "name": "Tung lò mò",
+        "description": "Đặc sản nổi tiếng của An Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "an-giang-specialty-3",
+        "name": "Bún cá",
+        "description": "Đặc sản nổi tiếng của An Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

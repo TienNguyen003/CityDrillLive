@@ -1,0 +1,34 @@
+{
+  "provinceId": "ha-giang",
+  "name": "Hà Giang",
+  "region": "Đông Bắc Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "ha-giang-specialty-1",
+        "name": "Mèn mén",
+        "description": "Đặc sản nổi tiếng của Hà Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ha-giang-specialty-2",
+        "name": "Cháo ấu tẩu",
+        "description": "Đặc sản nổi tiếng của Hà Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ha-giang-specialty-3",
+        "name": "Thắng dền",
+        "description": "Đặc sản nổi tiếng của Hà Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

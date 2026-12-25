@@ -1,0 +1,54 @@
+{
+  "gridWidth": 192,
+  "gridHeight": 108,
+  "maxBalls": 300,
+  "arenaShape": "rectangle",
+  "spawnMode": "tactical",
+  "minTeams": 2,
+  "maxTeams": 12,
+  "allowTeamSwitch": true,
+  "maxTeamSwitchPerMatch": 1,
+  "mockBotEventsPerSec": 6,
+  "targetMatchDurationSec": 300,
+  "ballKinds": {
+    "small": { "radius": 1.3, "speed": 8, "paintRadius": 2.0 },
+    "medium": { "radius": 2.0, "speed": 6, "paintRadius": 3.0 },
+    "large": { "radius": 2.8, "speed": 4.5, "paintRadius": 5.0 }
+  },
+  "paintIntervalMs": 120,
+  "strength": { "max": 3, "ballHit": 1, "bombHits": 3, "lightningHits": 4, "homeStrength": 3 },
+  "homeZonePct": 5,
+  "startBallsPerTeam": 4,
+  "startBallKind": "medium",
+  "likes": { "perBall": 10 },
+  "win": { "thresholdPct": 51, "holdSec": 10, "autoNextRoundSec": 10 },
+  "buff": {
+    "weakTeamPct": 5,
+    "weakTeamBallScale": 1.35,
+    "boostSpeedMultiplier": 2.2,
+    "boostSec": 6,
+    "maxBallsPerViewer": 40
+  },
+  "effects": { "bombRadius": 9, "lightningRadius": 7 },
+  "ballLabelMode": "auto",
+  "minBallSizeForLabel": "medium",
+  "maxViewerLabels": 8,
+  "showViewerLabelSeconds": 2,
+  "viewerTitles": [
+    { "minCells": 0, "name": "Tân binh" },
+    { "minCells": 1000, "name": "Chiến binh" },
+    { "minCells": 5000, "name": "Thống soái" },
+    { "minCells": 20000, "name": "Lãnh chúa" },
+    { "minCells": 100000, "name": "Hoàng đế" }
+  ],
+  "giftTiers": [
+    { "tier": 1, "minDiamonds": 1, "action": "ball", "ballKind": "small", "ballCount": 3, "label": "Quà nhỏ" },
+    { "tier": 2, "minDiamonds": 20, "action": "ball", "ballKind": "large", "ballCount": 1, "label": "Quà tầm trung" },
+    { "tier": 3, "minDiamonds": 100, "action": "bomb", "bombCount": 2, "label": "Quà lớn" },
+    { "tier": 4, "minDiamonds": 500, "action": "boost", "boostSec": 6, "label": "Quà cực lớn" }
+  ],
+  "giftOverrides": [
+    { "name": "Sư tử", "action": "lightning" },
+    { "name": "Ngân hà", "action": "clear" }
+  ]
+}

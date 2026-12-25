@@ -1,0 +1,38 @@
+{
+ "wiz_pyromancer": {
+  "directions": [
+   "down",
+   "left",
+   "right",
+   "up"
+  ],
+  "animations": {
+   "walk": {
+    "frames": 8,
+    "fps": 10,
+    "loop": true,
+    "frame_size": [
+     232,
+     332
+    ],
+    "ground_point_in_frame": [
+     116,
+     316
+    ]
+   },
+   "idle": {
+    "frames": 8,
+    "fps": 6,
+    "loop": true,
+    "frame_size": [
+     232,
+     332
+    ],
+    "ground_point_in_frame": [
+     116,
+     316
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "provinceId": "tuyen-quang",
+  "name": "Tuyên Quang",
+  "region": "Đông Bắc Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "tuyen-quang-specialty-1",
+        "name": "Cam sành Hàm Yên",
+        "description": "Đặc sản nổi tiếng của Tuyên Quang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "tuyen-quang-specialty-2",
+        "name": "Thịt trâu gác bếp",
+        "description": "Đặc sản nổi tiếng của Tuyên Quang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "tuyen-quang-specialty-3",
+        "name": "Bánh gai",
+        "description": "Đặc sản nổi tiếng của Tuyên Quang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

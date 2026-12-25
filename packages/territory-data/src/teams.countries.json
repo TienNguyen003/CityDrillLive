@@ -1,0 +1,685 @@
+{
+  "description": "40 đội quốc gia cho chế độ QUỐC GIA. Cờ lấy từ FlagCDN (ảnh cờ phạm vi công cộng); khi thiếu ảnh, giao diện tự vẽ huy hiệu màu kèm mã ISO.",
+  "teams": [
+    {
+      "id": "viet-nam",
+      "code": "VN",
+      "name": "Việt Nam",
+      "nameEn": "Vietnam",
+      "iso2": "vn",
+      "color": "#da251d",
+      "secondaryColor": "#fcd34d",
+      "aliases": [
+        "Việt Nam",
+        "Viet Nam",
+        "VN",
+        "VNM"
+      ],
+      "flag": "https://flagcdn.com/w160/vn.png"
+    },
+    {
+      "id": "han-quoc",
+      "code": "KR",
+      "name": "Hàn Quốc",
+      "nameEn": "South Korea",
+      "iso2": "kr",
+      "color": "#2563eb",
+      "secondaryColor": "#ef4444",
+      "aliases": [
+        "Hàn Quốc",
+        "Han Quoc",
+        "Hàn",
+        "Korea",
+        "South Korea",
+        "KR",
+        "KOR"
+      ],
+      "flag": "https://flagcdn.com/w160/kr.png"
+    },
+    {
+      "id": "nhat-ban",
+      "code": "JP",
+      "name": "Nhật Bản",
+      "nameEn": "Japan",
+      "iso2": "jp",
+      "color": "#ef4444",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Nhật Bản",
+        "Nhat Ban",
+        "Nhật",
+        "Japan",
+        "JP",
+        "JPN"
+      ],
+      "flag": "https://flagcdn.com/w160/jp.png"
+    },
+    {
+      "id": "trung-quoc",
+      "code": "CN",
+      "name": "Trung Quốc",
+      "nameEn": "China",
+      "iso2": "cn",
+      "color": "#dc2626",
+      "secondaryColor": "#facc15",
+      "aliases": [
+        "Trung Quốc",
+        "Trung Quoc",
+        "China",
+        "CN",
+        "CHN"
+      ],
+      "flag": "https://flagcdn.com/w160/cn.png"
+    },
+    {
+      "id": "hoa-ky",
+      "code": "US",
+      "name": "Hoa Kỳ",
+      "nameEn": "United States",
+      "iso2": "us",
+      "color": "#3b82f6",
+      "secondaryColor": "#ef4444",
+      "aliases": [
+        "Hoa Kỳ",
+        "Hoa Ky",
+        "Mỹ",
+        "My",
+        "Mỹ Quốc",
+        "USA",
+        "US",
+        "United States"
+      ],
+      "flag": "https://flagcdn.com/w160/us.png"
+    },
+    {
+      "id": "nga",
+      "code": "RU",
+      "name": "Nga",
+      "nameEn": "Russia",
+      "iso2": "ru",
+      "color": "#1d4ed8",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Nga",
+        "Russia",
+        "RU",
+        "RUS",
+        "Liên bang Nga"
+      ],
+      "flag": "https://flagcdn.com/w160/ru.png"
+    },
+    {
+      "id": "phap",
+      "code": "FR",
+      "name": "Pháp",
+      "nameEn": "France",
+      "iso2": "fr",
+      "color": "#2563eb",
+      "secondaryColor": "#ef4444",
+      "aliases": [
+        "Pháp",
+        "Phap",
+        "France",
+        "FR",
+        "FRA"
+      ],
+      "flag": "https://flagcdn.com/w160/fr.png"
+    },
+    {
+      "id": "duc",
+      "code": "DE",
+      "name": "Đức",
+      "nameEn": "Germany",
+      "iso2": "de",
+      "color": "#f59e0b",
+      "secondaryColor": "#111827",
+      "aliases": [
+        "Đức",
+        "Duc",
+        "Germany",
+        "DE",
+        "DEU"
+      ],
+      "flag": "https://flagcdn.com/w160/de.png"
+    },
+    {
+      "id": "anh",
+      "code": "GB",
+      "name": "Vương quốc Anh",
+      "nameEn": "United Kingdom",
+      "iso2": "gb",
+      "color": "#e11d48",
+      "secondaryColor": "#1e3a8a",
+      "aliases": [
+        "Anh",
+        "Vương quốc Anh",
+        "UK",
+        "GB",
+        "England",
+        "United Kingdom"
+      ],
+      "flag": "https://flagcdn.com/w160/gb.png"
+    },
+    {
+      "id": "y",
+      "code": "IT",
+      "name": "Ý",
+      "nameEn": "Italy",
+      "iso2": "it",
+      "color": "#22c55e",
+      "secondaryColor": "#ef4444",
+      "aliases": [
+        "Ý",
+        "Italy",
+        "IT",
+        "ITA"
+      ],
+      "flag": "https://flagcdn.com/w160/it.png"
+    },
+    {
+      "id": "tay-ban-nha",
+      "code": "ES",
+      "name": "Tây Ban Nha",
+      "nameEn": "Spain",
+      "iso2": "es",
+      "color": "#eab308",
+      "secondaryColor": "#dc2626",
+      "aliases": [
+        "Tây Ban Nha",
+        "Tay Ban Nha",
+        "Spain",
+        "ES",
+        "ESP"
+      ],
+      "flag": "https://flagcdn.com/w160/es.png"
+    },
+    {
+      "id": "ha-lan",
+      "code": "NL",
+      "name": "Hà Lan",
+      "nameEn": "Netherlands",
+      "iso2": "nl",
+      "color": "#f97316",
+      "secondaryColor": "#1e40af",
+      "aliases": [
+        "Hà Lan",
+        "Ha Lan",
+        "Holland",
+        "Netherlands",
+        "NL",
+        "NLD"
+      ],
+      "flag": "https://flagcdn.com/w160/nl.png"
+    },
+    {
+      "id": "thuy-dien",
+      "code": "SE",
+      "name": "Thuỵ Điển",
+      "nameEn": "Sweden",
+      "iso2": "se",
+      "color": "#0ea5e9",
+      "secondaryColor": "#facc15",
+      "aliases": [
+        "Thuỵ Điển",
+        "Thụy Điển",
+        "Thuy Dien",
+        "Sweden",
+        "SE",
+        "SWE"
+      ],
+      "flag": "https://flagcdn.com/w160/se.png"
+    },
+    {
+      "id": "na-uy",
+      "code": "NO",
+      "name": "Na Uy",
+      "nameEn": "Norway",
+      "iso2": "no",
+      "color": "#dc2626",
+      "secondaryColor": "#1e3a8a",
+      "aliases": [
+        "Na Uy",
+        "Norway",
+        "NO",
+        "NOR"
+      ],
+      "flag": "https://flagcdn.com/w160/no.png"
+    },
+    {
+      "id": "dan-mach",
+      "code": "DK",
+      "name": "Đan Mạch",
+      "nameEn": "Denmark",
+      "iso2": "dk",
+      "color": "#e11d48",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Đan Mạch",
+        "Dan Mach",
+        "Denmark",
+        "DK",
+        "DNK"
+      ],
+      "flag": "https://flagcdn.com/w160/dk.png"
+    },
+    {
+      "id": "ba-lan",
+      "code": "PL",
+      "name": "Ba Lan",
+      "nameEn": "Poland",
+      "iso2": "pl",
+      "color": "#f43f5e",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Ba Lan",
+        "Poland",
+        "PL",
+        "POL"
+      ],
+      "flag": "https://flagcdn.com/w160/pl.png"
+    },
+    {
+      "id": "ukraina",
+      "code": "UA",
+      "name": "Ukraina",
+      "nameEn": "Ukraine",
+      "iso2": "ua",
+      "color": "#2563eb",
+      "secondaryColor": "#facc15",
+      "aliases": [
+        "Ukraina",
+        "Ukraine",
+        "UA",
+        "UKR"
+      ],
+      "flag": "https://flagcdn.com/w160/ua.png"
+    },
+    {
+      "id": "tho-nhi-ky",
+      "code": "TR",
+      "name": "Thổ Nhĩ Kỳ",
+      "nameEn": "Turkey",
+      "iso2": "tr",
+      "color": "#dc2626",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Thổ Nhĩ Kỳ",
+        "Tho Nhi Ky",
+        "Turkey",
+        "Türkiye",
+        "TR",
+        "TUR"
+      ],
+      "flag": "https://flagcdn.com/w160/tr.png"
+    },
+    {
+      "id": "an-do",
+      "code": "IN",
+      "name": "Ấn Độ",
+      "nameEn": "India",
+      "iso2": "in",
+      "color": "#f97316",
+      "secondaryColor": "#16a34a",
+      "aliases": [
+        "Ấn Độ",
+        "An Do",
+        "India",
+        "IN",
+        "IND"
+      ],
+      "flag": "https://flagcdn.com/w160/in.png"
+    },
+    {
+      "id": "indonesia",
+      "code": "ID",
+      "name": "Indonesia",
+      "nameEn": "Indonesia",
+      "iso2": "id",
+      "color": "#ef4444",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Indonesia",
+        "Nam Dương",
+        "ID",
+        "IDN"
+      ],
+      "flag": "https://flagcdn.com/w160/id.png"
+    },
+    {
+      "id": "thai-lan",
+      "code": "TH",
+      "name": "Thái Lan",
+      "nameEn": "Thailand",
+      "iso2": "th",
+      "color": "#2563eb",
+      "secondaryColor": "#e11d48",
+      "aliases": [
+        "Thái Lan",
+        "Thai Lan",
+        "Thái",
+        "Thailand",
+        "TH",
+        "THA"
+      ],
+      "flag": "https://flagcdn.com/w160/th.png"
+    },
+    {
+      "id": "philippines",
+      "code": "PH",
+      "name": "Philippines",
+      "nameEn": "Philippines",
+      "iso2": "ph",
+      "color": "#3b82f6",
+      "secondaryColor": "#dc2626",
+      "aliases": [
+        "Philippines",
+        "Phi-líp-pin",
+        "PH",
+        "PHL"
+      ],
+      "flag": "https://flagcdn.com/w160/ph.png"
+    },
+    {
+      "id": "malaysia",
+      "code": "MY",
+      "name": "Malaysia",
+      "nameEn": "Malaysia",
+      "iso2": "my",
+      "color": "#f59e0b",
+      "secondaryColor": "#1e40af",
+      "aliases": [
+        "Malaysia",
+        "Mã Lai",
+        "Ma Lai",
+        "MY",
+        "MYS"
+      ],
+      "flag": "https://flagcdn.com/w160/my.png"
+    },
+    {
+      "id": "singapore",
+      "code": "SG",
+      "name": "Singapore",
+      "nameEn": "Singapore",
+      "iso2": "sg",
+      "color": "#ef4444",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Singapore",
+        "Xin-ga-po",
+        "Sing",
+        "SG",
+        "SGP"
+      ],
+      "flag": "https://flagcdn.com/w160/sg.png"
+    },
+    {
+      "id": "campuchia",
+      "code": "KH",
+      "name": "Campuchia",
+      "nameEn": "Cambodia",
+      "iso2": "kh",
+      "color": "#1e3a8a",
+      "secondaryColor": "#e11d48",
+      "aliases": [
+        "Campuchia",
+        "Cambodia",
+        "Cam Bốt",
+        "KH",
+        "KHM"
+      ],
+      "flag": "https://flagcdn.com/w160/kh.png"
+    },
+    {
+      "id": "lao",
+      "code": "LA",
+      "name": "Lào",
+      "nameEn": "Laos",
+      "iso2": "la",
+      "color": "#dc2626",
+      "secondaryColor": "#1e3a8a",
+      "aliases": [
+        "Lào",
+        "Lao",
+        "Laos",
+        "LA",
+        "LAO"
+      ],
+      "flag": "https://flagcdn.com/w160/la.png"
+    },
+    {
+      "id": "myanmar",
+      "code": "MM",
+      "name": "Myanmar",
+      "nameEn": "Myanmar",
+      "iso2": "mm",
+      "color": "#facc15",
+      "secondaryColor": "#16a34a",
+      "aliases": [
+        "Myanmar",
+        "Miến Điện",
+        "Mien Dien",
+        "Burma",
+        "MM",
+        "MMR"
+      ],
+      "flag": "https://flagcdn.com/w160/mm.png"
+    },
+    {
+      "id": "uc",
+      "code": "AU",
+      "name": "Úc",
+      "nameEn": "Australia",
+      "iso2": "au",
+      "color": "#15803d",
+      "secondaryColor": "#facc15",
+      "aliases": [
+        "Úc",
+        "Australia",
+        "AU",
+        "AUS"
+      ],
+      "flag": "https://flagcdn.com/w160/au.png"
+    },
+    {
+      "id": "new-zealand",
+      "code": "NZ",
+      "name": "New Zealand",
+      "nameEn": "New Zealand",
+      "iso2": "nz",
+      "color": "#0f766e",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "New Zealand",
+        "Tân Tây Lan",
+        "NZ",
+        "NZL"
+      ],
+      "flag": "https://flagcdn.com/w160/nz.png"
+    },
+    {
+      "id": "canada",
+      "code": "CA",
+      "name": "Canada",
+      "nameEn": "Canada",
+      "iso2": "ca",
+      "color": "#ef4444",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Canada",
+        "Gia Nã Đại",
+        "CA",
+        "CAN"
+      ],
+      "flag": "https://flagcdn.com/w160/ca.png"
+    },
+    {
+      "id": "mexico",
+      "code": "MX",
+      "name": "Mexico",
+      "nameEn": "Mexico",
+      "iso2": "mx",
+      "color": "#16a34a",
+      "secondaryColor": "#dc2626",
+      "aliases": [
+        "Mexico",
+        "Mê-hi-cô",
+        "MX",
+        "MEX"
+      ],
+      "flag": "https://flagcdn.com/w160/mx.png"
+    },
+    {
+      "id": "brazil",
+      "code": "BR",
+      "name": "Brazil",
+      "nameEn": "Brazil",
+      "iso2": "br",
+      "color": "#22c55e",
+      "secondaryColor": "#facc15",
+      "aliases": [
+        "Brazil",
+        "Brasil",
+        "BR",
+        "BRA"
+      ],
+      "flag": "https://flagcdn.com/w160/br.png"
+    },
+    {
+      "id": "argentina",
+      "code": "AR",
+      "name": "Argentina",
+      "nameEn": "Argentina",
+      "iso2": "ar",
+      "color": "#38bdf8",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Argentina",
+        "Ác-hen-ti-na",
+        "AR",
+        "ARG"
+      ],
+      "flag": "https://flagcdn.com/w160/ar.png"
+    },
+    {
+      "id": "ai-cap",
+      "code": "EG",
+      "name": "Ai Cập",
+      "nameEn": "Egypt",
+      "iso2": "eg",
+      "color": "#eab308",
+      "secondaryColor": "#111827",
+      "aliases": [
+        "Ai Cập",
+        "Ai Cap",
+        "Egypt",
+        "EG",
+        "EGY"
+      ],
+      "flag": "https://flagcdn.com/w160/eg.png"
+    },
+    {
+      "id": "nam-phi",
+      "code": "ZA",
+      "name": "Nam Phi",
+      "nameEn": "South Africa",
+      "iso2": "za",
+      "color": "#0d9488",
+      "secondaryColor": "#facc15",
+      "aliases": [
+        "Nam Phi",
+        "South Africa",
+        "ZA",
+        "ZAF"
+      ],
+      "flag": "https://flagcdn.com/w160/za.png"
+    },
+    {
+      "id": "a-rap-xe-ut",
+      "code": "SA",
+      "name": "Ả Rập Xê Út",
+      "nameEn": "Saudi Arabia",
+      "iso2": "sa",
+      "color": "#15803d",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Ả Rập Xê Út",
+        "A Rap Xe Ut",
+        "Saudi",
+        "Saudi Arabia",
+        "SA",
+        "SAU"
+      ],
+      "flag": "https://flagcdn.com/w160/sa.png"
+    },
+    {
+      "id": "uae",
+      "code": "AE",
+      "name": "Các Tiểu vương quốc Ả Rập Thống nhất",
+      "nameEn": "United Arab Emirates",
+      "iso2": "ae",
+      "color": "#ca8a04",
+      "secondaryColor": "#16a34a",
+      "aliases": [
+        "UAE",
+        "Các Tiểu vương quốc Ả Rập Thống nhất",
+        "Emirates",
+        "AE",
+        "ARE"
+      ],
+      "flag": "https://flagcdn.com/w160/ae.png"
+    },
+    {
+      "id": "hy-lap",
+      "code": "GR",
+      "name": "Hy Lạp",
+      "nameEn": "Greece",
+      "iso2": "gr",
+      "color": "#0ea5e9",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Hy Lạp",
+        "Hy Lap",
+        "Greece",
+        "GR",
+        "GRC"
+      ],
+      "flag": "https://flagcdn.com/w160/gr.png"
+    },
+    {
+      "id": "bo-dao-nha",
+      "code": "PT",
+      "name": "Bồ Đào Nha",
+      "nameEn": "Portugal",
+      "iso2": "pt",
+      "color": "#16a34a",
+      "secondaryColor": "#dc2626",
+      "aliases": [
+        "Bồ Đào Nha",
+        "Bo Dao Nha",
+        "Portugal",
+        "PT",
+        "PRT"
+      ],
+      "flag": "https://flagcdn.com/w160/pt.png"
+    },
+    {
+      "id": "thuy-si",
+      "code": "CH",
+      "name": "Thuỵ Sĩ",
+      "nameEn": "Switzerland",
+      "iso2": "ch",
+      "color": "#dc2626",
+      "secondaryColor": "#f8fafc",
+      "aliases": [
+        "Thuỵ Sĩ",
+        "Thụy Sĩ",
+        "Thuy Si",
+        "Switzerland",
+        "CH",
+        "CHE"
+      ],
+      "flag": "https://flagcdn.com/w160/ch.png"
+    }
+  ]
+}

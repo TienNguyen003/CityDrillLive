@@ -1,0 +1,34 @@
+{
+  "provinceId": "ca-mau",
+  "name": "Cà Mau",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "ca-mau-specialty-1",
+        "name": "Cua Cà Mau",
+        "description": "Đặc sản nổi tiếng của Cà Mau.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ca-mau-specialty-2",
+        "name": "Tôm khô",
+        "description": "Đặc sản nổi tiếng của Cà Mau.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ca-mau-specialty-3",
+        "name": "Mắm ba khía",
+        "description": "Đặc sản nổi tiếng của Cà Mau.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

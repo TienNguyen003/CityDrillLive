@@ -1,0 +1,34 @@
+{
+  "provinceId": "binh-dinh",
+  "name": "Bình Định",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "binh-dinh-specialty-1",
+        "name": "Bánh xèo tôm nhảy",
+        "description": "Đặc sản nổi tiếng của Bình Định.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-dinh-specialty-2",
+        "name": "Bánh ít lá gai",
+        "description": "Đặc sản nổi tiếng của Bình Định.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-dinh-specialty-3",
+        "name": "Chả ram tôm đất",
+        "description": "Đặc sản nổi tiếng của Bình Định.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

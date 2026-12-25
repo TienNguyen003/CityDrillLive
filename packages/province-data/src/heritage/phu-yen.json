@@ -1,0 +1,34 @@
+{
+  "provinceId": "phu-yen",
+  "name": "Phú Yên",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "phu-yen-specialty-1",
+        "name": "Cá ngừ đại dương",
+        "description": "Đặc sản nổi tiếng của Phú Yên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "phu-yen-specialty-2",
+        "name": "Bánh canh chả cá",
+        "description": "Đặc sản nổi tiếng của Phú Yên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "phu-yen-specialty-3",
+        "name": "Sò huyết Ô Loan",
+        "description": "Đặc sản nổi tiếng của Phú Yên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

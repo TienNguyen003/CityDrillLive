@@ -1,0 +1,34 @@
+{
+  "provinceId": "da-nang",
+  "name": "Đà Nẵng",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "da-nang-specialty-1",
+        "name": "Mì Quảng",
+        "description": "Đặc sản nổi tiếng của Đà Nẵng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "da-nang-specialty-2",
+        "name": "Bánh xèo",
+        "description": "Đặc sản nổi tiếng của Đà Nẵng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "da-nang-specialty-3",
+        "name": "Cá nục cuốn bánh tráng",
+        "description": "Đặc sản nổi tiếng của Đà Nẵng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

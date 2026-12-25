@@ -1,0 +1,34 @@
+{
+  "provinceId": "quang-tri",
+  "name": "Quảng Trị",
+  "region": "Bắc Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "quang-tri-specialty-1",
+        "name": "Bún hến Mai Xá",
+        "description": "Đặc sản nổi tiếng của Quảng Trị.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-tri-specialty-2",
+        "name": "Cháo bột",
+        "description": "Đặc sản nổi tiếng của Quảng Trị.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-tri-specialty-3",
+        "name": "Khoai lang",
+        "description": "Đặc sản nổi tiếng của Quảng Trị.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

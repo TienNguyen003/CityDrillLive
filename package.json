@@ -1,0 +1,28 @@
+{
+  "name": "vietnam-live-games",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VIETNAM LIVE GAMES - nền tảng game livestream tương tác (Vietnam Battle & Deep Drill)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run build:packages && concurrently -k -n bridge,server,web -c yellow,cyan,magenta \"npm:bridge:tiktok\" \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:game": "npm run build:packages && concurrently -k -n server,web -c cyan,magenta \"npm:dev:server\" \"npm:dev:web\"",
+    "bridge:tiktok": "npm run start -w @vlg/tiktok-bridge",
+    "dev:server": "npm run dev -w @vlg/server",
+    "dev:web": "npm run dev -w @vlg/web",
+    "build:packages": "npm run build -w @vlg/shared && npm run build -w @vlg/province-data && npm run build -w @vlg/territory-data",
+    "build": "npm run build:packages && npm run build -w @vlg/server && npm run build -w @vlg/web",
+    "start": "npm run start -w @vlg/server",
+    "db:migrate": "npm run db:migrate -w @vlg/server",
+    "db:seed": "npm run db:seed -w @vlg/server",
+    "test": "npm run test -w @vlg/server",
+    "typecheck": "npm run typecheck -w @vlg/server && npm run typecheck -w @vlg/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

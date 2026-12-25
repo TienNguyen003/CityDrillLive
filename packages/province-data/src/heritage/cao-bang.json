@@ -1,0 +1,34 @@
+{
+  "provinceId": "cao-bang",
+  "name": "Cao Bằng",
+  "region": "Đông Bắc Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "cao-bang-specialty-1",
+        "name": "Bánh cuốn Cao Bằng",
+        "description": "Đặc sản nổi tiếng của Cao Bằng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "cao-bang-specialty-2",
+        "name": "Hạt dẻ Trùng Khánh",
+        "description": "Đặc sản nổi tiếng của Cao Bằng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "cao-bang-specialty-3",
+        "name": "Thạch đen",
+        "description": "Đặc sản nổi tiếng của Cao Bằng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

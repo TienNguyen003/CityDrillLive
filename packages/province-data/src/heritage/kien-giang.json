@@ -1,0 +1,34 @@
+{
+  "provinceId": "kien-giang",
+  "name": "Kiên Giang",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "kien-giang-specialty-1",
+        "name": "Bún quậy",
+        "description": "Đặc sản nổi tiếng của Kiên Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "kien-giang-specialty-2",
+        "name": "Nước mắm Phú Quốc",
+        "description": "Đặc sản nổi tiếng của Kiên Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "kien-giang-specialty-3",
+        "name": "Tiêu Phú Quốc",
+        "description": "Đặc sản nổi tiếng của Kiên Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

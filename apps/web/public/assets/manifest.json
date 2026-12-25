@@ -1,0 +1,13 @@
+{
+  "version": "1.1.0",
+  "note": "V1.1 uses Canvas-drawn placeholders. Add real licensed assets here when available.",
+  "tiles": {},
+  "houses": {},
+  "characters": {},
+  "npcs": {},
+  "buildings": {},
+  "effects": {
+    "dragon": ["effects/dragon/dragon_green.png", "effects/dragon/fire_dragon.png"]
+  },
+  "ui": {}
+}

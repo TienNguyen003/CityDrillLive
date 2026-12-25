@@ -1,0 +1,22 @@
+services:
+  app:
+    build: .
+    container_name: vietnam-live-games
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-4000}:4000"
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      SESSION_SECRET: ${SESSION_SECRET:?Hãy đặt SESSION_SECRET trong .env}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Hãy đặt ADMIN_PASSWORD trong .env}
+      OVERLAY_TOKEN: ${OVERLAY_TOKEN:-}
+      LIVESTREAM_MODE: ${LIVESTREAM_MODE:-demo}
+      LIVESTREAM_BRIDGE_URL: ${LIVESTREAM_BRIDGE_URL:-}
+      LIVESTREAM_BRIDGE_SECRET: ${LIVESTREAM_BRIDGE_SECRET:-}
+    volumes:
+      - vlg-data:/app/apps/server/data
+
+volumes:
+  vlg-data:

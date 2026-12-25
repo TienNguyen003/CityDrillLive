@@ -1,0 +1,138 @@
+{
+  "provinceId": "ha-noi",
+  "name": "Hà Nội",
+  "region": "Đồng bằng sông Hồng",
+  "logo": null,
+  "heritage": {
+    "relic": [
+      {
+        "id": "hn-van-mieu",
+        "name": "Văn Miếu - Quốc Tử Giám",
+        "description": "Trường đại học đầu tiên của Việt Nam, biểu tượng Nho học nghìn năm.",
+        "image": "/media/provinces/ha-noi/landmark-1.jpg",
+        "credit": "Chuhai07",
+        "license": "CC0"
+      },
+      {
+        "id": "hn-ho-guom",
+        "name": "Hồ Gươm & Tháp Bút",
+        "description": "Trái tim của thủ đô, gắn với truyền thuyết trả gươm thần.",
+        "image": "/media/provinces/ha-noi/landmark-0.jpg",
+        "credit": "Phan Minh Tuấn",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "id": "hn-hoang-thanh",
+        "name": "Hoàng thành Thăng Long",
+        "description": "Kinh đô nghìn năm với di chỉ khảo cổ được UNESCO công nhận.",
+        "image": "/media/provinces/ha-noi/landmark-2.jpg",
+        "credit": "Phan Minh Tuấn",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "food": [
+      {
+        "id": "hn-pho",
+        "name": "Phở Hà Nội",
+        "description": "Nước dùng trong, bánh phở mềm, hương hồi quế đặc trưng.",
+        "image": "/media/provinces/ha-noi/food-2.jpg",
+        "credit": "Gary Stevens",
+        "license": "CC BY 2.0"
+      },
+      {
+        "id": "hn-bun-cha",
+        "name": "Bún chả",
+        "description": "Thịt nướng than hoa, nước mắm chua ngọt, ăn cùng bún và rau sống.",
+        "image": "/media/provinces/ha-noi/food-3.jpg",
+        "credit": "Phương Huy",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "id": "hn-com",
+        "name": "Cốm làng Vòng",
+        "description": "Hạt lúa nếp non rang thơm, gói trong lá sen.",
+        "image": "/media/provinces/ha-noi/food-2-1.jpg",
+        "credit": "D.Thiên",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "festival": [
+      {
+        "id": "hn-hoi-giong",
+        "name": "Hội Gióng",
+        "description": "Tái hiện truyền thuyết Thánh Gióng đánh giặc, di sản phi vật thể UNESCO.",
+        "image": "/media/provinces/ha-noi/festival-0.jpg",
+        "credit": "Hoangvantoanajc",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "id": "hn-chua-huong",
+        "name": "Hội chùa Hương",
+        "description": "Lễ hội xuân kéo dài ba tháng, nổi tiếng với thuyền rồng trên suối Yến.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hn-den-ngoc-son",
+        "name": "Lễ hội đền Ngọc Sơn",
+        "description": "Nghi lễ cầu an bên hồ Hoàn Kiếm, gắn với tín ngưỡng thờ Trần Hưng Đạo.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ],
+    "culture": [
+      {
+        "id": "hn-ca-tru",
+        "name": "Ca trù",
+        "description": "Lối hát thính phòng cổ truyền với phách, đàn đáy và trống chầu.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hn-roi-nuoc",
+        "name": "Múa rối nước",
+        "description": "Nghệ thuật sân khấu trên mặt nước, ra đời từ vùng đồng bằng châu thổ.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hn-tranh-hang-trong",
+        "name": "Tranh Hàng Trống",
+        "description": "Tranh dân gian in mộc bản rồi tô màu tay, nét tinh tế của phố cổ.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ],
+    "specialty": [
+      {
+        "id": "hn-banh-cuon",
+        "name": "Bánh cuốn Thanh Trì",
+        "description": "Bánh tráng mỏng tang, nhân thịt mộc nhĩ, chan nước mắm ấm.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hn-dao-nhat-tan",
+        "name": "Đào Nhật Tân",
+        "description": "Giống đào cảnh nổi tiếng đất Hà thành, sắc hồng đón Tết.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hn-bat-trang",
+        "name": "Gốm Bát Tràng",
+        "description": "Men lam cổ truyền của làng gốm bên bờ sông Hồng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

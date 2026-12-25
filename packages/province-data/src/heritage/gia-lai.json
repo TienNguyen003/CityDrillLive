@@ -1,0 +1,34 @@
+{
+  "provinceId": "gia-lai",
+  "name": "Gia Lai",
+  "region": "Tây Nguyên",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "gia-lai-specialty-1",
+        "name": "Phở khô Gia Lai",
+        "description": "Đặc sản nổi tiếng của Gia Lai.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "gia-lai-specialty-2",
+        "name": "Bò một nắng",
+        "description": "Đặc sản nổi tiếng của Gia Lai.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "gia-lai-specialty-3",
+        "name": "Cà phê Pleiku",
+        "description": "Đặc sản nổi tiếng của Gia Lai.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

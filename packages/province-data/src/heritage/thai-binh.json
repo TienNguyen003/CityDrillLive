@@ -1,0 +1,34 @@
+{
+  "provinceId": "thai-binh",
+  "name": "Thái Bình",
+  "region": "Đồng bằng sông Hồng",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "thai-binh-specialty-1",
+        "name": "Bánh cáy",
+        "description": "Đặc sản nổi tiếng của Thái Bình.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "thai-binh-specialty-2",
+        "name": "Canh cá Quỳnh Côi",
+        "description": "Đặc sản nổi tiếng của Thái Bình.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "thai-binh-specialty-3",
+        "name": "Gạo tám thơm",
+        "description": "Đặc sản nổi tiếng của Thái Bình.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+# Detective Case Answer Key (Seed)
+
+> Tài liệu nội bộ để test/QA. Không dùng cho public/client.
+> Sinh từ `apps/server/src/services/detective/seedCases.ts` (sau `applyTestV2`).
+
+## CASE-001 — Căn phòng khóa kín
+
+- **Case ID**: case-001
+- **Thủ phạm**: Ngô Văn Khôi (s3)
+- **Động cơ**: Trong gần hai năm, Khôi nâng giá hóa đơn mua cổ vật và chuyển phần chênh lệch (khoảng 300 triệu đồng trong những khoản bị phát hiện) cho Trương Minh Hải, một người môi giới đồ cổ. Ông Đức phát hiện sai lệch giá hóa đơn gốm men ngọc, đã ghi sẵn ý định báo công an vào sáng 15/11 và định đổi mã két sắt, nơi lưu hồ sơ gốc có thể chứng minh toàn bộ việc làm giả hóa đơn. Khôi chỉ còn một đêm để ngăn ông Đức nói ra và để giữ quyền tiếp cận két bằng mã cũ.
+- **Cách thức**: Khôi bưng khay trà do bà Hà pha vào phòng lúc 20:55 và cho thuốc an thần vào trà trong lúc nói chuyện về khoản 300 triệu. Khi ông Đức bắt đầu buồn ngủ, Khôi lấy chiếc khăn tắm trắng từ tủ khăn tầng 2 (trước đó đã mang theo hoặc lấy khi lên cầu thang), thấm ướt và bịt kín khe hở dưới cửa từ phía trong, đồng thời chỉnh lò gas và bình gas mini cho cháy liên tục. Anh để lại chiếc cặp tài liệu trong phòng làm lý do quay lại sáng hôm sau, rời đi lúc 21:28 và khóa cửa từ bên ngoài bằng chìa dự phòng, để lại vết xước nhỏ ở mép ổ khóa. Căn phòng trở thành buồng kín khóa trái, trong khi ông Đức không thể tự đứng dậy vì thuốc, và chết vì ngạt khí CO khoảng 22:15. Sáng hôm sau, nếu không ai kiểm tra kỹ, vụ việc sẽ bị coi là tai nạn do lò gas, còn Khôi có thể quay lại lấy cặp và truy cập két bằng mã cũ.
+- **Tóm tắt**: Khôi lợi dụng quyền tiếp cận, hiểu biết về cấu trúc căn phòng và niềm tin của ông Đức để biến một vụ giết người thành tai nạn ngạt khí trong phòng khóa kín. Kế hoạch gần như hoàn hảo, trừ ba điểm: chiếc cặp bị bỏ lại không có lý do trong nhật ký, vết xước nhỏ ở ổ khóa không khớp với dụng cụ thợ khóa, và tin nhắn bị xóa nhưng đã được phục hồi.
+- **Verdict rules**: culprit=`s3`, accepted=`s3`, minEvidence=4, requiredEvidence=`e1, e3, e4, e5, e10`
+- **Motive keywords**: biển thủ | 300 | két | tiền | đổi mã | tham ô | hóa đơn | nâng giá | sổ sách
+- **Method keywords**: gas | khí | ngạt | bịt khe | khóa từ ngoài | chìa dự phòng | dựng hiện trường | thuốc an thần | thuốc ngủ | pha vào trà | khăn ướt
+- **Mâu thuẫn chính**:
+  - Khôi nói rời lúc 21:30 theo yêu cầu của ông Đức nhưng để cặp tài liệu trong phòng, trong khi nhật ký của ông Đức không hề ghi yêu cầu đó.
+  - Khôi khẳng định ông Đức 'sẽ tự khóa cửa' nhưng pháp y xác định ông đang mất ý thức vì thuốc an thần vào lúc Khôi rời đi, và núm vặn mặt trong chỉ có vân tay nạn nhân từ trước đó.
+  - Tin nhắn phục hồi cho thấy Khôi biết rõ cách vượt khóa trái bằng chìa dự phòng và bàn bạc việc đó với một người ngoài gia đình.
+  - Khôi khai 'M.H' là Mai Anh, nhưng số điện thoại đăng ký tên Trương Minh Hải, và Mai Anh phủ nhận hoàn toàn.
+  - Vết xước ở ổ khóa chứng minh có tác động từ bên ngoài, không phải do thợ khóa.
+  - Khôi là người duy nhất chạm vào khay trà sau khi bà Hà pha xong và trước khi ông Đức uống.
+- **Giải thích chứng cứ**:
+  - `e1`: Nguồn khí gây ngạt trong phòng kín.
+  - `e2`: Thuốc an thần trong trà làm ông Đức mất khả năng phản ứng khi khí CO tích tụ, giải thích vì sao không có dấu hiệu vật lộn hay cố thoát ra.
+  - `e3`: Khăn ướt bịt khe cửa để giữ khí độc bên trong.
+  - `e4`: Dấu hiệu khóa cửa bị tác động từ bên ngoài bằng chìa.
+  - `e5`: Động cơ cấp bách: két sắp đổi mã, hồ sơ trong két có thể vạch trần Khôi, và mã cũ vẫn còn dùng được vì ông Đức chưa kịp đổi.
+  - `e7`: Chiếc cặp bỏ lại là cái cớ để Khôi quay lại căn phòng vào sáng hôm sau mà không bị nghi ngờ.
+  - `e10`: Bằng chứng liên hệ trực tiếp đến kế hoạch vượt khóa trái.
+- **Timeline**: Khôi nhắn tin với M.H lúc 20:12, vào phòng lúc 20:55 để đưa trà có thuốc và chuẩn bị hiện trường, rời đi lúc 21:28 và khóa cửa từ ngoài để tạo alibi. Ông Đức mất ý thức khoảng 21:45 và chết vì ngạt khí khoảng 22:15. Huy gõ cửa lúc 22:10 và Mai Anh thử tay nắm lúc 22:35 đều chỉ thấy cửa khóa, vô tình củng cố vẻ ngoài 'khóa kín từ bên trong'. Khôi dự định quay lại vào sáng hôm sau để lấy cặp và hồ sơ trong két.
+- **Board rules (đáp án nối)**:
+  - `b1`: e1 + e3 (50đ) — Lò gas bật trong phòng kín và khăn ướt bịt khe cửa là hai chi tiết không thể xảy ra ngẫu nhiên cùng lúc. Lò gas tạo ra khí CO, còn khăn ướt ngăn khí thoát ra ngoài, biến một căn phòng sưởi ấm thành một buồng ngạt. Người bị ngạt không thể tự làm việc này, nên có ai đó cố ý giữ CO bên trong.
+  - `b2`: e4 + e10 (70đ) — Vết xước ở ổ khóa phù hợp với việc ai đó dùng chìa từ phía ngoài để khóa cửa, và tin nhắn phục hồi cho thấy Khôi đã bàn với một người khác về chuyện 'khóa trái không phải vấn đề nếu còn chìa dự phòng'. Hai chi tiết khớp nhau: có người có chìa, biết cách vượt khóa trái, và đã để lại dấu vết.
+  - `b3`: e5 + e6 (40đ) — Ông Đức định đổi mã két ngay trong đêm 14/11 và đã phát hiện Khôi biển thủ 300 triệu, chuẩn bị báo công an vào sáng hôm sau. Khôi chỉ còn đúng một đêm để ngăn mã két bị đổi và hồ sơ sai phạm bị phơi bày. Động cơ vừa mạnh vừa có thời hạn.
+  - `b4`: e7 + e8 (40đ) — Khôi nói đã rời đi nhưng để cặp lại, và không ai ra vào cổng sau 21:28. Nghĩa là mọi thứ trong phòng đã được sắp đặt trước thời điểm đó: Khôi không cần có mặt khi ông Đức chết, chỉ cần đảm bảo ông không thể thoát ra. Chiếc cặp bỏ lại cũng cho anh ta lý do chính đáng để quay lại phòng sáng hôm sau.
+- **Gate/Task answers (có nội dung đáp án)**:
+  - c1 (Hiện trường) [question `c1_q1`]: Chỉ riêng việc cửa khóa trái đã đủ kết luận không có ai can thiệp chưa?
+    - Đáp án: o1 — Chưa đủ.
+  - c1 (Hiện trường) [task/audit_stamps `c1_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Rà soát hiện trường phòng làm việc tầng 2
+    - Đáp án: Vết xước nhỏ ở mép phải lỗ chìa có từ trước khi thợ khóa mở cửa. => proven; Núm vặn mặt trong bị gãy và lõi khóa rơi ra khi thợ khóa mở cửa. => proven; Khăn ướt chặn khe cửa chắc chắn là chiếc khăn tắm trong phòng. => unknown; Két sắt đã bị ai đó cài lại mật mã mới. => refuted
+  - c2 (Alibi và camera) [question `c2_q1`]: Ai có mâu thuẫn lớn nhất giữa lời khai và dữ liệu camera/cổng?
+    - Đáp án: o2 — Ngô Văn Khôi
+  - c2 (Alibi và camera) [task/contradiction_pair `c2_task_pair`]: Hai văn bản nào cho thấy lời giải thích của Khôi về chiếc cặp để lại trong phòng tự mâu thuẫn?
+    - Câu hỏi: Đối chiếu lời khai ban đầu với lời khai bổ sung của Ngô Văn Khôi.
+    - Đáp án: d5 — Lời khai của Khôi; d11 — Lời khai bổ sung / đối chất ngắn
+  - c3 (Dòng tiền cổ vật) [question `c3_q1`]: M.H trong hồ sơ tiền cổ vật là ai?
+    - Đáp án: o1 — Trương Minh Hải
+  - c3 (Dòng tiền cổ vật) [task/two_testimonies `c3_task_testimony`]: Hai ghi chép nào cho thấy khoản chênh 300 triệu đã bị phát hiện và Khôi lo bị đổi mã két?
+    - Câu hỏi: Đối chiếu ghi chú của ông Đức với mảnh ghi tay thu trong cặp tài liệu của Khôi.
+    - Đáp án: t1 — Chủ cửa hàng nói bán thật: 180.000.000 VNĐ. Chênh lệch: 300.000.000 VNĐ... Nếu không giải trình rõ: báo công an sáng 15/11.; t2 — Đợt men ngọc: lấy 300tr... Nếu đổi mã két thì xong.
+  - c4 (Nguồn thuốc và mốc tử vong) [question `c4_q1`]: Mốc mua thuốc an thần ở nhà thuốc Hòa Bình là khi nào?
+    - Đáp án: o0 — 18:36 ngày 14/11
+  - c4 (Nguồn thuốc và mốc tử vong) [task/mcq `c4_task_mcq`]: Chi tiết nào khớp với hồ sơ mua thuốc an thần và hồ sơ hiện trường?
+    - Câu hỏi: Đối chiếu hóa đơn/camera nhà thuốc với thời điểm Khôi gặp ông Đức và kết quả pháp y sơ bộ.
+    - Đáp án: o0 — Hóa đơn nhà thuốc ghi mua doxylamine 25mg lúc 18:36 ngày 14/11, trước cuộc gặp giữa Khôi và ông Đức tối hôm đó.
+
+## CASE-002 — Tin nhắn lúc 02:17
+
+- **Case ID**: case-002
+- **Thủ phạm**: Nguyễn Tố My (s2)
+- **Động cơ**: Bảo sắp công bố video tố cáo sản phẩm của nhãn hàng mà Tố My đại diện, đe dọa sự nghiệp của cô.
+- **Cách thức**: Tố My đến căn 1804 lúc 22:20, được Bảo mở cửa. Xô xát khiến Bảo ngã đập đầu vào bàn đá. Lúc 22:41 cô dùng điện thoại của Bảo hẹn giờ tin nhắn gửi lúc 02:17, rồi rời đi lúc 22:52.
+- **Tóm tắt**: Tố My dựng alibi bằng khách sạn và tin nhắn giả, nhưng dữ liệu wifi và log khách sạn đã tố cáo cô.
+- **Verdict rules**: culprit=`s2`, accepted=`s2`, minEvidence=3, requiredEvidence=`e3, e4, e5, e9`
+- **Motive keywords**: video | tố cáo | sự nghiệp | nhãn hàng | bị lộ
+- **Method keywords**: đẩy | ngã | tin nhắn giả | dựng alibi | hẹn giờ | ở lại trong nhà
+- **Mâu thuẫn chính**:
+  - Tin nhắn 02:17 được gửi sau khi Bảo đã chết.
+  - Tin 02:17 là tin hẹn giờ, được tạo lúc 22:41.
+  - Tố My không có mặt ở khách sạn trong khung thời gian gây án.
+- **Giải thích chứng cứ**:
+  - `e3`: Tin nhắn tạo alibi giả.
+  - `e4`: Chứng minh tin nhắn được gửi từ chính căn hộ.
+  - `e5`: Khung tử vong phá vỡ alibi tin nhắn.
+  - `e9`: Phá vỡ alibi khách sạn của Tố My.
+- **Timeline**: Tố My vào lúc 22:20, gây án trong khoảng 22:20-22:50, rời lúc 22:52 và để lại tin nhắn giả phát lúc 02:17.
+- **Board rules (đáp án nối)**:
+  - `b1`: e3 + e5 (70đ) — Tin nhắn gửi 02:17; khung tử vong pháp y 22:00-23:00.
+  - `b2`: e4 + e1 (60đ) — Tin nhắn gửi qua wifi căn hộ; khóa không có lượt quét sau 21:05.
+  - `b3`: e6 + e9 (70đ) — Camera: người che mặt đến 22:20. Log khách sạn: Tố My rời phòng từ 21:40 đến 03:10.
+- **Gate/Task answers (có nội dung đáp án)**:
+  - c1 (Hiện trường sớm) [assessment `c1_a1`]: Sau khi đọc hồ sơ ban đầu, đánh dấu từng nhận định.
+    - s1: false — Tin nhắn lúc 02:17 chứng minh Bảo còn sống sau nửa đêm.
+    - s2: true — Phúc có mặt tại căn hộ trong khoảng 21:05–21:48.
+    - s3: false — Chỉ từ nội dung tin nhắn 02:17 đã có thể kết luận Tố My là người gửi.
+  - c1 (Hiện trường sớm) [task/audit_stamps `c1_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Rà soát dữ liệu cứng trong hồ sơ hiện trường ban đầu
+    - Đáp án: Sau 21:05, cửa căn 1804 không ghi nhận thêm lượt quét vân tay nào. => proven; Tin nhắn 02:17 được gõ và gửi ngay tại thời điểm 02:17. => refuted; Phúc rời tầng 18 lúc 21:48. => proven; Tác vụ hẹn giờ gửi tin nhắn 02:17 do một người khác ngoài Bảo tạo ra. => unknown
+  - c2 (Alibi) [question `c2_q1`]: Manh mối nào làm alibi khách sạn của Tố My bị lung lay?
+    - Đáp án: o0 — Log khách sạn cho thấy Tố My rời phòng từ 21:40 đến 03:10
+  - c2 (Alibi) [task/contradiction_pair `c2_task_pair`]: Hai tài liệu nào cho thấy lời khai “không rời phòng từ 1:00 đến sáng” của Tố My không khớp dữ liệu lưu trú?
+    - Câu hỏi: Đối chiếu lời khai của Tố My với hóa đơn và log thẻ thang máy phòng 705.
+    - Đáp án: d5 — Lời khai của Tố My; d6 — Hóa đơn khách sạn
+  - c3 (Đường đi đêm đó) [question `c3_q1`]: Dữ liệu nào cho thấy My thực sự rời khách sạn trước 22:00?
+    - Đáp án: o0 — Biên nhận xe và camera cổng phụ ghi đón khách nữ áo sáng lúc 21:50 / ra cổng 21:38
+  - c3 (Đường đi đêm đó) [task/audit_stamps `c3_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Đối chiếu chuyến xe, lễ tân và camera cổng phụ khách sạn Hoàng Yến
+    - Đáp án: Lễ tân thấy khách phòng 705 rời quầy khoảng 21:35–21:40. => proven; Camera cổng phụ ghi một phụ nữ áo khoác sáng ra lúc 21:38. => proven; Camera cổng phụ đã nhận dạng rõ khuôn mặt là Nguyễn Tố My. => unknown; Biên nhận chuyến xe ghi đón khách nữ áo sáng lúc 21:50 đi về gần The Vista. => proven
+  - c4 (Động cơ và mảnh ghép cuối) [question `c4_q1`]: Bằng chứng nào cho thấy động cơ cấp bách của My?
+    - Đáp án: o0 — Bảo nói sẽ gặp luật sư sáng mai và My xin 'một đêm thôi'
+  - c4 (Động cơ và mảnh ghép cuối) [task/contradiction_pair `c4_task_pair`]: Hai tài liệu nào ghép thành chuỗi 'bị dồn ép' và 'lên lịch hành động'?
+    - Câu hỏi: Một bên là áp lực từ vụ đối soát doanh thu, một bên là mảnh ghi tay các mốc hành động.
+    - Đáp án: d14 — Trích chat My và Bảo/nhãn hàng; d15 — Mảnh ghi tay trong túi áo khoác
+
+## CASE-003 — Bữa tiệc cuối cùng
+
+- **Case ID**: case-003
+- **Thủ phạm**: Đặng Minh Tú (s3)
+- **Động cơ**: Tú bị Nam phát hiện giả chữ ký và sẽ bị tố giác sau bữa tiệc.
+- **Cách thức**: Tú lợi dụng lúc chỉnh khay đồ uống để tráo ly nước cam có ký hiệu và dùng bút insulin đã mang sẵn để pha vào đồ uống của Nam.
+- **Tóm tắt**: Một vụ đầu độc được ngụy trang thành tai biến sức khỏe ngay tại bàn tiệc.
+- **Verdict rules**: culprit=`s3`, accepted=`s3`, minEvidence=3, requiredEvidence=`e2, e6, e7, e8`
+- **Motive keywords**: giả chữ ký | tố giác | công an | biển thủ | bị lộ
+- **Method keywords**: insulin | tráo ly | nước cam | tiêm | hạ đường huyết
+- **Mâu thuẫn chính**:
+  - Tú nói chỉ giúp chỉnh ly nhưng lại là người duy nhất có insulin và động cơ cấp bách.
+  - Thời điểm xoay khay trùng với cơ hội tiếp cận đồ uống.
+- **Giải thích chứng cứ**:
+  - `e2`: Xác nhận chất gây hại.
+  - `e6`: Phương tiện gây án.
+  - `e7`: Động cơ.
+  - `e8`: Cơ hội tráo ly.
+- **Timeline**: Sau email tố giác lúc 18:02, Tú chuẩn bị bút insulin và lợi dụng lúc phục vụ đặt đồ uống để tráo ly.
+- **Board rules (đáp án nối)**:
+  - `b1`: e2 + e6 (60đ) — Insulin tổng hợp gây sốc trùng với bút insulin Tú mang theo.
+  - `b2`: e5 + e8 (70đ) — Khay đồ uống bị chỉnh lúc 20:25 và Tú chính là người xoay khay.
+  - `b3`: e7 + e4 (70đ) — Tú có động cơ bị tố giác và có khoảnh khắc đi vòng sau lưng Nam.
+- **Gate/Task answers (có nội dung đáp án)**:
+  - c1 (Bàn tiệc) [question `c1_q1`]: Kết quả xét nghiệm cho thấy điều gì cần truy tiếp?
+    - Đáp án: o1 — Một lượng insulin tổng hợp bất thường.
+  - c1 (Bàn tiệc) [task/audit_stamps `c1_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Rà soát sơ đồ bàn tiệc và phiếu kết quả xét nghiệm ban đầu
+    - Đáp án: Ly nước cam của Nam có ký hiệu chữ N ở đáy ly. => proven; Kết quả xét nghiệm ban đầu phát hiện cồn độc trong máu nạn nhân. => refuted; Kết quả xét nghiệm ban đầu cho thấy dư lượng insulin tổng hợp cao bất thường. => proven; Kết quả xét nghiệm ban đầu đã xác định chính xác người bỏ insulin vào ly. => unknown
+  - c2 (Động cơ) [question `c2_q1`]: Ai vừa có động cơ và cơ hội tiếp cận ly của Nam?
+    - Đáp án: o0 — Đặng Minh Tú
+  - c2 (Động cơ) [task/suspect_lineup `c2_task_lineup`]: Ai vừa có cơ hội tiếp cận khay nước vừa giữ hộp kim tiêm insulin bút?
+    - Câu hỏi: Đối chiếu camera phòng VIP, biên bản thu giữ túi xách và lời khai.
+    - Đáp án: s3 — Đặng Minh Tú
+  - c3 (Khoảnh khắc trà trộn) [question `c3_q1`]: Khoảnh khắc đáng ngờ nhất với ly đồ uống là gì?
+    - Đáp án: o0 — Tú đi vòng ra sau lưng Nam, tay chạm khu vực khay nước
+  - c3 (Khoảnh khắc trà trộn) [task/mcq `c3_task_mcq`]: Chi tiết nào trong lời khai nhân viên phục vụ cho thấy Tú đã trực tiếp tác động vào khay nước?
+    - Câu hỏi: Trích lời khai của Lưu Mỹ Duyên tại phòng VIP.
+    - Đáp án: o0 — Tú nói “ly của anh Nam có chữ N” rồi tự tay xoay khay giúp tôi.
+  - c4 (Vật chứng và di chuyển) [question `c4_q1`]: Chi tiết nào củng cố việc Tú tác động vào khay nước?
+    - Đáp án: o0 — Quản lý ca xác nhận nhân viên phục vụ báo Tú hỏi ly anh Nam rồi tự chỉnh khay
+  - c4 (Vật chứng và di chuyển) [task/mcq `c4_task_mcq`]: Chi tiết nào khớp với chuỗi bằng chứng ở khay nước bàn VIP?
+    - Câu hỏi: Đối chiếu hóa đơn bàn VIP, lời khai quản lý ca và lời khai phục vụ.
+    - Đáp án: o0 — Hóa đơn VIP có ly nước cam đánh dấu N và quản lý ca xác nhận Tú hỏi ly của anh Nam rồi tự chỉnh khay.
+
+## CASE-004 — Khách phòng 307
+
+- **Case ID**: case-004
+- **Thủ phạm**: Phạm Đức Tài (s3)
+- **Động cơ**: Tài hành động để bảo vệ ông chủ Sơn khỏi cuộc điều tra đấu thầu của Khánh.
+- **Cách thức**: Tài lấy/ sử dụng thẻ phòng để quay lại 307 lúc 23:10, tấn công Khánh rồi rời đi lúc 00:40.
+- **Tóm tắt**: Nhung chỉ là người đến trao tài liệu; thủ phạm thật sự là tài xế của Sơn, người quay lại sau khi hành lang vắng.
+- **Verdict rules**: culprit=`s3`, accepted=`s3`, minEvidence=3, requiredEvidence=`e4, e6, e7, e9`
+- **Motive keywords**: sơn | bịt đầu mối | đấu thầu | lệnh | bảo vệ ông chủ
+- **Method keywords**: thẻ phòng | hoodie | đánh | tấn công | quay lại phòng
+- **Mâu thuẫn chính**:
+  - Tài nói ngủ trong xe nhưng camera bãi xe ghi nhận rời xe lúc 22:50.
+  - Bản nháp của Khánh chỉ ra 'tài xế của...'.
+- **Giải thích chứng cứ**:
+  - `e4`: Thủ phạm dùng thẻ phòng 307.
+  - `e6`: Khung giờ người hoodie ở trong phòng.
+  - `e7`: Tài trùng trang phục và thời điểm.
+  - `e9`: Nạn nhân nhận ra thủ phạm.
+- **Timeline**: Nhung rời phòng lúc 20:15, sau đó Tài mới quay lại lúc 23:10 để tấn công Khánh.
+- **Board rules (đáp án nối)**:
+  - `b1`: e4 + e6 (70đ) — Thẻ phòng 307 được dùng lúc 23:10, trùng thời điểm người hoodie vào phòng.
+  - `b2`: e6 + e7 (70đ) — Người hoodie vào 307 và Tài xế rời xe mặc hoodie đen cùng khung giờ.
+  - `b3`: e7 + e9 (60đ) — Tài xế là người bị Khánh nhận ra trong bản nháp tin nhắn.
+- **Gate/Task answers (có nội dung đáp án)**:
+  - c1 (Phòng 307) [question `c1_q1`]: Log thẻ từ cho thấy điều gì quan trọng?
+    - Đáp án: o1 — Có một lượt mở cửa bằng thẻ master (lễ tân).
+  - c1 (Phòng 307) [task/mcq `c1_task_mcq`]: Chi tiết nào trong nhật ký thẻ từ cho thấy có người khác ngoài Khánh có thể mở phòng 307?
+    - Câu hỏi: Đọc log thẻ từ phòng 307 đêm 21/02.
+    - Đáp án: o1 — 19:55 - Mở cửa bằng thẻ master (lễ tân).
+  - c2 (Danh tính) [question `c2_q1`]: Ai là người khớp với dấu vết quay lại phòng 307?
+    - Đáp án: o0 — Phạm Đức Tài (tài xế)
+  - c2 (Danh tính) [task/suspect_lineup `c2_task_lineup`]: Ai khớp với người mặc áo hoodie đen vào phòng 307 lúc 23:08?
+    - Câu hỏi: Đối chiếu camera hành lang tầng 3 với camera bãi xe khách sạn.
+    - Đáp án: s3 — Phạm Đức Tài
+  - c3 (Dấu vết số) [question `c3_q1`]: Manh mối nào cho thấy nạn nhân nhận ra thủ phạm?
+    - Đáp án: o0 — Bản nháp/tin nhắn: 'là tài xế của...'
+  - c3 (Dấu vết số) [task/mcq `c3_task_mcq`]: Tin nhắn từ số lạ đã xưng danh thế nào để thuyết phục Khánh mở cửa?
+    - Câu hỏi: Trích xuất tin nhắn từ điện thoại nạn nhân.
+    - Đáp án: o0 — “Tôi là tài xế của Nhung. Em gái tôi để quên tài liệu, anh mở cửa giúp 5 phút.”
+  - c4 (Vật chứng bỏ lại) [question `c4_q1`]: Bằng chứng nào củng cố việc phi tang áo hoodie?
+    - Đáp án: o0 — Bảo vệ bãi xe thấy Tài quay lại không còn áo hoodie và áo hoodie được thu ở thùng rác bãi xe
+  - c4 (Vật chứng bỏ lại) [task/audit_stamps `c4_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Đối chiếu lời khai bảo vệ bãi xe, biên bản thu giữ và nhật ký tầng 3
+    - Đáp án: Bảo vệ bãi xe thấy Tài quay lại xe khoảng 23:25 và không còn áo hoodie. => proven; Áo hoodie đen được thu giữ ở thùng rác gần bãi xe. => proven; Nhật ký buồng phòng đã xác định chắc chắn người đi nhanh là Phạm Đức Tài. => unknown; Khánh nhận 20 triệu lúc 21:10 theo sao kê trích giao dịch. => proven
+
+## CASE-005 — Hồ sơ bị xóa
+
+- **Case ID**: case-005
+- **Thủ phạm**: Đoàn Nhật Minh (s3)
+- **Động cơ**: Minh bị Vy nêu tên trong email nháp tố cáo chi phí khống cùng Hưng.
+- **Cách thức**: Minh chặn Vy ở cầu thang tầng 3, gây cú ngã, sau đó dùng IT-ADMIN-02 để remote vào phiên tài khoản Vy và xóa hồ sơ BacHa_Audit.
+- **Tóm tắt**: Đây là vụ che giấu sai phạm: tai nạn hiện trường kết hợp với xóa dấu vết số.
+- **Verdict rules**: culprit=`s3`, accepted=`s3`, minEvidence=4, requiredEvidence=`e3, e4, e5, e8, e10`
+- **Motive keywords**: tố cáo | chứng từ | chi phí khống | bị lộ | hưng
+- **Method keywords**: đẩy | cầu thang | xóa hồ sơ | remote | it-admin | giả mạo
+- **Mâu thuẫn chính**:
+  - Minh nói đi gửi tài liệu nhưng camera thấy đi về phía cầu thang và xuất hiện sau tai nạn.
+  - Tài khoản Vy bị dùng để xóa file nhưng truy cập thực tế từ IT-ADMIN-02.
+- **Giải thích chứng cứ**:
+  - `e3`: Vỏ bọc: xóa file dưới tên Vy.
+  - `e4`: Dấu vết kỹ thuật chỉ ra máy IT-ADMIN-02.
+  - `e5`: Minh có mặt tại tầng 3.
+  - `e8`: Động cơ trực tiếp.
+  - `e10`: Minh xuất hiện ngay sau tai nạn.
+- **Timeline**: Minh gây tai nạn trong khoảng 22:55-22:58 rồi quay sang phòng IT để xóa hồ sơ qua remote trước khi bị phát hiện.
+- **Board rules (đáp án nối)**:
+  - `b1`: e3 + e4 (70đ) — Hồ sơ bị xóa bằng tài khoản Vy nhưng thực chất qua remote từ IT-ADMIN-02: đây là hành vi giả mạo thao tác.
+  - `b2`: e5 + e9 (60đ) — Minh có mặt ở tầng 3 và đi về phía cầu thang ngay trước khi Vy ngã.
+  - `b3`: e8 + e10 (70đ) — Email nháp tố cáo Minh tạo động cơ; Minh xuất hiện ngay sau tai nạn.
+- **Gate/Task answers (có nội dung đáp án)**:
+  - c1 (Văn phòng đêm) [question `c1_q1`]: Mốc nào có thật trong hồ sơ máy chủ?
+    - Đáp án: o0 — Xóa thư mục lúc 23:01.
+  - c1 (Văn phòng đêm) [task/audit_stamps `c1_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Rà soát biên bản hiện trường và log máy chủ ban đầu
+    - Đáp án: Camera cầu thang mất tín hiệu từ 22:55 đến 23:05. => proven; Thư mục “Dự án An Phú” bị xóa lúc 23:01. => proven; Phiên remote lúc 23:05 kết nối từ chính máy tính của Vy. => refuted; Log hệ thống xác định chính xác ai là người ngồi trước máy IT-ADMIN-02 lúc 23:05. => unknown
+  - c2 (Ai có quyền?) [question `c2_q1`]: Theo log thẻ, ai đã ra cổng trước 22:00?
+    - Đáp án: o0 — Hưng và Châu.
+  - c2 (Ai có quyền?) [task/two_testimonies `c2_task_testimony`]: Hai lời khai/tài liệu nào cho thấy Minh từng nhờ reset mật khẩu máy Hưng và Vy đã có đủ chứng từ để trình ban giám đốc?
+    - Câu hỏi: Đối chiếu lời khai nhân viên IT với email dự thảo của Vy.
+    - Đáp án: t1 — Minh có nhờ tôi reset mật khẩu máy Hưng chiều hôm đó.; t2 — Anh Hưng, em đã đối chiếu đủ chứng từ. Nếu không giải trình, em sẽ trình ban giám đốc sáng mai.
+  - c3 (Dấu vết số) [question `c3_q1`]: Ai có cơ hội và dấu vết liên quan trực tiếp đến cú ngã ở cầu thang tầng 3?
+    - Đáp án: o2 — Đoàn Nhật Minh
+  - c3 (Dấu vết số) [task/mcq `c3_task_mcq`]: Dòng thời gian nào trên camera hành lang tầng 3 cho thấy hướng di chuyển của Minh về phía cầu thang quanh khung mất tín hiệu 22:55–23:05?
+    - Câu hỏi: Đối chiếu camera hành lang với khung 22:55–23:05 ở biên bản hiện trường.
+    - Đáp án: o0 — 22:49 – Minh đi từ phòng giám đốc về phía cầu thang; 22:57 – quay lại hướng phòng IT; 23:06 – đi xuống từ cầu thang.
+  - c4 (Vật chứng bổ sung) [question `c4_q1`]: Vật chứng nào cho thấy hành vi gấp gáp sau khi gây án?
+    - Đáp án: o0 — Tờ ghi tay nhắc xóa log và mảnh vải tại tay vịn cầu thang
+  - c4 (Vật chứng bổ sung) [task/contradiction_pair `c4_task_pair`]: Hai tài liệu nào bổ sung dấu vết vật lý/ghi chép cho giả thuyết xử lý hậu quả?
+    - Câu hỏi: Ghép tờ ghi tay thu ở thùng rác IT với biên bản thu giữ mảnh vải.
+    - Đáp án: d12 — Tờ ghi tay trong thùng rác phòng IT; d13 — Biên bản thu giữ mảnh vải
+
+## CASE-006 — Tiếng đàn lúc nửa đêm
+
+- **Case ID**: case-006
+- **Thủ phạm**: Nguyễn Thanh Mai (s2)
+- **Động cơ**: Thanh Mai đã biển thủ tiền trong thời gian dài. Khi Minh Kha phát hiện và chuẩn bị loại bà khỏi quyền quản lý tài sản, bà quyết định sát hại ông để che giấu hành vi của mình.
+- **Cách thức**: Thanh Mai lợi dụng việc tiếp cận phòng nhạc và tách trà của nạn nhân để đưa chất độc vào đồ uống. Sau đó bà cài lịch phát bản ghi âm piano lúc 23:30 nhằm khiến mọi người tin rằng Minh Kha vẫn còn sống.
+- **Tóm tắt**: Minh Kha tử vong trước 23:05, nhưng bản nhạc được phát tự động lúc 23:30. Tiếng đàn không phải bằng chứng ngoại phạm mà chính là một phần trong kế hoạch che giấu thời điểm tử vong. Thanh Mai có động cơ tài chính, quyền tiếp cận thiết bị và dấu vết cấu hình lịch phát âm thanh.
+- **Verdict rules**: culprit=`s2`, accepted=`s2`, minEvidence=3, requiredEvidence=`e2, e3, e8, e10, e11`
+- **Motive keywords**: biển thủ | tiền | di chúc | tài sản | quyền quản lý
+- **Method keywords**: đầu độc | chất độc | trà | tách trà
+- **Mâu thuẫn chính**:
+  - Tiếng đàn lúc 23:30 không phù hợp với thời điểm tử vong.
+  - Thanh Mai khai ở phòng hồ sơ nhưng camera ghi nhận bà rời khỏi đó.
+  - Thiết bị phát âm thanh được cấu hình bằng tài khoản quản lý của Thanh Mai.
+  - Di chúc mới khiến Thanh Mai mất quyền quản lý tài sản.
+- **Giải thích chứng cứ**:
+  - `e2`: Tách trà là phương tiện đưa chất độc vào cơ thể nạn nhân.
+  - `e3`: Khoảng thời gian tử vong bác bỏ lời khai rằng nạn nhân còn sống lúc 23:30.
+  - `e8`: Thiết bị cho phép phát nhạc tự động, không cần người chơi.
+  - `e9`: Bản nhạc là bản ghi âm được chuẩn bị trước.
+  - `e10`: Thanh Mai có động cơ tài chính trực tiếp.
+  - `e11`: Dấu vết cấu hình thiết bị kết nối Thanh Mai với kế hoạch tạo alibi giả.
+- **Timeline**: Thanh Mai chuẩn bị thiết bị phát nhạc trước khi án mạng xảy ra, sau đó nạn nhân uống trà có độc và tử vong. Đến 23:30, bản ghi âm tự động phát để tạo ra mốc thời gian giả.
+- **Board rules (đáp án nối)**:
+  - `r1`: e2 + e3 (15đ) — Tách trà chứa độc chất và nạn nhân tử vong trong khoảng thời gian phù hợp với việc uống trà.
+  - `r2`: e8 + e9 (20đ) — Thiết bị phát tự động và bản ghi âm chứng minh tiếng đàn lúc 23:30 đã được chuẩn bị trước.
+  - `r3`: e5 + e10 (20đ) — Thanh Mai có nguy cơ mất quyền quản lý và bị phát hiện khoản tiền biển thủ.
+  - `r4`: e10 + e11 (25đ) — Động cơ tài chính kết hợp với dấu vết cấu hình thiết bị cho thấy Thanh Mai vừa có lý do vừa có liên hệ trực tiếp với kế hoạch tạo alibi.
+- **Gate/Task answers (có nội dung đáp án)**:
+  - c1 (Căn phòng không lối thoát) [assessment `c1_a1`]: Hãy đánh giá các nhận định sau dựa trên hồ sơ hiện trường.
+    - a1: true — Cửa phòng nhạc bị khóa từ phía bên trong khi cảnh sát đến.
+    - a2: false — Tiếng đàn lúc 23:30 chứng minh nạn nhân còn sống.
+    - a3: false — Thời điểm tử vong chắc chắn là sau 23:30.
+  - c1 (Căn phòng không lối thoát) [task/audit_stamps `c1_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Rà soát hiện trường phòng nhạc và báo cáo pháp y sơ bộ
+    - Đáp án: Cửa phòng nhạc khóa từ bên trong, cửa sổ đóng chặt. => proven; Thời điểm tử vong ước tính 22:30–23:00. => proven; Báo cáo pháp y sơ bộ xác định nạn nhân tử vong do ngộ độc. => refuted; Chính nạn nhân là người đã khóa cửa phòng từ bên trong. => unknown
+  - c2 (Bốn lời khai) [assessment `c2_a1`]: Đánh giá tính nhất quán trong lời khai.
+    - a1: true — Người giúp việc xác nhận nghe tiếng đàn lúc 23:30.
+    - a2: false — Con trai nạn nhân có bằng chứng ngoại phạm được xác nhận độc lập.
+    - a3: true — Người quản lý tài sản có liên quan đến việc thay đổi di chúc.
+  - c2 (Bốn lời khai) [task/two_testimonies `c2_task_testimony`]: Hai lời khai nào xác nhận hai người đã rời tư gia trước 22:00?
+    - Câu hỏi: Đối chiếu lời khai của học trò và em trai nạn nhân.
+    - Đáp án: t1 — Em đến học buổi chiều, khoảng 18:45 em về. Em không quay lại sau đó.; t2 — Tôi đến gặp anh trai lúc 21:00 để hỏi chuyện tiền. Nói chuyện căng thẳng rồi tôi về lúc 21:40. Tôi không quay lại nhà anh sau đó.
+  - c3 (Bản nhạc bị đánh tráo) [question `c3_q1`]: Tiếng đàn lúc 23:30 có ý nghĩa gì trong vụ án?
+    - Đáp án: o1 — Có thể là âm thanh được hẹn phát tự động để tạo alibi
+  - c3 (Bản nhạc bị đánh tráo) [task/contradiction_pair `c3_task_pair`]: Hai tài liệu kỹ thuật nào ghi khác nhau về thời điểm tạo bản ghi âm piano?
+    - Câu hỏi: Đối chiếu báo cáo hệ thống âm thanh với kết quả phân tích âm thanh.
+    - Đáp án: d7 — Báo cáo kiểm tra hệ thống âm thanh; d8 — Bản ghi âm piano
+  - c4 (Bản nhạc cuối cùng) [question `c4_q1`]: Ai có cả động cơ và liên hệ trực tiếp với kế hoạch tạo alibi?
+    - Đáp án: o1 — Nguyễn Thanh Mai
+  - c4 (Bản nhạc cuối cùng) [task/mcq `c4_task_mcq`]: Theo báo cáo truy vết cuối cùng, thiết bị phát âm thanh được cấu hình bằng tài khoản quản lý của ai?
+    - Câu hỏi: Đọc kỹ báo cáo d10 về lịch hẹn phát và dấu vết truy cập thiết bị.
+    - Đáp án: o0 — Tài khoản quản lý của Nguyễn Thanh Mai.
+
+## CASE-007 — Người chết trong bức ảnh
+
+- **Case ID**: case-007
+- **Thủ phạm**: Trần Mỹ Dung (s4)
+- **Động cơ**: Mỹ Dung đã tham gia vào quá trình chỉnh sửa một bộ ảnh giả theo yêu cầu của dự án. Khi Đức Thành phát hiện sai phạm và chuẩn bị công bố sự thật, cô lo sợ mình sẽ trở thành người chịu trách nhiệm. Cô sát hại anh để ngăn việc công bố bằng chứng.
+- **Cách thức**: Mỹ Dung tấn công Đức Thành bằng vật cứng trong studio, gây chấn thương vùng đầu dẫn đến tử vong. Sau đó cô sử dụng ảnh gốc cũ, chỉnh sửa khuôn mặt, đồng hồ và ánh sáng để tạo thành bức ảnh có vẻ như được chụp lúc 22:15. File được xuất lúc 21:52 và gửi đi tự động qua email.
+- **Tóm tắt**: Bức ảnh cuối cùng không phải ảnh chụp sau khi nạn nhân tử vong mà là ảnh ghép được tạo từ một hình ảnh cũ. Metadata bị chỉnh sửa nhằm tạo ra một mốc thời gian giả. Lịch sử máy chủ, dữ liệu hậu kỳ và tài khoản cá nhân đã liên kết quá trình tạo ảnh giả với Mỹ Dung.
+- **Verdict rules**: culprit=`s4`, accepted=`s4`, minEvidence=3, requiredEvidence=`e3, e8, e9, e10, e11`
+- **Motive keywords**: che giấu | ảnh giả | làm giả | bằng chứng | dự án | sai phạm
+- **Method keywords**: đánh | vật cứng | chấn thương | đầu | tấn công
+- **Mâu thuẫn chính**:
+  - Thời gian EXIF không trùng với thời gian tạo file.
+  - Bức ảnh sử dụng hình ảnh gốc từ 19:42.
+  - Nạn nhân đã tử vong trước thời điểm bức ảnh được gửi.
+  - Tài khoản hậu kỳ của Mỹ Dung xuất hiện trong lịch sử chỉnh sửa.
+  - Lời khai Mỹ Dung phủ nhận việc giữ bản sao dữ liệu studio.
+- **Giải thích chứng cứ**:
+  - `e3`: Bức ảnh là manh mối đầu tiên về việc tạo ra một mốc thời gian giả.
+  - `e8`: Metadata đã bị ghi đè nên không thể dùng làm bằng chứng thời điểm chụp.
+  - `e9`: File được xuất lúc 21:52, sau khoảng thời gian tử vong.
+  - `e10`: Kết quả giám định xác nhận ảnh ghép từ dữ liệu cũ.
+  - `e11`: Tài khoản cá nhân của Mỹ Dung được sử dụng để chỉnh sửa và xuất ảnh.
+- **Timeline**: Ảnh gốc được tạo lúc 19:42. Sau khi án mạng xảy ra, Mỹ Dung chỉnh sửa ảnh, thay đổi metadata và xuất thành file mới lúc 21:52. Bức ảnh sau đó được gửi qua email lúc 22:18 để tạo ấn tượng rằng nạn nhân vẫn còn sống.
+- **Board rules (đáp án nối)**:
+  - `r1`: e3 + e8 (15đ) — Thời gian EXIF của ảnh không đáng tin cậy vì dữ liệu đã bị ghi đè.
+  - `r2`: e8 + e9 (20đ) — Metadata bị thay đổi và lịch sử xuất file chứng minh bức ảnh đã được xử lý sau đó.
+  - `r3`: e9 + e10 (20đ) — Lịch sử xuất ảnh và kết quả giám định chứng minh bức ảnh là sản phẩm chỉnh sửa, không phải ảnh chụp trực tiếp.
+  - `r4`: e10 + e11 (25đ) — Người có quyền sử dụng máy hậu kỳ và thực hiện thao tác tạo ảnh giả là Mỹ Dung.
+- **Gate/Task answers (có nội dung đáp án)**:
+  - c1 (Bức ảnh cuối cùng) [assessment `c1_a1`]: Hãy xác định tính xác thực của các dữ kiện.
+    - a1: true — Bức ảnh được ghi nhận tạo ra lúc 22:15.
+    - a2: false — Nạn nhân còn sống tại thời điểm 22:15.
+    - a3: false — Dữ liệu EXIF chứng minh chắc chắn thời điểm chụp thực tế.
+  - c1 (Bức ảnh cuối cùng) [task/audit_stamps `c1_task_audit`]: NHẬN ĐỊNH
+    - Câu hỏi: Rà soát hồ sơ hiện trường và bức ảnh cuối cùng
+    - Đáp án: Thời gian EXIF của FINAL_LAST.jpg là 22:15 ngày 08/12/2026. => proven; Trong ảnh, chiếc đồng hồ treo tường chỉ 22:15. => refuted; Ảnh được gửi từ tài khoản email của nạn nhân lúc 22:18. => proven; Dữ liệu EXIF 22:15 đã được giám định là thời điểm chụp thực tế. => unknown
+  - c2 (Những người đứng sau ống kính) [assessment `c2_a1`]: Đối chiếu lời khai và các mối quan hệ.
+    - a1: true — Quang từng có quyền truy cập hệ thống lưu trữ ảnh.
+    - a2: false — Lan là người cuối cùng được xác nhận gặp nạn nhân.
+    - a3: true — Hải có động cơ liên quan đến một hợp đồng bị hủy.
+  - c2 (Những người đứng sau ống kính) [task/suspect_lineup `c2_task_lineup`]: Ai khai đã đến studio lúc 20:30, không thấy Thành và rời đi lúc 20:50?
+    - Câu hỏi: Đối chiếu lời khai của những người từng tiếp xúc với nạn nhân.
+    - Đáp án: s3 — Phạm Quốc Hải
+  - c3 (Dữ liệu không biết nói dối?) [question `c3_q1`]: Vì sao mốc EXIF 22:15 của bức ảnh không đủ tin cậy?
+    - Đáp án: o1 — Vì metadata đã bị thay đổi và ảnh có lịch sử xử lý sau đó
+  - c3 (Dữ liệu không biết nói dối?) [task/contradiction_pair `c3_task_pair`]: Hai tài liệu nào cho thấy mốc 22:15 trên ảnh không khớp thời điểm chụp ảnh gốc?
+    - Câu hỏi: Đối chiếu metadata ảnh gửi cảnh sát với báo cáo phân tích EXIF.
+    - Đáp án: d2 — Bức ảnh cuối cùng; d7 — Báo cáo phân tích EXIF
+  - c4 (Sự thật sau tấm ảnh) [question `c4_q1`]: Ai là người có quyền và thao tác trực tiếp tạo ảnh giả?
+    - Đáp án: o3 — Trần Mỹ Dung
+  - c4 (Sự thật sau tấm ảnh) [task/mcq `c4_task_mcq`]: Thiết bị nào được cắm vào laptop studio lúc 20:38 theo báo cáo truy vết máy hậu kỳ?
+    - Câu hỏi: Đối chiếu lịch sử đăng nhập, USB và camera ngõ sau.
+    - Đáp án: o0 — USB cá nhân của Mỹ Dung.
+

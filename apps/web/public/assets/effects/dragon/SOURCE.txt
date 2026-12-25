@@ -1,0 +1,10 @@
+Chinese Green Dragon
+Author: Pixel Archer
+License: CC0 1.0 (public domain)
+Source: https://opengameart.org/content/chinese-green-dragon
+Downloaded: 2026-12-17
+
+Files:
+- dragon_green.png  : original 288x512 sheet, 12 frames (3 columns x 4 rows, 96x128 per frame)
+- fire_dragon.png   : 3-frame flight loop (row 0 of the sheet), recolored to a fire palette,
+                      laid out horizontally as a 288x128 strip (96x128 per frame)

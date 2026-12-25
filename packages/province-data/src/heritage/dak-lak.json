@@ -1,0 +1,34 @@
+{
+  "provinceId": "dak-lak",
+  "name": "Đắk Lắk",
+  "region": "Tây Nguyên",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "dak-lak-specialty-1",
+        "name": "Cà phê Buôn Ma Thuột",
+        "description": "Đặc sản nổi tiếng của Đắk Lắk.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dak-lak-specialty-2",
+        "name": "Bánh ướt",
+        "description": "Đặc sản nổi tiếng của Đắk Lắk.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dak-lak-specialty-3",
+        "name": "Bò né",
+        "description": "Đặc sản nổi tiếng của Đắk Lắk.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

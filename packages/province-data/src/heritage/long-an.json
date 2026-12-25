@@ -1,0 +1,34 @@
+{
+  "provinceId": "long-an",
+  "name": "Long An",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "long-an-specialty-1",
+        "name": "Gạo Nàng thơm",
+        "description": "Đặc sản nổi tiếng của Long An.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "long-an-specialty-2",
+        "name": "Thanh long",
+        "description": "Đặc sản nổi tiếng của Long An.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "long-an-specialty-3",
+        "name": "Mắm Cần Giuộc",
+        "description": "Đặc sản nổi tiếng của Long An.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

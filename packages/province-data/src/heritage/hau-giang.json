@@ -1,0 +1,34 @@
+{
+  "provinceId": "hau-giang",
+  "name": "Hậu Giang",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "hau-giang-specialty-1",
+        "name": "Khóm Cầu Đúc",
+        "description": "Đặc sản nổi tiếng của Hậu Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hau-giang-specialty-2",
+        "name": "Cá thát lát",
+        "description": "Đặc sản nổi tiếng của Hậu Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hau-giang-specialty-3",
+        "name": "Gạo Hậu Giang",
+        "description": "Đặc sản nổi tiếng của Hậu Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

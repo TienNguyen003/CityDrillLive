@@ -1,0 +1,34 @@
+{
+  "provinceId": "binh-phuoc",
+  "name": "Bình Phước",
+  "region": "Đông Nam Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "binh-phuoc-specialty-1",
+        "name": "Hạt điều",
+        "description": "Đặc sản nổi tiếng của Bình Phước.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-phuoc-specialty-2",
+        "name": "Tiêu đen",
+        "description": "Đặc sản nổi tiếng của Bình Phước.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-phuoc-specialty-3",
+        "name": "Mật ong rừng",
+        "description": "Đặc sản nổi tiếng của Bình Phước.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

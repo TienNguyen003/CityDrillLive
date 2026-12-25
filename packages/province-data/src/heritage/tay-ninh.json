@@ -1,0 +1,34 @@
+{
+  "provinceId": "tay-ninh",
+  "name": "Tây Ninh",
+  "region": "Đông Nam Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "tay-ninh-specialty-1",
+        "name": "Bánh tráng phơi sương",
+        "description": "Đặc sản nổi tiếng của Tây Ninh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "tay-ninh-specialty-2",
+        "name": "Muối tôm",
+        "description": "Đặc sản nổi tiếng của Tây Ninh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "tay-ninh-specialty-3",
+        "name": "Bò tơ",
+        "description": "Đặc sản nổi tiếng của Tây Ninh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

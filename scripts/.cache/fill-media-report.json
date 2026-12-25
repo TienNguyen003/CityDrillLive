@@ -1,0 +1,320 @@
+{
+  "generatedAt": "2026-12-21T08:18:14.723Z",
+  "provinces": {
+    "ha-noi": {
+      "missing": 5,
+      "before": 7,
+      "after": 7
+    },
+    "hai-phong": {
+      "missing": 7,
+      "before": 5,
+      "after": 5
+    },
+    "quang-ninh": {
+      "missing": 6,
+      "before": 6,
+      "after": 6
+    },
+    "hai-duong": {
+      "missing": 6,
+      "before": 6,
+      "after": 6
+    },
+    "bac-ninh": {
+      "missing": 4,
+      "before": 8,
+      "after": 8
+    },
+    "hung-yen": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "thai-binh": {
+      "missing": 7,
+      "before": 4,
+      "after": 5
+    },
+    "nam-dinh": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "ha-nam": {
+      "missing": 7,
+      "before": 4,
+      "after": 5
+    },
+    "ninh-binh": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "vinh-phuc": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "bac-giang": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "thai-nguyen": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "phu-tho": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "tuyen-quang": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "yen-bai": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "lao-cai": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "lai-chau": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "dien-bien": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "son-la": {
+      "missing": 8,
+      "before": 4,
+      "after": 4
+    },
+    "hoa-binh": {
+      "missing": 8,
+      "before": 3,
+      "after": 3
+    },
+    "ha-giang": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "cao-bang": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "bac-kan": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "lang-son": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "thanh-hoa": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "nghe-an": {
+      "missing": 8,
+      "before": 3,
+      "after": 3
+    },
+    "ha-tinh": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "quang-binh": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "quang-tri": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "thua-thien-hue": {
+      "missing": 4,
+      "before": 7,
+      "after": 7
+    },
+    "da-nang": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "quang-nam": {
+      "missing": 3,
+      "before": 8,
+      "after": 8
+    },
+    "quang-ngai": {
+      "missing": 8,
+      "before": 3,
+      "after": 3
+    },
+    "binh-dinh": {
+      "missing": 5,
+      "before": 6,
+      "after": 7
+    },
+    "phu-yen": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "khanh-hoa": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "ninh-thuan": {
+      "missing": 4,
+      "before": 7,
+      "after": 7
+    },
+    "binh-thuan": {
+      "missing": 3,
+      "before": 8,
+      "after": 8
+    },
+    "kon-tum": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "gia-lai": {
+      "missing": 9,
+      "before": 2,
+      "after": 2
+    },
+    "dak-lak": {
+      "missing": 4,
+      "before": 7,
+      "after": 7
+    },
+    "dak-nong": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "lam-dong": {
+      "missing": 6,
+      "before": 6,
+      "after": 6
+    },
+    "ho-chi-minh": {
+      "missing": 4,
+      "before": 9,
+      "after": 9
+    },
+    "ba-ria-vung-tau": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "binh-duong": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "binh-phuoc": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "tay-ninh": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    },
+    "dong-nai": {
+      "missing": 7,
+      "before": 4,
+      "after": 5
+    },
+    "long-an": {
+      "missing": 7,
+      "before": 4,
+      "after": 5
+    },
+    "dong-thap": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "tien-giang": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "an-giang": {
+      "missing": 4,
+      "before": 7,
+      "after": 8
+    },
+    "ben-tre": {
+      "missing": 7,
+      "before": 4,
+      "after": 5
+    },
+    "vinh-long": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "tra-vinh": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "hau-giang": {
+      "missing": 7,
+      "before": 4,
+      "after": 4
+    },
+    "kien-giang": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "soc-trang": {
+      "missing": 3,
+      "before": 8,
+      "after": 8
+    },
+    "bac-lieu": {
+      "missing": 3,
+      "before": 8,
+      "after": 8
+    },
+    "ca-mau": {
+      "missing": 5,
+      "before": 6,
+      "after": 6
+    },
+    "can-tho": {
+      "missing": 6,
+      "before": 5,
+      "after": 5
+    }
+  }
+}

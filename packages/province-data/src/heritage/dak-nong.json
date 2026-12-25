@@ -1,0 +1,34 @@
+{
+  "provinceId": "dak-nong",
+  "name": "Đắk Nông",
+  "region": "Tây Nguyên",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "dak-nong-specialty-1",
+        "name": "Cà phê Đắk Nông",
+        "description": "Đặc sản nổi tiếng của Đắk Nông.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dak-nong-specialty-2",
+        "name": "Hạt điều",
+        "description": "Đặc sản nổi tiếng của Đắk Nông.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dak-nong-specialty-3",
+        "name": "Bò một nắng",
+        "description": "Đặc sản nổi tiếng của Đắk Nông.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

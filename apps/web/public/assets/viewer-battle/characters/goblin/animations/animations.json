@@ -1,0 +1,25 @@
+{
+ "goblin_swordsman": {
+  "directions": [
+   "down",
+   "left",
+   "right",
+   "up"
+  ],
+  "animations": {
+   "walk": {
+    "frames": 8,
+    "fps": 10,
+    "loop": true,
+    "frame_size": [
+     248,
+     334
+    ],
+    "ground_point_in_frame": [
+     124,
+     286
+    ]
+   }
+  }
+ }
+}

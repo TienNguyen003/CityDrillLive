@@ -1,0 +1,34 @@
+{
+  "provinceId": "dien-bien",
+  "name": "Điện Biên",
+  "region": "Tây Bắc Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "dien-bien-specialty-1",
+        "name": "Cơm lam",
+        "description": "Đặc sản nổi tiếng của Điện Biên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dien-bien-specialty-2",
+        "name": "Pa pỉnh tộp",
+        "description": "Đặc sản nổi tiếng của Điện Biên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dien-bien-specialty-3",
+        "name": "Rượu sâu chít",
+        "description": "Đặc sản nổi tiếng của Điện Biên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "provinceId": "ha-tinh",
+  "name": "Hà Tĩnh",
+  "region": "Bắc Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "ha-tinh-specialty-1",
+        "name": "Kẹo cu đơ",
+        "description": "Đặc sản nổi tiếng của Hà Tĩnh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ha-tinh-specialty-2",
+        "name": "Bánh đa",
+        "description": "Đặc sản nổi tiếng của Hà Tĩnh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ha-tinh-specialty-3",
+        "name": "Hải sản Xuân Thành",
+        "description": "Đặc sản nổi tiếng của Hà Tĩnh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "provinceId": "nam-dinh",
+  "name": "Nam Định",
+  "region": "Đồng bằng sông Hồng",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "nam-dinh-specialty-1",
+        "name": "Phở bò Nam Định",
+        "description": "Đặc sản nổi tiếng của Nam Định.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "nam-dinh-specialty-2",
+        "name": "Bánh cuốn",
+        "description": "Đặc sản nổi tiếng của Nam Định.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "nam-dinh-specialty-3",
+        "name": "Kẹo sìu châu",
+        "description": "Đặc sản nổi tiếng của Nam Định.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

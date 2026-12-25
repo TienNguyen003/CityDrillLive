@@ -1,0 +1,33 @@
+/* Shared detective dossier tokens (board + case detail + flow2 entry). */
+:root {
+  --dc-font-body: 'Be Vietnam Pro', sans-serif;
+  --dc-font-display: 'Oswald', sans-serif;
+  --dc-font-serif: 'Lora', Georgia, serif;
+
+  --dc-bg-deep: #070504;
+  --dc-bg: #120d09;
+  --dc-bg-panel: #1a1410;
+  --dc-bg-panel-2: #130e0a;
+  --dc-bg-surface: #17110d;
+
+  --dc-paper: #efe6cf;
+  --dc-paper-soft: #f3eee0;
+  --dc-paper-line: #d8ccb0;
+
+  --dc-text: #efe5d2;
+  --dc-text-strong: #fff6e4;
+  --dc-text-muted: #b8aa96;
+  --dc-text-faint: #9c8d76;
+  --dc-ink: #1f1a14;
+
+  --dc-gold: #d8b56a;
+  --dc-gold-soft: #e8c47a;
+  --dc-red: #b3261e;
+  --dc-red-hover: #c93027;
+  --dc-red-dark: #5e140f;
+
+  --dc-border: #4a3a28;
+  --dc-border-soft: #3a2e20;
+
+  --dc-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+}

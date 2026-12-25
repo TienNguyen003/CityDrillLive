@@ -1,0 +1,34 @@
+{
+  "provinceId": "vinh-phuc",
+  "name": "Vĩnh Phúc",
+  "region": "Đồng bằng sông Hồng",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "vinh-phuc-specialty-1",
+        "name": "Su su Tam Đảo",
+        "description": "Đặc sản nổi tiếng của Vĩnh Phúc.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "vinh-phuc-specialty-2",
+        "name": "Gà đồi Tam Đảo",
+        "description": "Đặc sản nổi tiếng của Vĩnh Phúc.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "vinh-phuc-specialty-3",
+        "name": "Mật ong rừng",
+        "description": "Đặc sản nổi tiếng của Vĩnh Phúc.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

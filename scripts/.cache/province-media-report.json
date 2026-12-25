@@ -1,0 +1,3535 @@
+{
+  "generatedAt": "2026-12-18T07:29:12.635Z",
+  "dry": false,
+  "minScore": 3,
+  "provinces": {
+    "ha-noi": [
+      {
+        "label": "Hồ Hoàn Kiếm & Tháp Bút",
+        "type": "landmark",
+        "matched": {
+          "label": "Hồ Hoàn Kiếm & Tháp Bút",
+          "type": "landmark",
+          "url": "/media/provinces/ha-noi/landmark-0.jpg",
+          "credit": "Phan Minh Tuấn",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BB%93%20Ho%C3%A0n%20Ki%E1%BA%BFm%2C%20H%C3%A0%20N%E1%BB%99i%20001.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Văn Miếu - Quốc Tử Giám",
+        "type": "landmark",
+        "matched": {
+          "label": "Văn Miếu - Quốc Tử Giám",
+          "type": "landmark",
+          "url": "/media/provinces/ha-noi/landmark-1.jpg",
+          "credit": "Chuhai07",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AV%C4%83n%20Mi%E1%BA%BFu%20%E2%80%93%20Qu%E1%BB%91c%20T%E1%BB%AD%20Gi%C3%A1m%20(2).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Phở Hà Nội",
+        "type": "food",
+        "matched": {
+          "label": "Phở Hà Nội",
+          "type": "food",
+          "url": "/media/provinces/ha-noi/food-2.jpg",
+          "credit": "Gary Stevens",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACombination%20pho%20with%20bull%20pizzle%20at%20Pho%20Quan%20Viet.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bún chả",
+        "type": "food",
+        "matched": {
+          "label": "Bún chả",
+          "type": "food",
+          "url": "/media/provinces/ha-noi/food-3.jpg",
+          "credit": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%BAn%20ch%E1%BA%A3%20H%C3%A0%20N%E1%BB%99i%20(th%C3%A1ng%207%20n%C4%83m%202018)%20(1).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Kinh đô Thăng Long từ năm 1010",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội Gióng",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "hai-phong": [
+      {
+        "label": "Đảo Cát Bà",
+        "type": "landmark",
+        "matched": {
+          "label": "Đảo Cát Bà",
+          "type": "landmark",
+          "url": "/media/provinces/hai-phong/landmark-0.jpg",
+          "credit": "Bình Giang",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ADuong%20xuyen%20dao%20Cat%20Ba%201.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bãi biển Đồ Sơn",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh đa cua",
+        "type": "food",
+        "matched": {
+          "label": "Bánh đa cua",
+          "type": "food",
+          "url": "/media/provinces/hai-phong/food-2.jpg",
+          "credit": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20%C4%91a%20cua%20H%E1%BA%A3i%20Ph%C3%B2ng%20(27.2%20(1).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Nem chua Hải Phòng",
+        "type": "food",
+        "matched": {
+          "label": "Nem chua Hải Phòng",
+          "type": "food",
+          "url": "/media/provinces/hai-phong/food-3.jpg",
+          "credit": "Thang Nguyen from Nottingham, United Kingdom",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20b%C3%A8o%2C%20b%E1%BB%99t%20l%E1%BB%8Dc%2C%20nem%20chua.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Đất cảng - cửa ngõ ra biển của miền Bắc",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Chọi trâu Đồ Sơn",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "quang-ninh": [
+      {
+        "label": "Vịnh Hạ Long",
+        "type": "landmark",
+        "matched": {
+          "label": "Vịnh Hạ Long",
+          "type": "landmark",
+          "url": "/media/provinces/quang-ninh/landmark-0.jpg",
+          "credit": "Nhcuong81",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AThanh%20vinh%20nhin%20tu%20nui%20quyet.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Núi Yên Tử",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chả mực Hạ Long",
+        "type": "food",
+        "matched": {
+          "label": "Chả mực Hạ Long",
+          "type": "food",
+          "url": "/media/provinces/quang-ninh/food-2.jpg",
+          "credit": "Quyentruongrohgf",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACh%E1%BA%A3%20m%E1%BB%B1c%20H%E1%BA%A1%20Long%2C%20Qu%E1%BA%A3ng%20Ninh%2C%20Vi%E1%BB%87t%20Nam.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Sá sùng",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Đất mỏ than hơn một thế kỷ",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Yên Tử",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "hai-duong": [
+      {
+        "label": "Côn Sơn - Kiếp Bạc",
+        "type": "landmark",
+        "matched": {
+          "label": "Côn Sơn - Kiếp Bạc",
+          "type": "landmark",
+          "url": "/media/provinces/hai-duong/landmark-0.jpg",
+          "credit": "Handyhuy (thảo luận) 14:20, ngày 21 tháng 4 năm 2008 (UTC)",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ADen%20kiep%20bac.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Văn miếu Mao Điền",
+        "type": "landmark",
+        "matched": {
+          "label": "Văn miếu Mao Điền",
+          "type": "landmark",
+          "url": "/media/provinces/hai-duong/landmark-1-1.jpg",
+          "credit": "Viethavvh at Vietnamese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AV%C4%83n%20mi%E1%BA%BFu%20Mao%20%C4%90i%E1%BB%81n.jpg",
+          "title": "File:Văn miếu Mao Điền.jpg",
+          "query": "Văn miếu Mao Điền",
+          "score": 12,
+          "bytes": 188444
+        }
+      },
+      {
+        "label": "Bánh đậu xanh",
+        "type": "food",
+        "matched": {
+          "label": "Bánh đậu xanh",
+          "type": "food",
+          "url": "/media/provinces/hai-duong/food-2.jpg",
+          "credit": "MrMaThaMi",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABanh-Dau-Xanh.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Vải thiều Thanh Hà",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Đất học xứ Đông",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội đền Kiếp Bạc",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "bac-ninh": [
+      {
+        "label": "Chùa Dâu",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Đền Đô (Lý Bát Đế)",
+        "type": "landmark",
+        "matched": {
+          "label": "Đền Đô (Lý Bát Đế)",
+          "type": "landmark",
+          "url": "/media/provinces/bac-ninh/landmark-1.jpg",
+          "credit": "Truongson78",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%C4%90%E1%BB%81n%20%C4%90%C3%B4%20%C4%90%C3%ACnh%20B%E1%BA%A3ng.jpeg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bánh phu thê Đình Bảng",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Nem Bùi Xá",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Quan họ - di sản UNESCO",
+        "type": "culture",
+        "matched": {
+          "label": "Quan họ - di sản UNESCO",
+          "type": "culture",
+          "url": "/media/provinces/bac-ninh/culture-4.jpg",
+          "credit": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AQuan%20h%E1%BB%8D%20giao%20duy%C3%AAn%20-%20h%E1%BB%99i%20Lim%2C%20B%E1%BA%AFc%20Ninh.JPG",
+          "title": "File:Quan họ giao duyên - hội Lim, Bắc Ninh.JPG",
+          "query": "Quan họ",
+          "score": 10,
+          "bytes": 168010
+        }
+      },
+      {
+        "label": "Hội Lim",
+        "type": "festival",
+        "matched": {
+          "label": "Hội Lim",
+          "type": "festival",
+          "url": "/media/provinces/bac-ninh/festival-5.jpg",
+          "credit": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%A1nh%20%C4%91u%20-%20h%E1%BB%99i%20Lim%2C%20B%E1%BA%AFc%20Ninh.JPG",
+          "title": "File:Đánh đu - hội Lim, Bắc Ninh.JPG",
+          "query": "Hội Lim",
+          "score": 10,
+          "bytes": 209242
+        }
+      }
+    ],
+    "hung-yen": [
+      {
+        "label": "Phố Hiến cổ",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chùa Chuông",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Nhãn lồng Hưng Yên",
+        "type": "food",
+        "matched": {
+          "label": "Nhãn lồng Hưng Yên",
+          "type": "food",
+          "url": "/media/provinces/hung-yen/food-2.jpg",
+          "credit": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AR%E1%BB%95%20nh%C3%A3n%20l%E1%BB%93ng%20%E1%BB%9F%20nh%C3%A0%20m%C3%ACnh%20ng17th7n2022%20(1).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Tương Bần",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Phố Hiến - 'thứ nhất Kinh Kỳ, thứ nhì Phố Hiến'",
+        "type": "culture",
+        "matched": {
+          "label": "Phố Hiến - 'thứ nhất Kinh Kỳ, thứ nhì Phố Hiến'",
+          "type": "culture",
+          "url": "/media/provinces/hung-yen/culture-4.png",
+          "credit": "Kk123456123456",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AKit%20body%20Pho%20Hien%202023%20HOME%20FP.png",
+          "title": "File:Kit body Pho Hien 2023 HOME FP.png",
+          "query": "Phố Hiến",
+          "score": 8,
+          "bytes": 26915
+        }
+      },
+      {
+        "label": "Hội chùa Chuông",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "thai-binh": [
+      {
+        "label": "Chùa Keo Thái Bình",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Keo Thái Bình",
+          "type": "landmark",
+          "url": "/media/provinces/thai-binh/landmark-0.jpg",
+          "credit": "Daaé",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AChua%20Keo%201.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Đền Trần",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh cáy",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Canh cá Quỳnh Côi",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Chiếu cói Hới",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội chùa Keo",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "nam-dinh": [
+      {
+        "label": "Đền Trần",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chùa Phổ Minh",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Phổ Minh",
+          "type": "landmark",
+          "url": "/media/provinces/nam-dinh/landmark-1.jpg",
+          "credit": "Mai Lan",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1p%20ch%C3%B9a%20Ph%E1%BB%95%20Minh%20-%20Nam%20%C4%90%E1%BB%8Bnh%202%20(3886168636).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Phở bò Nam Định",
+        "type": "food",
+        "matched": {
+          "label": "Phở bò Nam Định",
+          "type": "food",
+          "url": "/media/provinces/nam-dinh/food-2.jpg",
+          "credit": "Blue Lotus",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AMaking%20stock%20for%20pho%20bo.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bánh cuốn",
+        "type": "food",
+        "matched": {
+          "label": "Bánh cuốn",
+          "type": "food",
+          "url": "/media/provinces/nam-dinh/food-3.jpg",
+          "credit": "Lưu Ly",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABanh%20cuon.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Kinh đô Thiên Trường nhà Trần",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội đền Trần - Khai ấn",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ha-nam": [
+      {
+        "label": "Chùa Tam Chúc",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chùa Bà Đanh",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cá kho Đại Hoàng",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bánh cuốn Phủ Lý",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Hát dậm Quyển Sơn",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội chùa Bà Đanh",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ninh-binh": [
+      {
+        "label": "Quần thể Tràng An",
+        "type": "landmark",
+        "matched": {
+          "label": "Quần thể Tràng An",
+          "type": "landmark",
+          "url": "/media/provinces/ninh-binh/landmark-0.jpg",
+          "credit": "BFDI21O",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AQu%E1%BA%A7n%20th%E1%BB%83%20T%C6%B0%E1%BB%A3ng%20%C4%91%C3%A0i%20B%C3%A0%20m%E1%BA%B9%20Vi%E1%BB%87t%20Nam%20anh%20h%C3%B9ng.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Tam Cốc - Bích Động",
+        "type": "landmark",
+        "matched": {
+          "label": "Tam Cốc - Bích Động",
+          "type": "landmark",
+          "url": "/media/provinces/ninh-binh/landmark-1.jpg",
+          "credit": "Jakub Hałun",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABich%20Dong%20Pagoda%2C%20Ninh%20Binh%2C%20Vietnam%2C%2020240203%201126%205619.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Thịt dê núi",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Cơm cháy",
+        "type": "food",
+        "matched": {
+          "label": "Cơm cháy",
+          "type": "food",
+          "url": "/media/provinces/ninh-binh/food-3.jpg",
+          "credit": "Dongson.vmvn at Vietnamese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%C6%A1m%20ch%C3%A1y%20th%E1%BB%8Bt%20d%C3%AA%20Ninh%20B%C3%ACnh.JPG",
+          "title": "File:Cơm cháy thịt dê Ninh Bình.JPG",
+          "query": "Cơm cháy",
+          "score": 10,
+          "bytes": 122136
+        }
+      },
+      {
+        "label": "Kinh đô Hoa Lư (968-1010)",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội Trường Yên",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "vinh-phuc": [
+      {
+        "label": "Tam Đảo",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Đền Tây Thiên",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Su su Tam Đảo",
+        "type": "food",
+        "matched": {
+          "label": "Su su Tam Đảo",
+          "type": "food",
+          "url": "/media/provinces/vinh-phuc/food-2.jpg",
+          "credit": "Sinhphuochoang1148",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AQua%20su%20su%20xanh%20tuoi%20tren%20cay%20o%20Viet%20Nam.jpg",
+          "title": "File:Qua su su xanh tuoi tren cay o Viet Nam.jpg",
+          "query": "Su su Tam Đảo",
+          "score": 9.5,
+          "bytes": 361021
+        }
+      },
+      {
+        "label": "Gà đồi Tam Đảo",
+        "type": "food",
+        "matched": {
+          "label": "Gà đồi Tam Đảo",
+          "type": "food",
+          "url": "/media/provinces/vinh-phuc/food-3.jpg",
+          "credit": "Ruanyancang",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AG%C3%A0%20%C4%91%E1%BB%93i%20Thung%20Nham.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Tam Đảo - 'Đà Lạt của miền Bắc'",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội Tây Thiên",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "bac-giang": [
+      {
+        "label": "Chùa Vĩnh Nghiêm",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Vĩnh Nghiêm",
+          "type": "landmark",
+          "url": "/media/provinces/bac-giang/landmark-0.jpg",
+          "credit": "ngocchat1014",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a%20V%C4%A9nh%20Nghi%C3%AAm%20-%20Y%C3%AAn%20D%C5%A9ng%20-%20B%E1%BA%AFc%20Giang%20-%20panoramio%20(24).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Tây Yên Tử",
+        "type": "landmark",
+        "matched": {
+          "label": "Tây Yên Tử",
+          "type": "landmark",
+          "url": "/media/provinces/bac-giang/landmark-1.jpg",
+          "credit": "Drägü",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AOrestes%20sp.%20'Tay%20Yen%20Tu'.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Vải thiều Lục Ngạn",
+        "type": "food",
+        "matched": {
+          "label": "Vải thiều Lục Ngạn",
+          "type": "food",
+          "url": "/media/provinces/bac-giang/food-2.jpg",
+          "credit": "Vao88cloud",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AQua%20vai%20thieu%20bac%20giang.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Gà đồi Yên Thế",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Phật giáo Trúc Lâm",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội chùa Vĩnh Nghiêm",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "thai-nguyen": [
+      {
+        "label": "Hồ Núi Cốc",
+        "type": "landmark",
+        "matched": {
+          "label": "Hồ Núi Cốc",
+          "type": "landmark",
+          "url": "/media/provinces/thai-nguyen/landmark-0.jpg",
+          "credit": "Nguyễn Thanh Quang",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BB%93%20N%C3%BAi%20C%E1%BB%91c.JPG",
+          "title": "File:Hồ Núi Cốc.JPG",
+          "query": "Hồ Núi Cốc",
+          "score": 10,
+          "bytes": 111228
+        }
+      },
+      {
+        "label": "ATK Định Hoá",
+        "type": "landmark",
+        "matched": {
+          "label": "ATK Định Hoá",
+          "type": "landmark",
+          "url": "/media/provinces/thai-nguyen/landmark-1.jpg",
+          "credit": "Minhminh284",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AATK%20DINH%20HOA.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Trà Tân Cương",
+        "type": "food",
+        "matched": {
+          "label": "Trà Tân Cương",
+          "type": "food",
+          "url": "/media/provinces/thai-nguyen/food-2.jpg",
+          "credit": "Quạ Con",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATr%C3%A0%20My%20Idol.jpg",
+          "title": "File:Trà My Idol.jpg",
+          "query": "Trà",
+          "score": 6,
+          "bytes": 179351
+        }
+      },
+      {
+        "label": "Bánh chưng Bờ Đậu",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Vùng chè lớn nhất cả nước",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội trà Thái Nguyên",
+        "type": "festival",
+        "matched": {
+          "label": "Lễ hội trà Thái Nguyên",
+          "type": "festival",
+          "url": "/media/provinces/thai-nguyen/festival-5.jpg",
+          "credit": "Phanson28",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AL%E1%BB%85%20h%E1%BB%99i%20Tr%C3%A0%20hoa%20v%C3%A0ng%20huy%E1%BB%87n%20Ba%20Ch%E1%BA%BD.jpg",
+          "title": "File:Lễ hội Trà hoa vàng huyện Ba Chẽ.jpg",
+          "query": "Lễ hội trà",
+          "score": 10,
+          "bytes": 280086
+        }
+      }
+    ],
+    "phu-tho": [
+      {
+        "label": "Đền Hùng",
+        "type": "landmark",
+        "matched": {
+          "label": "Đền Hùng",
+          "type": "landmark",
+          "url": "/media/provinces/phu-tho/landmark-0.jpg",
+          "credit": "Johnlemon (Flickr)",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%C4%90%E1%BB%81n%20H%C3%B9ng%2C%20Ph%C3%BA%20Th%E1%BB%8D%20(1).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Đền Mẫu Âu Cơ",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Thịt chua Thanh Sơn",
+        "type": "food",
+        "matched": {
+          "label": "Thịt chua Thanh Sơn",
+          "type": "food",
+          "url": "/media/provinces/phu-tho/food-2.jpg",
+          "credit": "Northern Vietnam",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%E1%BB%8Bt%20chua%20Thanh%20S%C6%A1n%20trong%20%E1%BB%91ng%20n%E1%BB%A9a.jpg",
+          "title": "File:Thịt chua Thanh Sơn trong ống nứa.jpg",
+          "query": "Thịt chua Thanh Sơn",
+          "score": 12,
+          "bytes": 193091
+        }
+      },
+      {
+        "label": "Bưởi Đoan Hùng",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Hát Xoan - di sản UNESCO",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Giỗ Tổ Hùng Vương",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "tuyen-quang": [
+      {
+        "label": "Khu di tích Tân Trào",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Hồ Thác Bà",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cam sành Hàm Yên",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Thịt trâu gác bếp",
+        "type": "food",
+        "matched": {
+          "label": "Thịt trâu gác bếp",
+          "type": "food",
+          "url": "/media/provinces/tuyen-quang/food-3.jpg",
+          "credit": "Cabokho",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%E1%BB%8Bt%20tr%C3%A2u%20g%C3%A1c%20b%E1%BA%BFp%20Lam%20S%C6%A1n%20Food.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Quốc dân Đại hội Tân Trào 1945",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Thành Tuyên",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "yen-bai": [
+      {
+        "label": "Ruộng bậc thang Mù Cang Chải",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Hồ Thác Bà",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cốm Mường Lò",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Gà đồi Văn Chấn",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Văn hoá người Thái, H'Mông, Dao",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội Mường Lò",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "lao-cai": [
+      {
+        "label": "Sa Pa & Fansipan",
+        "type": "landmark",
+        "matched": {
+          "label": "Sa Pa & Fansipan",
+          "type": "landmark",
+          "url": "/media/provinces/lao-cai/landmark-0.jpg",
+          "credit": "Vivu Vietnam",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AFansipan%20Summit%203143m%20aerial%20view%20Sa%20Pa%20Lao%20Cai%20Vietnam.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bắc Hà",
+        "type": "landmark",
+        "matched": {
+          "label": "Bắc Hà",
+          "type": "landmark",
+          "url": "/media/provinces/lao-cai/landmark-1.jpg",
+          "credit": "Truth'soutthere",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABuildings%20in%20B%E1%BA%AFc%20H%C3%A0%2C%20Vietnam%20-%2020131027.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Thắng cố",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Cơm lam",
+        "type": "food",
+        "matched": {
+          "label": "Cơm lam",
+          "type": "food",
+          "url": "/media/provinces/lao-cai/food-3.jpg",
+          "credit": "Lam Nguyen from Ho Chi Minh City, Vietnam",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%C6%A1m%20lam%20T%C3%A2y%20Nguy%C3%AAn.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Giao thoa hơn 25 dân tộc",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội chợ Bắc Hà",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "lai-chau": [
+      {
+        "label": "Đèo Ô Quy Hồ",
+        "type": "landmark",
+        "matched": {
+          "label": "Đèo Ô Quy Hồ",
+          "type": "landmark",
+          "url": "/media/provinces/lai-chau/landmark-0.jpg",
+          "credit": "Liftold (thảo luận)",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%A8o%20%C3%94%20Quy%20H%E1%BB%93%201.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Mường Tè",
+        "type": "landmark",
+        "matched": {
+          "label": "Mường Tè",
+          "type": "landmark",
+          "url": "/media/provinces/lai-chau/landmark-1.jpg",
+          "credit": "Tiên Ông",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AX%C3%A3%20M%C6%B0%E1%BB%9Dng%20T%C3%A8%2C%20M%C6%B0%E1%BB%9Dng%20T%C3%A8%2C%20Lai%20Ch%C3%A2u%2C%20Vietnam%20-%20panoramio.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Cơm lam",
+        "type": "food",
+        "matched": {
+          "label": "Cơm lam",
+          "type": "food",
+          "url": "/media/provinces/lai-chau/food-2.jpg",
+          "credit": "vi:User:Alohaohana1994",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%C6%A1m%20lam%205.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Cá bống vùi tro",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Văn hoá Thái, H'Mông, Hà Nhì",
+        "type": "culture",
+        "matched": {
+          "label": "Văn hoá Thái, H'Mông, Hà Nhì",
+          "type": "culture",
+          "url": "/media/provinces/lai-chau/culture-4.jpg",
+          "credit": "BEE Entertainment",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AHa%20Nhi%20in%20Khau%20Vi%20Ngoi%20Sao.jpg",
+          "title": "File:Ha Nhi in Khau Vi Ngoi Sao.jpg",
+          "query": "Hà Nhì",
+          "score": 8,
+          "bytes": 171199
+        }
+      },
+      {
+        "label": "Then Kin Pang",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "dien-bien": [
+      {
+        "label": "Đồi A1",
+        "type": "landmark",
+        "matched": {
+          "label": "Đồi A1",
+          "type": "landmark",
+          "url": "/media/provinces/dien-bien/landmark-0.jpg",
+          "credit": "Ioe2015",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BB%91%20b%E1%BB%99c%20ph%C3%A1%20%E1%BB%9F%20%C4%91%E1%BB%93i%20A1.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Hầm Đờ Cát",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cơm lam",
+        "type": "food",
+        "matched": {
+          "label": "Cơm lam",
+          "type": "food",
+          "url": "/media/provinces/dien-bien/food-2.jpg",
+          "credit": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AL%E1%BB%85%20h%E1%BB%99i%20%E1%BA%A9m%20th%E1%BB%B1c%20C%E1%BB%ADa%20Vi%E1%BB%87t%20th4n2023%20%C4%91%E1%BA%B7c%20s%E1%BA%A3n%20Gio%20An%2C%20c%C6%A1m%20lam%20%E1%BB%91ng%20tre%20(2).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Pa pỉnh tộp",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Chiến thắng Điện Biên Phủ 1954",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Hoa Ban",
+        "type": "festival",
+        "matched": {
+          "label": "Lễ hội Hoa Ban",
+          "type": "festival",
+          "url": "/media/provinces/dien-bien/festival-5.jpg",
+          "credit": "Ioe2015",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AL%E1%BB%85%20h%E1%BB%99i%20hoa%20ban%20%C4%90i%E1%BB%87n%20Bi%C3%AAn%202018.jpg",
+          "title": "File:Lễ hội hoa ban Điện Biên 2018.jpg",
+          "query": "Lễ hội Hoa Ban",
+          "score": 14,
+          "bytes": 161571
+        }
+      }
+    ],
+    "son-la": [
+      {
+        "label": "Mộc Châu",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Hồ thuỷ điện Sơn La",
+        "type": "landmark",
+        "matched": {
+          "label": "Hồ thuỷ điện Sơn La",
+          "type": "landmark",
+          "url": "/media/provinces/son-la/landmark-1.jpg",
+          "credit": "Ron0011",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BB%93%20Thu%E1%BB%B7%20%C4%90i%E1%BB%87n%20Th%C3%A1c%20M%C6%A1.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Sữa Mộc Châu",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Trâu gác bếp",
+        "type": "food",
+        "matched": {
+          "label": "Trâu gác bếp",
+          "type": "food",
+          "url": "/media/provinces/son-la/food-3.jpg",
+          "credit": "GiangLy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%E1%BB%8Bt%20tr%C3%A2u%20g%C3%A1c%20b%E1%BA%BFp%20T%E1%BA%A3%20Ph%C3%ACn%20H%E1%BB%93.jpg",
+          "title": "File:Thịt trâu gác bếp Tả Phìn Hồ.jpg",
+          "query": "Trâu gác bếp",
+          "score": 10,
+          "bytes": 190887
+        }
+      },
+      {
+        "label": "Xoè Thái - di sản UNESCO",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Mộc Châu",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "hoa-binh": [
+      {
+        "label": "Hồ Hoà Bình",
+        "type": "landmark",
+        "matched": {
+          "label": "Hồ Hoà Bình",
+          "type": "landmark",
+          "url": "/media/provinces/hoa-binh/landmark-0.jpg",
+          "credit": "Northern Vietnam",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BB%93%20th%E1%BB%A7y%20%C4%91i%E1%BB%87n%20H%C3%B2a%20B%C3%ACnh.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Mai Châu",
+        "type": "landmark",
+        "matched": {
+          "label": "Mai Châu",
+          "type": "landmark",
+          "url": "/media/provinces/hoa-binh/landmark-1.jpg",
+          "credit": "Steven C. Price",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ALaundry-Lady-in-Mai-Chau%2C-Vietnam.jpg",
+          "title": "File:Laundry-Lady-in-Mai-Chau,-Vietnam.jpg",
+          "query": "Mai Châu",
+          "score": 10,
+          "bytes": 120101
+        }
+      },
+      {
+        "label": "Cơm lam",
+        "type": "food",
+        "matched": {
+          "label": "Cơm lam",
+          "type": "food",
+          "url": "/media/provinces/hoa-binh/food-2.jpg",
+          "credit": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AL%E1%BB%85%20h%E1%BB%99i%20%E1%BA%A9m%20th%E1%BB%B1c%20C%E1%BB%ADa%20Vi%E1%BB%87t%20th4n2023%20%C4%91%E1%BA%B7c%20s%E1%BA%A3n%20Gio%20An%2C%20c%C6%A1m%20lam%20%E1%BB%91ng%20tre%20(1).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Mía tím",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Văn hoá Mường cổ",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Khai hạ Mường Bi",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ha-giang": [
+      {
+        "label": "Cột cờ Lũng Cú",
+        "type": "landmark",
+        "matched": {
+          "label": "Cột cờ Lũng Cú",
+          "type": "landmark",
+          "url": "/media/provinces/ha-giang/landmark-0.jpg",
+          "credit": "vi:User:Leminhel",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%E1%BB%99t%20c%E1%BB%9D%20L%C5%A9ng%20C%C3%BA%20-%20H%C3%A0%20Giang.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Đèo Mã Pí Lèng",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Mèn mén",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Cháo ấu tẩu",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Hơn 20 dân tộc",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Chợ tình Khâu Vai",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "cao-bang": [
+      {
+        "label": "Thác Bản Giốc",
+        "type": "landmark",
+        "matched": {
+          "label": "Thác Bản Giốc",
+          "type": "landmark",
+          "url": "/media/provinces/cao-bang/landmark-0.jpg",
+          "credit": "Viethavvh",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1c%20B%C3%A0%20Lake.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Pác Bó",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh cuốn Cao Bằng",
+        "type": "food",
+        "matched": {
+          "label": "Bánh cuốn Cao Bằng",
+          "type": "food",
+          "url": "/media/provinces/cao-bang/food-2.jpg",
+          "credit": "stu_spivack",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20cu%E1%BB%91n%20ch%E1%BA%A3%20l%E1%BB%A5a.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Hạt dẻ Trùng Khánh",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Nơi Bác Hồ về nước 1941",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội Pác Bó",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "bac-kan": [
+      {
+        "label": "Hồ Ba Bể",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Động Puông",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cá hồ Ba Bể",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Miến dong",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Văn hoá Tày cổ",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Lồng Tồng",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "lang-son": [
+      {
+        "label": "Ải Chi Lăng",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Động Tam Thanh",
+        "type": "landmark",
+        "matched": {
+          "label": "Động Tam Thanh",
+          "type": "landmark",
+          "url": "/media/provinces/lang-son/landmark-1.jpg",
+          "credit": "[Tycho]",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%C4%90%E1%BB%99ng%20Tam%20Thanh.JPG",
+          "title": "File:Động Tam Thanh.JPG",
+          "query": "Động Tam Thanh",
+          "score": 10,
+          "bytes": 182569
+        }
+      },
+      {
+        "label": "Vịt quay Lạng Sơn",
+        "type": "food",
+        "matched": {
+          "label": "Vịt quay Lạng Sơn",
+          "type": "food",
+          "url": "/media/provinces/lang-son/food-2.jpg",
+          "credit": "Hoangvanjidan",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3APh%E1%BB%9F%20v%E1%BB%8Bt%20quay.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Khau nhục",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Hát sli, then",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội đền Kỳ Cùng",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "thanh-hoa": [
+      {
+        "label": "Thành nhà Hồ",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Pù Luông",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Nem chua",
+        "type": "food",
+        "matched": {
+          "label": "Nem chua",
+          "type": "food",
+          "url": "/media/provinces/thanh-hoa/food-2.jpg",
+          "credit": "Bogiasamson",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ANem%20chua%20Thanh%20Hoa.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bánh đúc",
+        "type": "food",
+        "matched": {
+          "label": "Bánh đúc",
+          "type": "food",
+          "url": "/media/provinces/thanh-hoa/food-3.jpg",
+          "credit": "Memberofc1",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20%C4%91%C3%BAc.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Kinh đô Lam Kinh thời Hậu Lê",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Lam Kinh",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "nghe-an": [
+      {
+        "label": "Làng Sen quê Bác",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Biển Cửa Lò",
+        "type": "landmark",
+        "matched": {
+          "label": "Biển Cửa Lò",
+          "type": "landmark",
+          "url": "/media/provinces/nghe-an/landmark-1.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i%20bi%E1%BB%83n%20C%E1%BB%ADa%20L%C3%B2..jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Cháo lươn",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bánh mướt",
+        "type": "food",
+        "matched": {
+          "label": "Bánh mướt",
+          "type": "food",
+          "url": "/media/provinces/nghe-an/food-3.jpg",
+          "credit": "Hoangkid",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AS%C3%BAp%20l%C6%B0%C6%A1n%20%26%20b%C3%A1nh%20m%C6%B0%E1%BB%9Bt.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Quê hương Hồ Chí Minh",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội làng Sen",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ha-tinh": [
+      {
+        "label": "Ngã ba Đồng Lộc",
+        "type": "landmark",
+        "matched": {
+          "label": "Ngã ba Đồng Lộc",
+          "type": "landmark",
+          "url": "/media/provinces/ha-tinh/landmark-0.jpg",
+          "credit": "Khoitran1957",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ANga%20Ba%20Dong%20Loc.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Biển Thiên Cầm",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Kẹo cu đơ",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bánh đa",
+        "type": "food",
+        "matched": {
+          "label": "Bánh đa",
+          "type": "food",
+          "url": "/media/provinces/ha-tinh/food-3.jpg",
+          "credit": "Nguyễn Thanh Quang",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20u%C3%B4i%20k%E1%BA%B9p%20b%C3%A1nh%20%C4%91a.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Đại thi hào Nguyễn Du - Tiên Điền",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội chùa Hương Tích",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "quang-binh": [
+      {
+        "label": "Phong Nha - Kẻ Bàng",
+        "type": "landmark",
+        "matched": {
+          "label": "Phong Nha - Kẻ Bàng",
+          "type": "landmark",
+          "url": "/media/provinces/quang-binh/landmark-0.jpg",
+          "credit": "[Tycho] talk , http://shansov.net",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3APhong%20Nha-Ke%20Bang%20cave3.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Sơn Đoòng",
+        "type": "landmark",
+        "matched": {
+          "label": "Sơn Đoòng",
+          "type": "landmark",
+          "url": "/media/provinces/quang-binh/landmark-1.jpg",
+          "credit": "Doug Knuth from Woodstock, IL",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ASon%20Doong%20Cave%201.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bánh bột lọc",
+        "type": "food",
+        "matched": {
+          "label": "Bánh bột lọc",
+          "type": "food",
+          "url": "/media/provinces/quang-binh/food-2.jpg",
+          "credit": "Viethavvh at Vietnamese Wikipedia",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABanh%20bot%20loc.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Khoai deo",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Quê Đại tướng Võ Nguyên Giáp",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội hang động",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "quang-tri": [
+      {
+        "label": "Thành cổ Quảng Trị",
+        "type": "landmark",
+        "matched": {
+          "label": "Thành cổ Quảng Trị",
+          "type": "landmark",
+          "url": "/media/provinces/quang-tri/landmark-0.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A0nh%20c%E1%BB%95%20Qu%E1%BA%A3ng%20Tr%E1%BB%8B%202.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Địa đạo Vịnh Mốc",
+        "type": "landmark",
+        "matched": {
+          "label": "Địa đạo Vịnh Mốc",
+          "type": "landmark",
+          "url": "/media/provinces/quang-tri/landmark-1.jpg",
+          "credit": "LÊ TẤN LỘC",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABom%20%C4%91%E1%BA%A1n%20M%E1%BB%B9%20%E1%BB%9F%20%C4%91%E1%BB%8Ba%20%C4%91%E1%BA%A1o%20V%E1%BB%8Bnh%20M%E1%BB%91c.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bún hến Mai Xá",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Cháo bột",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Vĩ tuyến 17 - giới tuyến lịch sử",
+        "type": "culture",
+        "matched": {
+          "label": "Vĩ tuyến 17 - giới tuyến lịch sử",
+          "type": "culture",
+          "url": "/media/provinces/quang-tri/culture-4.jpg",
+          "credit": "LÊ TẤN LỘC at Vietnamese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ANh%C3%A0%20tr%C6%B0ng%20b%C3%A0y%20V%C4%A9%20tuy%E1%BA%BFn%2017.JPG",
+          "title": "File:Nhà trưng bày Vĩ tuyến 17.JPG",
+          "query": "Vĩ tuyến 17",
+          "score": 9,
+          "bytes": 159680
+        }
+      },
+      {
+        "label": "Lễ hội thả đèn Hiền Lương",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "thua-thien-hue": [
+      {
+        "label": "Đại Nội Huế",
+        "type": "landmark",
+        "matched": {
+          "label": "Đại Nội Huế",
+          "type": "landmark",
+          "url": "/media/provinces/thua-thien-hue/landmark-0.jpg",
+          "credit": "Pham hieu 94",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AHi%E1%BB%83n%20L%C3%A2m%20C%C3%A1c%20-%20%C4%90%E1%BA%A1i%20N%E1%BB%99i%20Hu%E1%BA%BF(1).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Chùa Thiên Mụ",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Thiên Mụ",
+          "type": "landmark",
+          "url": "/media/provinces/thua-thien-hue/landmark-1.jpg",
+          "credit": "Chainwit.",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a%20Thi%C3%AAn%20M%E1%BB%A5%20-%20Hu%E1%BA%BF%20(2024)%20-%20img%2006.jpg",
+          "title": "File:Chùa Thiên Mụ - Huế (2024) - img 06.jpg",
+          "query": "Chùa Thiên Mụ",
+          "score": 9,
+          "bytes": 200293
+        }
+      },
+      {
+        "label": "Bún bò Huế",
+        "type": "food",
+        "matched": {
+          "label": "Bún bò Huế",
+          "type": "food",
+          "url": "/media/provinces/thua-thien-hue/food-2.jpg",
+          "credit": "Phương Huy (thảo luận)",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%BAn%20b%C3%B2%20b%E1%BA%AFp%20Nguy%E1%BB%85n%20S%C6%A1n%20n%C4%83m%202018.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bánh bèo",
+        "type": "food",
+        "matched": {
+          "label": "Bánh bèo",
+          "type": "food",
+          "url": "/media/provinces/thua-thien-hue/food-3.jpg",
+          "credit": "Nha Nghi La from Ho Chi Minh, Viet Nam",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20b%C3%A8o%20ch%C3%A9n.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Nhã nhạc cung đình - UNESCO",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Festival Huế",
+        "type": "festival",
+        "matched": {
+          "label": "Festival Huế",
+          "type": "festival",
+          "url": "/media/provinces/thua-thien-hue/festival-5.jpg",
+          "credit": "Sijysuis",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AEn%20concert%20au%20festival%20de%20Hu%C3%A9%20(Vietnam)%20avril%202012.jpg",
+          "title": "File:En concert au festival de Hué (Vietnam) avril 2012.jpg",
+          "query": "Festival Huế",
+          "score": 7,
+          "bytes": 56139
+        }
+      }
+    ],
+    "da-nang": [
+      {
+        "label": "Bán đảo Sơn Trà",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Ngũ Hành Sơn",
+        "type": "landmark",
+        "matched": {
+          "label": "Ngũ Hành Sơn",
+          "type": "landmark",
+          "url": "/media/provinces/da-nang/landmark-1.jpg",
+          "credit": "yuichiro anazawa",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AM%E1%BB%B9%20An%2C%20Ng%C5%A9%20H%C3%A0nh%20S%C6%A1n%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng%2C%20Vietnam%20-%20panoramio.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Mì Quảng",
+        "type": "food",
+        "matched": {
+          "label": "Mì Quảng",
+          "type": "food",
+          "url": "/media/provinces/da-nang/food-2.jpg",
+          "credit": "Christopher Crouzet",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AM%C3%AC%20Qu%E1%BA%A3ng%2C%20Da%20Nang%2C%20Vietnam.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Bánh xèo",
+        "type": "food",
+        "matched": {
+          "label": "Bánh xèo",
+          "type": "food",
+          "url": "/media/provinces/da-nang/food-3.jpg",
+          "credit": "Kent Wang from Austin, TX",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20x%C3%A8o%201.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Di sản Chăm tại bảo tàng Điêu khắc",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội pháo hoa quốc tế",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "quang-nam": [
+      {
+        "label": "Phố cổ Hội An",
+        "type": "landmark",
+        "matched": {
+          "label": "Phố cổ Hội An",
+          "type": "landmark",
+          "url": "/media/provinces/quang-nam/landmark-0.jpg",
+          "credit": "LÊ TẤN LỘC",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3APh%E1%BB%91%20c%E1%BB%95%20H%E1%BB%99i%20An%203.JPG",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Thánh địa Mỹ Sơn",
+        "type": "landmark",
+        "matched": {
+          "label": "Thánh địa Mỹ Sơn",
+          "type": "landmark",
+          "url": "/media/provinces/quang-nam/landmark-1.jpg",
+          "credit": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1nh%20%C4%91%E1%BB%8Ba%20M%E1%BB%B9%20S%C6%A1n%2C%20khu%20C-B-D.JPG",
+          "title": "File:Thánh địa Mỹ Sơn, khu C-B-D.JPG",
+          "query": "Thánh địa Mỹ Sơn",
+          "score": 12,
+          "bytes": 258291
+        }
+      },
+      {
+        "label": "Cao lầu",
+        "type": "food",
+        "matched": {
+          "label": "Cao lầu",
+          "type": "food",
+          "url": "/media/provinces/quang-nam/food-2.jpg",
+          "credit": "ansieee",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACao%20l%E1%BA%A7u.jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Mì Quảng",
+        "type": "food",
+        "matched": {
+          "label": "Mì Quảng",
+          "type": "food",
+          "url": "/media/provinces/quang-nam/food-3.jpg",
+          "credit": "Phương Huy (thảo luận)",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AM%C3%AC%20Qu%E1%BA%A3ng%20chay%2C%20th%C3%A1ng%209%20n%C4%83m%202018%20(1).jpg",
+          "title": "đã có",
+          "query": "existing",
+          "score": 0
+        }
+      },
+      {
+        "label": "Đô thị cổ Hội An - UNESCO",
+        "type": "culture",
+        "matched": {
+          "label": "Đô thị cổ Hội An - UNESCO",
+          "type": "culture",
+          "url": "/media/provinces/quang-nam/culture-4.jpg",
+          "credit": "Pr Farlow",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AUNESCO.Celebration.2023.jpg",
+          "title": "File:UNESCO.Celebration.2023.jpg",
+          "query": "UNESCO",
+          "score": 6,
+          "bytes": 112644
+        }
+      },
+      {
+        "label": "Đêm rằm Hội An",
+        "type": "festival",
+        "matched": {
+          "label": "Đêm rằm Hội An",
+          "type": "festival",
+          "url": "/media/provinces/quang-nam/festival-5.jpg",
+          "credit": "Liftold (thảo luận)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%AAm%20r%E1%BA%B1m%20Ph%E1%BB%91%20C%E1%BB%95.JPG",
+          "title": "File:Đêm rằm Phố Cổ.JPG",
+          "query": "Đêm rằm",
+          "score": 8,
+          "bytes": 138264
+        }
+      }
+    ],
+    "quang-ngai": [
+      {
+        "label": "Đảo Lý Sơn",
+        "type": "landmark",
+        "matched": {
+          "label": "Đảo Lý Sơn",
+          "type": "landmark",
+          "url": "/media/provinces/quang-ngai/landmark-0.jpg",
+          "credit": "VuTuanHung1804",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%E1%BB%95ng%20ch%C3%A0o%20tr%C3%AAn%20Huy%E1%BB%87n%20%C4%90%E1%BA%A3o%20L%C3%BD%20S%C6%A1n%20-%20Qu%E1%BA%A3ng%20Ng%C3%A3i.jpg",
+          "title": "File:Cổng chào trên Huyện Đảo Lý Sơn - Quảng Ngãi.jpg",
+          "query": "Đảo Lý Sơn",
+          "score": 8,
+          "bytes": 210907
+        }
+      },
+      {
+        "label": "Chùa Thiên Ấn",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Thiên Ấn",
+          "type": "landmark",
+          "url": "/media/provinces/quang-ngai/landmark-1.jpg",
+          "credit": "Daoduyan09",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%E1%BB%95ng%20ch%C3%B9a%20Thi%C3%AAn%20%E1%BA%A4n.jpg",
+          "title": "File:Cổng chùa Thiên Ấn.jpg",
+          "query": "Chùa Thiên Ấn",
+          "score": 10,
+          "bytes": 258942
+        }
+      },
+      {
+        "label": "Kẹo gương",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Mạch nha Thi Phổ",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Di tích Sơn Mỹ",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Lý Sơn",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "binh-dinh": [
+      {
+        "label": "Tháp Bánh Ít",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Ghềnh Ráng - Quy Nhơn",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh xèo tôm nhảy",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bánh ít lá gai",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Võ Bình Định",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Tây Sơn",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "phu-yen": [
+      {
+        "label": "Ghềnh Đá Đĩa",
+        "type": "landmark",
+        "matched": {
+          "label": "Ghềnh Đá Đĩa",
+          "type": "landmark",
+          "url": "/media/provinces/phu-yen/landmark-0.jpg",
+          "credit": "Việt Nguyễn",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AGh%E1%BB%81nh%20%C4%91%C3%A1%20%C4%91%C4%A9a%20ph%C3%BA%20y%C3%AAn.jpeg",
+          "title": "File:Ghềnh đá đĩa phú yên.jpeg",
+          "query": "Ghềnh Đá Đĩa",
+          "score": 11,
+          "bytes": 197819
+        }
+      },
+      {
+        "label": "Vịnh Vũng Rô",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cá ngừ đại dương",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bánh canh chả cá",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Xứ 'hoa vàng cỏ xanh'",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội cầu ngư",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "khanh-hoa": [
+      {
+        "label": "Vịnh Nha Trang",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Tháp Bà Ponagar",
+        "type": "landmark",
+        "matched": {
+          "label": "Tháp Bà Ponagar",
+          "type": "landmark",
+          "url": "/media/provinces/khanh-hoa/landmark-1.jpg",
+          "credit": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1p%20b%C3%A0%20Ponagar.JPG",
+          "title": "File:Tháp bà Ponagar.JPG",
+          "query": "Tháp Bà Ponagar",
+          "score": 10,
+          "bytes": 156924
+        }
+      },
+      {
+        "label": "Nem nướng Ninh Hoà",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bún sứa",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Văn hoá Chăm Ponagar",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Tháp Bà",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ninh-thuan": [
+      {
+        "label": "Vịnh Vĩnh Hy",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Tháp Poklong Garai",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Nho Ninh Thuận",
+        "type": "food",
+        "matched": {
+          "label": "Nho Ninh Thuận",
+          "type": "food",
+          "url": "/media/provinces/ninh-thuan/food-2.jpg",
+          "credit": "Bánhmỳchảo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AY%20Pha%20Nho%20cemetery%20front.jpg",
+          "title": "File:Y Pha Nho cemetery front.jpg",
+          "query": "Nho",
+          "score": 6,
+          "bytes": 438325
+        }
+      },
+      {
+        "label": "Thịt dê",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Văn hoá Chăm sống động",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Kate Chăm",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "binh-thuan": [
+      {
+        "label": "Đồi cát Mũi Né",
+        "type": "landmark",
+        "matched": {
+          "label": "Đồi cát Mũi Né",
+          "type": "landmark",
+          "url": "/media/provinces/binh-thuan/landmark-0.jpg",
+          "credit": "choi kwangmo",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A20180411-23M%C5%A9i%20N%C3%A9%20%C4%90%E1%BB%93i%20C%C3%A1t%20Tr%E1%BA%AFng%20tour%20truck.jpg",
+          "title": "File:20180411-23Mũi Né Đồi Cát Trắng tour truck.jpg",
+          "query": "Đồi cát Mũi Né",
+          "score": 8,
+          "bytes": 172072
+        }
+      },
+      {
+        "label": "Làng chài Phan Thiết",
+        "type": "landmark",
+        "matched": {
+          "label": "Làng chài Phan Thiết",
+          "type": "landmark",
+          "url": "/media/provinces/binh-thuan/landmark-1.jpg",
+          "credit": "Đông Sơn (thảo luận)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AL%C3%A0ng%20ch%C3%A0i%20%E1%BB%9F%20M%C5%A9i%20N%C3%A9%2C%20Phan%20Thi%E1%BA%BFt%2C%20B%C3%ACnh%20Thu%E1%BA%ADn.JPG",
+          "title": "File:Làng chài ở Mũi Né, Phan Thiết, Bình Thuận.JPG",
+          "query": "Làng chài Phan Thiết",
+          "score": 9.5,
+          "bytes": 175260
+        }
+      },
+      {
+        "label": "Bánh căn",
+        "type": "food",
+        "matched": {
+          "label": "Bánh căn",
+          "type": "food",
+          "url": "/media/provinces/binh-thuan/food-2.jpg",
+          "credit": "Memberofc1",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20c%C4%83n%201.jpg",
+          "title": "File:Bánh căn 1.jpg",
+          "query": "Bánh căn",
+          "score": 8,
+          "bytes": 35391
+        }
+      },
+      {
+        "label": "Mực một nắng",
+        "type": "food",
+        "matched": {
+          "label": "Mực một nắng",
+          "type": "food",
+          "url": "/media/provinces/binh-thuan/food-3.jpg",
+          "credit": "Phương Huy",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3APhan%20Thi%E1%BA%BFt%20ng25th7n2023%20(m%E1%BB%B1c%20m%E1%BB%99t%20n%E1%BA%AFng%20Phan%20Thi%E1%BA%BFt)%20(2).jpg",
+          "title": "File:Phan Thiết ng25th7n2023 (mực một nắng Phan Thiết) (2).jpg",
+          "query": "Mực một nắng",
+          "score": 10,
+          "bytes": 354110
+        }
+      },
+      {
+        "label": "Nước mắm Phan Thiết",
+        "type": "culture",
+        "matched": {
+          "label": "Nước mắm Phan Thiết",
+          "type": "culture",
+          "url": "/media/provinces/binh-thuan/culture-4.jpg",
+          "credit": "vi:User:Bdanh",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AN%C6%B0%E1%BB%9Bc%20m%E1%BA%AFm%20bottle.JPG",
+          "title": "File:Nước mắm bottle.JPG",
+          "query": "Category:Nước mắm",
+          "score": 8,
+          "bytes": 204360
+        }
+      },
+      {
+        "label": "Lễ hội Kate Chăm",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "kon-tum": [
+      {
+        "label": "Nhà thờ gỗ Kon Tum",
+        "type": "landmark",
+        "matched": {
+          "label": "Nhà thờ gỗ Kon Tum",
+          "type": "landmark",
+          "url": "/media/provinces/kon-tum/landmark-0.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%AAn%20trong%20nh%C3%A0%20th%E1%BB%9D%20g%E1%BB%97%20%E1%BB%9F%20Kon%20Tum.jpg",
+          "title": "File:Bên trong nhà thờ gỗ ở Kon Tum.jpg",
+          "query": "Nhà thờ gỗ",
+          "score": 12,
+          "bytes": 292309
+        }
+      },
+      {
+        "label": "Cầu treo Kon Klor",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Gỏi lá",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Cơm lam",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Văn hoá Bahnar, Gia Rai",
+        "type": "culture",
+        "matched": {
+          "label": "Văn hoá Bahnar, Gia Rai",
+          "type": "culture",
+          "url": "/media/provinces/kon-tum/culture-4.png",
+          "credit": "Dr. Blofeld",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AGia%20Rai%20District.png",
+          "title": "File:Gia Rai District.png",
+          "query": "Gia Rai",
+          "score": 8,
+          "bytes": 5175
+        }
+      },
+      {
+        "label": "Lễ hội cồng chiêng",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "gia-lai": [
+      {
+        "label": "Biển Hồ",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Núi lửa Chư Đăng Ya",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Phở khô Gia Lai",
+        "type": "food",
+        "matched": {
+          "label": "Phở khô Gia Lai",
+          "type": "food",
+          "url": "/media/provinces/gia-lai/food-2.jpg",
+          "credit": "Phương Huy (thảo luận)",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3APh%E1%BB%9F%20kh%C3%B4%20Gia%20Lai%20rau%20s%E1%BB%91ng%20%E1%BB%9F%20T%C3%A2n%20Ph%C3%BA%20(7).jpg",
+          "title": "File:Phở khô Gia Lai rau sống ở Tân Phú (7).jpg",
+          "query": "Phở khô Gia Lai",
+          "score": 9.5,
+          "bytes": 307210
+        }
+      },
+      {
+        "label": "Bò một nắng",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Cồng chiêng Gia Rai",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội cồng chiêng",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "dak-lak": [
+      {
+        "label": "Buôn Ma Thuột",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Hồ Lắk",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cà phê Buôn Ma Thuột",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bánh ướt",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Ê Đê, M'Nông, Ba Na",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội cà phê",
+        "type": "festival",
+        "matched": {
+          "label": "Lễ hội cà phê",
+          "type": "festival",
+          "url": "/media/provinces/dak-lak/festival-5.jpg",
+          "credit": "JacobDavis19912000",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3APh%C3%A1o%20b%C3%B4ng%20trong%20l%E1%BB%85%20h%E1%BB%99i%20c%C3%A0%20ph%C3%AA.jpg",
+          "title": "File:Pháo bông trong lễ hội cà phê.jpg",
+          "query": "Lễ hội cà phê",
+          "score": 11,
+          "bytes": 91803
+        }
+      }
+    ],
+    "dak-nong": [
+      {
+        "label": "Hồ Tà Đùng",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Thác Dray Sáp",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cà phê Đắk Nông",
+        "type": "food",
+        "matched": {
+          "label": "Cà phê Đắk Nông",
+          "type": "food",
+          "url": "/media/provinces/dak-nong/food-2.jpg",
+          "credit": "Okinawa Coffee Saigon",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%C3%A0%20Ph%C3%AA%20S%E1%BB%AFa%20%C4%90%C3%A1%20V%E1%BB%8B%20Hazelnut.jpg",
+          "title": "File:Cà Phê Sữa Đá Vị Hazelnut.jpg",
+          "query": "Category:Cà phê",
+          "score": 8,
+          "bytes": 135833
+        }
+      },
+      {
+        "label": "Hạt điều",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "M'Nông, Ê Đê, Ma",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội cồng chiêng",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "lam-dong": [
+      {
+        "label": "Đà Lạt",
+        "type": "landmark",
+        "matched": {
+          "label": "Đà Lạt",
+          "type": "landmark",
+          "url": "/media/provinces/lam-dong/landmark-0.jpg",
+          "credit": "Tuong Lam Photos",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ADa%20Lat%20-%20Viet%20Nam.jpg",
+          "title": "File:Da Lat - Viet Nam.jpg",
+          "query": "Đà Lạt",
+          "score": 10,
+          "bytes": 150103
+        }
+      },
+      {
+        "label": "Núi Langbiang",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh mì xíu mại",
+        "type": "food",
+        "matched": {
+          "label": "Bánh mì xíu mại",
+          "type": "food",
+          "url": "/media/provinces/lam-dong/food-2.jpg",
+          "credit": "Nummymuffin",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i-meatball-sandwich.jpg",
+          "title": "File:Bánh mì xíu mại-meatball-sandwich.jpg",
+          "query": "Bánh mì xíu mại",
+          "score": 12,
+          "bytes": 139682
+        }
+      },
+      {
+        "label": "Dâu tây Đà Lạt",
+        "type": "food",
+        "matched": {
+          "label": "Dâu tây Đà Lạt",
+          "type": "food",
+          "url": "/media/provinces/lam-dong/food-3.jpg",
+          "credit": "Hohoaihuyenww918",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ADau-tay-viet-nam.jpg",
+          "title": "File:Dau-tay-viet-nam.jpg",
+          "query": "Dâu tây Đà Lạt",
+          "score": 10,
+          "bytes": 640601
+        }
+      },
+      {
+        "label": "Kiến trúc Pháp cổ Đà Lạt",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Festival Hoa Đà Lạt",
+        "type": "festival",
+        "matched": {
+          "label": "Festival Hoa Đà Lạt",
+          "type": "festival",
+          "url": "/media/provinces/lam-dong/festival-5.png",
+          "credit": "HỘI DOANH NHÂN TRẺ LÂM ĐỒNG",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ALOGO%20FESTIVAL%20HOA%20%C4%90%C3%80%20L%E1%BA%A0T.png",
+          "title": "File:LOGO FESTIVAL HOA ĐÀ LẠT.png",
+          "query": "Festival Hoa",
+          "score": 8,
+          "bytes": 108816
+        }
+      }
+    ],
+    "ho-chi-minh": [
+      {
+        "label": "Dinh Độc Lập",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chợ Bến Thành",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cơm tấm",
+        "type": "food",
+        "matched": {
+          "label": "Cơm tấm",
+          "type": "food",
+          "url": "/media/provinces/ho-chi-minh/food-2.jpg",
+          "credit": "Kham Tran",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACom-Tam-2008.jpg",
+          "title": "File:Com-Tam-2008.jpg",
+          "query": "Category:Cơm tấm",
+          "score": 8,
+          "bytes": 131366
+        }
+      },
+      {
+        "label": "Bánh mì Sài Gòn",
+        "type": "food",
+        "matched": {
+          "label": "Bánh mì Sài Gòn",
+          "type": "food",
+          "url": "/media/provinces/ho-chi-minh/food-3.jpg",
+          "credit": "stu_spivack",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABanh%20mi%20and%20cuon.jpg",
+          "title": "File:Banh mi and cuon.jpg",
+          "query": "Category:Bánh mì",
+          "score": 8,
+          "bytes": 92976
+        }
+      },
+      {
+        "label": "Hòn ngọc Viễn Đông xưa",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Đường hoa Nguyễn Huệ",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ba-ria-vung-tau": [
+      {
+        "label": "Tượng Chúa Kitô Vua",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Mũi Nghinh Phong",
+        "type": "landmark",
+        "matched": {
+          "label": "Mũi Nghinh Phong",
+          "type": "landmark",
+          "url": "/media/provinces/ba-ria-vung-tau/landmark-1.jpg",
+          "credit": "Hoangvantoanajc",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AM%C5%A9i%20Nghinh%20Phong.JPG",
+          "title": "File:Mũi Nghinh Phong.JPG",
+          "query": "Mũi Nghinh Phong",
+          "score": 10,
+          "bytes": 250793
+        }
+      },
+      {
+        "label": "Bánh khọt",
+        "type": "food",
+        "matched": {
+          "label": "Bánh khọt",
+          "type": "food",
+          "url": "/media/provinces/ba-ria-vung-tau/food-2.jpg",
+          "credit": "terence from Singapore",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20kh%E1%BB%8Dt.jpg",
+          "title": "File:Bánh khọt.jpg",
+          "query": "Category:Bánh khọt",
+          "score": 8,
+          "bytes": 130668
+        }
+      },
+      {
+        "label": "Lẩu cá đuối",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Trung tâm dầu khí quốc gia",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Nghinh Ông",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "binh-duong": [
+      {
+        "label": "Chùa Bà Thiên Hậu",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Bà Thiên Hậu",
+          "type": "landmark",
+          "url": "/media/provinces/binh-duong/landmark-0.jpg",
+          "credit": "trungydang",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a%20B%C3%A0%20Thi%C3%AAn%20h%E1%BA%ADu-Th%E1%BB%A7%20D%E1%BA%A7u%20M%E1%BB%99t-%20B%C3%ACnh%20d%C6%B0%C6%A1ng-%20Vietnam%20-%20panoramio.jpg",
+          "title": "File:Chùa Bà Thiên hậu-Thủ Dầu Một- Bình dương- Vietnam - panoramio.jpg",
+          "query": "Chùa Bà Thiên Hậu",
+          "score": 15,
+          "bytes": 192572
+        }
+      },
+      {
+        "label": "Lái Thiêu",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Măng cụt Lái Thiêu",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Heo quay",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Làng gốm sứ truyền thống",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Hội chùa Bà Thiên Hậu",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "binh-phuoc": [
+      {
+        "label": "Thác Mơ",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Núi Bà Rá",
+        "type": "landmark",
+        "matched": {
+          "label": "Núi Bà Rá",
+          "type": "landmark",
+          "url": "/media/provinces/binh-phuoc/landmark-1.jpg",
+          "credit": "Playmarble",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%C3%A1p%20treo%20n%C3%BAi%20B%C3%A0%20R%C3%A1.jpg",
+          "title": "File:Cáp treo núi Bà Rá.jpg",
+          "query": "Category:Núi Bà Rá",
+          "score": 10,
+          "bytes": 309095
+        }
+      },
+      {
+        "label": "Hạt điều",
+        "type": "food",
+        "matched": {
+          "label": "Hạt điều",
+          "type": "food",
+          "url": "/media/provinces/binh-phuoc/food-2.jpg",
+          "credit": "Phương Huy (thảo luận)",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BA%A1t%20%C4%91i%E1%BB%81u%20B%C3%ACnh%20Ph%C6%B0%E1%BB%9Bc%2C%20th%C3%A1ng%2012%20n%C4%83m%202016%20(1).jpg",
+          "title": "File:Hạt điều Bình Phước, tháng 12 năm 2016 (1).jpg",
+          "query": "Hạt điều",
+          "score": 10,
+          "bytes": 164954
+        }
+      },
+      {
+        "label": "Tiêu đen",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Thủ phủ điều cả nước",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội điều",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "tay-ninh": [
+      {
+        "label": "Núi Bà Đen",
+        "type": "landmark",
+        "matched": {
+          "label": "Núi Bà Đen",
+          "type": "landmark",
+          "url": "/media/provinces/tay-ninh/landmark-0.jpg",
+          "credit": "Tokeisan (thảo luận)",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ALeo%20n%C3%BAi%20%E1%BB%9F%20n%C3%BAi%20B%C3%A0%20%C4%90en%2C%20T%C3%A2y%20Ninh.JPG",
+          "title": "File:Leo núi ở núi Bà Đen, Tây Ninh.JPG",
+          "query": "Núi Bà Đen",
+          "score": 12,
+          "bytes": 336092
+        }
+      },
+      {
+        "label": "Toà thánh Cao Đài",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh tráng phơi sương",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Muối tôm",
+        "type": "food",
+        "matched": {
+          "label": "Muối tôm",
+          "type": "food",
+          "url": "/media/provinces/tay-ninh/food-3.png",
+          "credit": "Khangdora2809",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AMu%E1%BB%91i%20t%C3%B4m%20T%C3%A2y%20Ninh.png",
+          "title": "File:Muối tôm Tây Ninh.png",
+          "query": "Muối tôm",
+          "score": 10,
+          "bytes": 564735
+        }
+      },
+      {
+        "label": "Đạo Cao Đài",
+        "type": "culture",
+        "matched": {
+          "label": "Đạo Cao Đài",
+          "type": "culture",
+          "url": "/media/provinces/tay-ninh/culture-4.jpg",
+          "credit": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AT%C3%A2y%20Ninh%202022%20(th%C3%A1nh%20th%E1%BA%A5t%20%C4%91%E1%BA%A1o%20Cao%20%C4%90%C3%A0i).jpg",
+          "title": "File:Tây Ninh 2022 (thánh thất đạo Cao Đài).jpg",
+          "query": "Đạo Cao Đài",
+          "score": 11,
+          "bytes": 335719
+        }
+      },
+      {
+        "label": "Hội núi Bà",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "dong-nai": [
+      {
+        "label": "Văn miếu Trấn Biên",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Thác Giang Điền",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh canh",
+        "type": "food",
+        "matched": {
+          "label": "Bánh canh",
+          "type": "food",
+          "url": "/media/provinces/dong-nai/food-2.jpg",
+          "credit": "Kham Tran - www.khamtran.com",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABanh-Canh-Noodle-Soup.jpg",
+          "title": "File:Banh-Canh-Noodle-Soup.jpg",
+          "query": "Category:Bánh canh",
+          "score": 8,
+          "bytes": 114769
+        }
+      },
+      {
+        "label": "Gỏi cá",
+        "type": "food",
+        "matched": {
+          "label": "Gỏi cá",
+          "type": "food",
+          "url": "/media/provinces/dong-nai/food-3.jpg",
+          "credit": "OlBoes",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AG%E1%BB%8Fi%20C%C3%A1%20Tr%C3%ADch.jpg",
+          "title": "File:Gỏi Cá Trích.jpg",
+          "query": "Gỏi cá",
+          "score": 7,
+          "bytes": 270615
+        }
+      },
+      {
+        "label": "Biên Hoà - Gia Định xưa",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội đền Nguyễn Hữu Cảnh",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "long-an": [
+      {
+        "label": "Làng nổi Tân Lập",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chùa Tôn Thạnh",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Gạo Nàng thơm",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Thanh long",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Đờn ca tài tử",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Cần Giuộc",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "dong-thap": [
+      {
+        "label": "Đồng sen Tháp Mười",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Vườn quốc gia Tràm Chim",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh xèo",
+        "type": "food",
+        "matched": {
+          "label": "Bánh xèo",
+          "type": "food",
+          "url": "/media/provinces/dong-thap/food-2.jpg",
+          "credit": "Thang Nguyen from Nottingham, United Kingdom",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20x%C3%A8o%202.jpg",
+          "title": "File:Bánh xèo 2.jpg",
+          "query": "Category:Bánh xèo",
+          "score": 8,
+          "bytes": 269897
+        }
+      },
+      {
+        "label": "Hủ tiếu Sa Đéc",
+        "type": "food",
+        "matched": {
+          "label": "Hủ tiếu Sa Đéc",
+          "type": "food",
+          "url": "/media/provinces/dong-thap/food-3.jpg",
+          "credit": "Kham Tran - www.khamtran.com",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AHu-Tieu-Kho-2008.jpg",
+          "title": "File:Hu-Tieu-Kho-2008.jpg",
+          "query": "Category:Hủ tiếu",
+          "score": 8,
+          "bytes": 118556
+        }
+      },
+      {
+        "label": "Đờn ca tài tử Cao Lãnh",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội sen",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "tien-giang": [
+      {
+        "label": "Chùa Vĩnh Tràng",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Vĩnh Tràng",
+          "type": "landmark",
+          "url": "/media/provinces/tien-giang/landmark-0.png",
+          "credit": "sưu tầm",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AChua-vinh-trang.png",
+          "title": "File:Chua-vinh-trang.png",
+          "query": "Category:Chùa Vĩnh Tràng",
+          "score": 10,
+          "bytes": 267816
+        }
+      },
+      {
+        "label": "Cù lao Thới Sơn",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Hủ tiếu Mỹ Tho",
+        "type": "food",
+        "matched": {
+          "label": "Hủ tiếu Mỹ Tho",
+          "type": "food",
+          "url": "/media/provinces/tien-giang/food-2.jpg",
+          "credit": "Tonbi ko",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BB%A7%20ti%E1%BA%BFu%20b%C3%B2%20kho.jpg",
+          "title": "File:Hủ tiếu bò kho.jpg",
+          "query": "Category:Hủ tiếu",
+          "score": 8,
+          "bytes": 128657
+        }
+      },
+      {
+        "label": "Kẹo dừa",
+        "type": "food",
+        "matched": {
+          "label": "Kẹo dừa",
+          "type": "food",
+          "url": "/media/provinces/tien-giang/food-3.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AL%C3%A0m%20k%E1%BA%B9o%20d%E1%BB%ABa%20tr%C3%AAn%20c%E1%BB%93n%20Ph%E1%BB%A5ng.jpg",
+          "title": "File:Làm kẹo dừa trên cồn Phụng.jpg",
+          "query": "Kẹo dừa",
+          "score": 8,
+          "bytes": 261119
+        }
+      },
+      {
+        "label": "Đất tổ nhạc tài tử",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Trương Định",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "an-giang": [
+      {
+        "label": "Miếu Bà Chúa Xứ Núi Sam",
+        "type": "landmark",
+        "matched": {
+          "label": "Miếu Bà Chúa Xứ Núi Sam",
+          "type": "landmark",
+          "url": "/media/provinces/an-giang/landmark-0.jpg",
+          "credit": "User:Kreen Nguyen",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AMi%E1%BA%BFu%20b%C3%A0%20ch%C3%BAa%20x%E1%BB%A9%2C%20n%C3%BAi%20sam%202013-08-23%2018-45.jpg",
+          "title": "File:Miếu bà chúa xứ, núi sam 2013-08-23 18-45.jpg",
+          "query": "Miếu Bà Chúa Xứ Núi Sam",
+          "score": 11,
+          "bytes": 68820
+        }
+      },
+      {
+        "label": "Rừng tràm Trà Sư",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Mắm Châu Đốc",
+        "type": "food",
+        "matched": {
+          "label": "Mắm Châu Đốc",
+          "type": "food",
+          "url": "/media/provinces/an-giang/food-2.jpg",
+          "credit": "Nguyễn Thanh Quang",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AM%E1%BA%AFm%20t%C3%B4m.JPG",
+          "title": "File:Mắm tôm.JPG",
+          "query": "Category:Mắm",
+          "score": 5,
+          "bytes": 137601
+        }
+      },
+      {
+        "label": "Tung lò mò",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Giao thoa Kinh - Khmer - Chăm - Hoa",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Vía Bà Chúa Xứ",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ben-tre": [
+      {
+        "label": "Cù lao Bến Tre",
+        "type": "landmark",
+        "matched": {
+          "label": "Cù lao Bến Tre",
+          "type": "landmark",
+          "url": "/media/provinces/ben-tre/landmark-0.jpg",
+          "credit": "Thuydaonguyen",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1nh%20%C4%91%C6%B0%E1%BB%9Dng%20C%C3%B9%20Lao%20Gi%C3%AAng.jpg",
+          "title": "File:Thánh đường Cù Lao Giêng.jpg",
+          "query": "Cù lao",
+          "score": 8,
+          "bytes": 271052
+        }
+      },
+      {
+        "label": "Đền Nguyễn Đình Chiểu",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Kẹo dừa",
+        "type": "food",
+        "matched": {
+          "label": "Kẹo dừa",
+          "type": "food",
+          "url": "/media/provinces/ben-tre/food-2.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AS%E1%BA%A3n%20xu%E1%BA%A5t%20k%E1%BA%B9o%20d%E1%BB%ABa%20%E1%BB%9F%20c%E1%BB%93n%20Quy.jpg",
+          "title": "File:Sản xuất kẹo dừa ở cồn Quy.jpg",
+          "query": "Kẹo dừa",
+          "score": 8,
+          "bytes": 221188
+        }
+      },
+      {
+        "label": "Bánh xèo",
+        "type": "food",
+        "matched": {
+          "label": "Bánh xèo",
+          "type": "food",
+          "url": "/media/provinces/ben-tre/food-3.jpg",
+          "credit": "DuyTran16 at English Wikipedia",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20x%C3%A8o.jpg",
+          "title": "File:Bánh xèo.jpg",
+          "query": "Category:Bánh xèo",
+          "score": 8,
+          "bytes": 189696
+        }
+      },
+      {
+        "label": "Xứ dừa - thủ phủ dừa",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội dừa",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "vinh-long": [
+      {
+        "label": "Cù lao An Bình",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Văn Thánh Miếu",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh tét Trà Cuôn",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bưởi Năm Roi",
+        "type": "food",
+        "matched": {
+          "label": "Bưởi Năm Roi",
+          "type": "food",
+          "url": "/media/provinces/vinh-long/food-3.jpg",
+          "credit": "Kimyen2502",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABuoi-nam-roi-viet-nam.jpg",
+          "title": "File:Buoi-nam-roi-viet-nam.jpg",
+          "query": "Bưởi Năm Roi",
+          "score": 12,
+          "bytes": 58687
+        }
+      },
+      {
+        "label": "Đờn ca tài tử",
+        "type": "culture",
+        "matched": {
+          "label": "Đờn ca tài tử",
+          "type": "culture",
+          "url": "/media/provinces/vinh-long/culture-4.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AKhu%20l%C6%B0u%20ni%E1%BB%87m%20%C4%90%E1%BB%9Dn%20ca%20t%C3%A0i%20t%E1%BB%AD%20Nam%20B%E1%BB%99.jpg",
+          "title": "File:Khu lưu niệm Đờn ca tài tử Nam Bộ.jpg",
+          "query": "Đờn ca tài tử",
+          "score": 12,
+          "bytes": 164686
+        }
+      },
+      {
+        "label": "Hội đình Long Hồ",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "tra-vinh": [
+      {
+        "label": "Ao Bà Om",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chùa Âng",
+        "type": "landmark",
+        "matched": {
+          "label": "Chùa Âng",
+          "type": "landmark",
+          "url": "/media/provinces/tra-vinh/landmark-1.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a%20%C3%82ng.jpg",
+          "title": "File:Chùa Âng.jpg",
+          "query": "Chùa Âng",
+          "score": 8,
+          "bytes": 277537
+        }
+      },
+      {
+        "label": "Bún nước lèo Trà Vinh",
+        "type": "food",
+        "matched": {
+          "label": "Bún nước lèo Trà Vinh",
+          "type": "food",
+          "url": "/media/provinces/tra-vinh/food-2.jpg",
+          "credit": "Ngohaison1201",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ABun%20nuoc%20leo.jpg",
+          "title": "File:Bun nuoc leo.jpg",
+          "query": "Bún nước lèo Trà Vinh",
+          "score": 10,
+          "bytes": 454963
+        }
+      },
+      {
+        "label": "Chè",
+        "type": "food",
+        "matched": {
+          "label": "Chè",
+          "type": "food",
+          "url": "/media/provinces/tra-vinh/food-3.jpg",
+          "credit": "Nguyễn Thanh Quang",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AH%E1%BA%A1t%20l%E1%BB%B1u%20(ch%C3%A8).JPG",
+          "title": "File:Hạt lựu (chè).JPG",
+          "query": "Category:Chè",
+          "score": 6,
+          "bytes": 182358
+        }
+      },
+      {
+        "label": "Văn hoá Khmer Nam Bộ",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Ok Om Bok",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "hau-giang": [
+      {
+        "label": "Chợ nổi Ngã Bảy",
+        "type": "landmark",
+        "matched": {
+          "label": "Chợ nổi Ngã Bảy",
+          "type": "landmark",
+          "url": "/media/provinces/hau-giang/landmark-0.jpg",
+          "credit": "vi:User:Quoiphutran",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3ACho-Noi-Nga-Bay.jpg",
+          "title": "File:Cho-Noi-Nga-Bay.jpg",
+          "query": "Chợ nổi Ngã Bảy",
+          "score": 8,
+          "bytes": 344833
+        }
+      },
+      {
+        "label": "Khu lưu niệm Tô Hiến Thành",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Khóm Cầu Đúc",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Cá thát lát",
+        "type": "food",
+        "matched": {
+          "label": "Cá thát lát",
+          "type": "food",
+          "url": "/media/provinces/hau-giang/food-3.jpg",
+          "credit": "Thương QB",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AC%C3%A1%20Th%C3%A1t%20L%C3%A1t.JPG",
+          "title": "File:Cá Thát Lát.JPG",
+          "query": "Cá thát lát",
+          "score": 10,
+          "bytes": 223409
+        }
+      },
+      {
+        "label": "Đờn ca tài tử",
+        "type": "culture",
+        "matched": {
+          "label": "Đờn ca tài tử",
+          "type": "culture",
+          "url": "/media/provinces/hau-giang/culture-4.jpg",
+          "credit": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AM%C3%B4%20h%C3%ACnh%20%C4%91%E1%BB%9Dn%20ca%20t%C3%A0i%20t%E1%BB%AD.jpg",
+          "title": "File:Mô hình đờn ca tài tử.jpg",
+          "query": "Đờn ca tài tử",
+          "score": 12,
+          "bytes": 209516
+        }
+      },
+      {
+        "label": "Lễ hội khóm",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "kien-giang": [
+      {
+        "label": "Phú Quốc",
+        "type": "landmark",
+        "matched": {
+          "label": "Phú Quốc",
+          "type": "landmark",
+          "url": "/media/provinces/kien-giang/landmark-0.jpg",
+          "credit": "ThSNbTL",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AHo%E1%BA%A1t%20%C4%91%E1%BB%99ng%20ven%20bi%E1%BB%83n%20Ph%C3%BA%20Qu%E1%BB%91c%2C%20t%E1%BB%89nh%20Ki%C3%AAn%20Giang%2C%20Vi%E1%BB%87t%20Nam.jpg",
+          "title": "File:Hoạt động ven biển Phú Quốc, tỉnh Kiên Giang, Việt Nam.jpg",
+          "query": "Phú Quốc",
+          "score": 9,
+          "bytes": 75703
+        }
+      },
+      {
+        "label": "Hòn Sơn",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bún quậy",
+        "type": "food",
+        "matched": {
+          "label": "Bún quậy",
+          "type": "food",
+          "url": "/media/provinces/kien-giang/food-2.jpg",
+          "credit": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%BAn%20qu%E1%BA%ADy%20%E1%BB%9F%20qu%C3%A1n%20Qu%C3%AA%20T%C3%B4i%20ng%C3%A0y%2015%20th%C3%A1ng%2010%20n%C4%83m%202018%20(2).jpg",
+          "title": "File:Bún quậy ở quán Quê Tôi ngày 15 tháng 10 năm 2018 (2).jpg",
+          "query": "Bún quậy",
+          "score": 5,
+          "bytes": 231861
+        }
+      },
+      {
+        "label": "Nước mắm Phú Quốc",
+        "type": "food",
+        "matched": {
+          "label": "Nước mắm Phú Quốc",
+          "type": "food",
+          "url": "/media/provinces/kien-giang/food-3.jpg",
+          "credit": "ntt",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3APhu%20quoc%20fabication%20de%20nuoc%20mam.jpg",
+          "title": "File:Phu quoc fabication de nuoc mam.jpg",
+          "query": "Category:Nước mắm",
+          "score": 8,
+          "bytes": 230677
+        }
+      },
+      {
+        "label": "Mạc Cửu mở đất Hà Tiên",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Nghinh Ông",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "soc-trang": [
+      {
+        "label": "Chùa Dơi",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Chùa Kh'leang",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh pía",
+        "type": "food",
+        "matched": {
+          "label": "Bánh pía",
+          "type": "food",
+          "url": "/media/provinces/soc-trang/food-2.jpg",
+          "credit": "Nguyễn Thanh Quang",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20p%C3%ADa.JPG",
+          "title": "File:Bánh pía.JPG",
+          "query": "Category:Bánh pía",
+          "score": 8,
+          "bytes": 107766
+        }
+      },
+      {
+        "label": "Bún nước lèo",
+        "type": "food",
+        "matched": {
+          "label": "Bún nước lèo",
+          "type": "food",
+          "url": "/media/provinces/soc-trang/food-3.jpg",
+          "credit": "SauceSupreme",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%BAn%20n%C6%B0%E1%BB%9Bc%20l%C3%A8o.jpg",
+          "title": "File:Bún nước lèo.jpg",
+          "query": "Bún nước lèo",
+          "score": 10,
+          "bytes": 146662
+        }
+      },
+      {
+        "label": "Ba nền văn hoá Kinh - Khmer - Hoa",
+        "type": "culture",
+        "matched": {
+          "label": "Ba nền văn hoá Kinh - Khmer - Hoa",
+          "type": "culture",
+          "url": "/media/provinces/soc-trang/culture-4.png",
+          "credit": "ÅñtóñSûsî (Ð)",
+          "license": "CC BY 3.0 de",
+          "source": "https://commons.wikimedia.org/wiki/File%3AUCB%20Khmer.png",
+          "title": "File:UCB Khmer.png",
+          "query": "Khmer",
+          "score": 6,
+          "bytes": 97047
+        }
+      },
+      {
+        "label": "Ok Om Bok - đua ghe ngo",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "bac-lieu": [
+      {
+        "label": "Nhà Công tử Bạc Liêu",
+        "type": "landmark",
+        "matched": {
+          "label": "Nhà Công tử Bạc Liêu",
+          "type": "landmark",
+          "url": "/media/provinces/bac-lieu/landmark-0.jpg",
+          "credit": "Dongson.vmvn (thảo luận)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3ANh%C3%A0%20C%C3%B4ng%20t%E1%BB%AD%20B%E1%BA%A1c%20Li%C3%AAu%2C%20TX.B%E1%BA%A1c%20Li%C3%AAu.jpg",
+          "title": "File:Nhà Công tử Bạc Liêu, TX.Bạc Liêu.jpg",
+          "query": "Nhà Công tử",
+          "score": 12,
+          "bytes": 180042
+        }
+      },
+      {
+        "label": "Vườn chim Bạc Liêu",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Bánh xèo",
+        "type": "food",
+        "matched": {
+          "label": "Bánh xèo",
+          "type": "food",
+          "url": "/media/provinces/bac-lieu/food-2.jpg",
+          "credit": "Vivian D Nguyen",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20x%C3%A8o%20with%20n%C6%B0%E1%BB%9Bc%20m%E1%BA%AFm.jpg",
+          "title": "File:Bánh xèo with nước mắm.jpg",
+          "query": "Category:Bánh xèo",
+          "score": 8,
+          "bytes": 87027
+        }
+      },
+      {
+        "label": "Nem",
+        "type": "food",
+        "matched": {
+          "label": "Nem",
+          "type": "food",
+          "url": "/media/provinces/bac-lieu/food-3.jpg",
+          "credit": "letsgoeverywhere",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%BAn%20nem.jpg",
+          "title": "File:Bún nem.jpg",
+          "query": "Category:Nem",
+          "score": 6,
+          "bytes": 105859
+        }
+      },
+      {
+        "label": "Dạ cổ hoài lang - cội nguồn vọng cổ",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Dạ cổ hoài lang",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "ca-mau": [
+      {
+        "label": "Mũi Cà Mau",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Rừng U Minh Hạ",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Cua Cà Mau",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Tôm khô",
+        "type": "food",
+        "matched": {
+          "label": "Tôm khô",
+          "type": "food",
+          "url": "/media/provinces/ca-mau/food-3.jpg",
+          "credit": "Dongson.vmvn (thảo luận)",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3A%C4%90%E1%BA%B7c%20s%E1%BA%A3n%20T%C3%B4m%20kh%C3%B4%20C%C3%A0%20Mau.jpg",
+          "title": "File:Đặc sản Tôm khô Cà Mau.jpg",
+          "query": "Tôm khô",
+          "score": 10,
+          "bytes": 234435
+        }
+      },
+      {
+        "label": "Cuối Tổ quốc",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội Nghinh Ông Sông Đốc",
+        "type": "festival",
+        "matched": null
+      }
+    ],
+    "can-tho": [
+      {
+        "label": "Bến Ninh Kiều",
+        "type": "landmark",
+        "matched": {
+          "label": "Bến Ninh Kiều",
+          "type": "landmark",
+          "url": "/media/provinces/can-tho/landmark-0.jpg",
+          "credit": "Phương Huy at Vietnamese Wikipedia",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%E1%BA%BFn%20Ninh%20Ki%E1%BB%81u%2C%20C%E1%BA%A7n%20Th%C6%A1.JPG",
+          "title": "File:Bến Ninh Kiều, Cần Thơ.JPG",
+          "query": "Bến Ninh Kiều",
+          "score": 12,
+          "bytes": 137598
+        }
+      },
+      {
+        "label": "Chợ nổi Cái Răng",
+        "type": "landmark",
+        "matched": null
+      },
+      {
+        "label": "Lẩu mắm",
+        "type": "food",
+        "matched": null
+      },
+      {
+        "label": "Bánh xèo",
+        "type": "food",
+        "matched": {
+          "label": "Bánh xèo",
+          "type": "food",
+          "url": "/media/provinces/can-tho/food-3.jpg",
+          "credit": "User:Jangnguyenjo",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A1nh%20x%C3%A8o%202014-07-10%2010-39.jpg",
+          "title": "File:Bánh xèo 2014-07-10 10-39.jpg",
+          "query": "Category:Bánh xèo",
+          "score": 8,
+          "bytes": 349421
+        }
+      },
+      {
+        "label": "Thủ phủ Tây Đô",
+        "type": "culture",
+        "matched": null
+      },
+      {
+        "label": "Lễ hội bánh dân gian",
+        "type": "festival",
+        "matched": null
+      }
+    ]
+  }
+}

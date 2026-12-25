@@ -1,0 +1,34 @@
+{
+  "provinceId": "son-la",
+  "name": "Sơn La",
+  "region": "Tây Bắc Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "son-la-specialty-1",
+        "name": "Sữa Mộc Châu",
+        "description": "Đặc sản nổi tiếng của Sơn La.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "son-la-specialty-2",
+        "name": "Trâu gác bếp",
+        "description": "Đặc sản nổi tiếng của Sơn La.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "son-la-specialty-3",
+        "name": "Táo mèo",
+        "description": "Đặc sản nổi tiếng của Sơn La.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

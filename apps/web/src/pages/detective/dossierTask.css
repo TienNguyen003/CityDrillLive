@@ -1,0 +1,895 @@
+/* Dossier question system (5 modes) — noir investigation UI */
+.dtask-drawer,
+.dtask-noir {
+  --dt-bg-noir: #17120e;
+  --dt-bg-wood: #21150f;
+  --dt-text-main: #f3ede2;
+  --dt-text-muted: #a99d8d;
+  --dt-accent-red: #b92c2c;
+  --dt-accent-red-glow: rgba(185, 44, 44, 0.45);
+  --dt-accent-amber: #d4a656;
+  --dt-paper: #ebe6db;
+  --dt-paper-ink: #1e1b18;
+  --dt-border-dashed: rgba(255, 255, 255, 0.28);
+  font-family: "IBM Plex Sans", "Be Vietnam Pro", system-ui, sans-serif;
+  color: var(--dt-text-main);
+}
+.dtask-drawer *,
+.dtask-noir * { box-sizing: border-box; }
+
+/* ================= DRAWER SHELL ================= */
+.dtask-drawer {
+  position: relative;
+  flex: 0 0 auto;
+  z-index: 55;
+  padding: 14px 24px 16px;
+  border-top: 3px solid #3c291d;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.015) 0px, rgba(255, 255, 255, 0.015) 2px, transparent 2px, transparent 14px),
+    linear-gradient(180deg, #2d1e15 0%, #1d130e 100%);
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.45);
+  max-height: 58vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.dtask-drawerTop {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 6px;
+  position: relative;
+  z-index: 3;
+}
+.dtask-drawerTop:empty { display: none; }
+.dtask-topHintBtn {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  padding: 5px 10px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ddd4c6;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+}
+.dtask-topHintBtn:hover:not(:disabled) { border-color: var(--dt-accent-amber); color: #fff; }
+.dtask-topHintBtn:disabled { opacity: 0.62; cursor: default; border-color: rgba(212, 166, 86, 0.4); color: #d4a656; }
+
+.dtask-hintReveal {
+  max-width: 1160px;
+  margin: 8px auto 10px;
+  padding: 8px 12px;
+  border: 1px dashed rgba(212, 166, 86, 0.55);
+  background: rgba(212, 166, 86, 0.1);
+  color: #f1e5cc;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.dtask-hintReveal b { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--dt-accent-amber); letter-spacing: 0.04em; }
+.dtask-hintReveal.drawer { margin-top: 2px; }
+.dtask-hintReveal.noir { margin: 10px 0 0; text-align: left; }
+
+/* ================= AUDIT STAMPS ================= */
+.dtask-auditLayout {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.dtask-paper {
+  background: var(--dt-paper);
+  color: var(--dt-paper-ink);
+  padding: 14px 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  border: 1px solid #bfb6a3;
+  position: relative;
+}
+.dtask-paperHead {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  font-size: 10px;
+  align-items: start;
+  margin-bottom: 10px;
+  text-align: center;
+  font-family: "Newsreader", Georgia, serif;
+}
+.dtask-paperHead .left { text-align: left; font-weight: 600; font-size: 9.5px; }
+.dtask-paperHead .center h3 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.03em; }
+.dtask-paperHead .center p { margin: 2px 0 0; font-style: italic; font-size: 10px; color: #4c453c; }
+.dtask-paperHead .right { text-align: right; font-size: 9.5px; color: #4c453c; }
+
+.dtask-auditTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  font-family: "Newsreader", Georgia, serif;
+}
+.dtask-auditTable th,
+.dtask-auditTable td {
+  border: 1px solid #8a8274;
+  padding: 6px 8px;
+  vertical-align: middle;
+  text-align: left;
+}
+.dtask-auditTable th {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: rgba(0, 0, 0, 0.05);
+}
+.dtask-auditTable tbody tr { cursor: pointer; }
+.dtask-auditTable tbody tr:hover { background: rgba(212, 166, 86, 0.12); }
+.dtask-auditTable tbody tr.activeRow { background: rgba(212, 166, 86, 0.26); }
+.dtask-auditResult {
+  width: 145px;
+  text-align: center !important;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-size: 11px;
+}
+.dtask-stampMark {
+  display: inline-block;
+  padding: 2px 7px;
+  border: 2px solid;
+  border-radius: 3px;
+  transform: rotate(-4deg);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  font-family: "IBM Plex Mono", monospace;
+  white-space: nowrap;
+}
+.dtask-stampMark.proven { color: #1b4385; border-color: #1b4385; }
+.dtask-stampMark.refuted { color: #9c1f1f; border-color: #9c1f1f; }
+.dtask-stampMark.unknown { color: #4d5156; border-color: #4d5156; }
+
+.dtask-stampControls { min-width: 0; }
+.dtask-stampTitle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: var(--dt-accent-amber);
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+.dtask-stampsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.dtask-rubberStamp {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.08s ease, filter 0.15s ease;
+}
+.dtask-rubberStamp:disabled { cursor: default; opacity: 0.6; }
+.dtask-stampImgWrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 9px 16px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.08s ease, filter 0.15s ease, box-shadow 0.08s ease;
+  display: block;
+}
+.dtask-rubberStamp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 48%;
+  transform: scale(1.36);
+  display: block;
+}
+.dtask-rubberStamp:hover:not(:disabled) .dtask-stampImgWrap {
+  filter: brightness(1.08);
+  box-shadow: 0 11px 20px rgba(0, 0, 0, 0.7);
+}
+.dtask-rubberStamp:active:not(:disabled) .dtask-stampImgWrap {
+  transform: translateY(4px) scale(0.97);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+}
+.dtask-stampKey {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  line-height: 18px;
+  text-align: center;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10.5px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 3px;
+  color: #e5ded2;
+}
+.dtask-stampFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--dt-text-muted);
+}
+.dtask-stampFooter strong { color: #fff; }
+.dtask-submitInline {
+  padding: 11px 18px;
+  background: #2f2620;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #8c8276;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: not-allowed;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+.dtask-submitInline.ready {
+  background: var(--dt-accent-red);
+  border-color: var(--dt-accent-red);
+  color: #fff;
+  cursor: pointer;
+}
+.dtask-submitInline.ready:hover { background: #c93535; }
+.dtask-paperHint {
+  margin-top: 8px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  color: #8e8172;
+}
+
+/* ================= FULLSCREEN NOIR OVERLAY ================= */
+.dtask-noir {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(72, 46, 28, 0.28), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.012) 0px, rgba(255, 255, 255, 0.012) 1px, transparent 1px, transparent 4px),
+    #18110c;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 32px 26px;
+  overflow-y: auto;
+  color: var(--dt-text-main);
+}
+.dtask-noirTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+.dtask-backBtn {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  color: #d6cec2;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.dtask-backBtn:hover:not(:disabled) { border-color: var(--dt-accent-amber); color: #fff; }
+.dtask-noirScore {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: #b7ad9f;
+  letter-spacing: 0.08em;
+}
+.dtask-noirScore strong { font-size: 14px; color: #fff; margin-left: 6px; }
+.dtask-stageStamp {
+  position: absolute;
+  top: 18px;
+  left: 130px;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  border: 2px solid rgba(185, 62, 62, 0.65);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgba(212, 92, 92, 0.85);
+  font-family: "IBM Plex Mono", monospace;
+  transform: rotate(-14deg);
+  pointer-events: none;
+}
+.dtask-stageStamp .sm { font-size: 8px; letter-spacing: 0.08em; }
+.dtask-stageStamp .lg { font-size: 18px; font-weight: 700; line-height: 1; }
+.dtask-noirCenter {
+  max-width: 960px;
+  width: 100%;
+  margin: 12px auto;
+  text-align: center;
+}
+.dtask-noirSpeaker {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: #d45b5b;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.dtask-noirQuestion {
+  font-family: "Barlow Condensed", "Oswald", sans-serif;
+  font-size: clamp(30px, 4.4vw, 52px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #f4efe6;
+  margin: 0 0 10px;
+}
+.dtask-noirSub {
+  font-size: 14px;
+  color: #b7ad9f;
+  margin: 0 0 6px;
+  line-height: 1.5;
+}
+.dtask-kicker {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: #8f8476;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 18px 0 8px;
+}
+
+/* Suspect lineup */
+.dtask-suspectGrid {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin: 22px 0 18px;
+}
+.dtask-suspectCard {
+  width: 190px;
+  background: #ece7dc;
+  color: #1f1b18;
+  padding: 10px 10px 16px;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55);
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease, opacity 0.2s ease;
+  border: 3px solid transparent;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+.dtask-suspectCard:nth-child(1) { transform: rotate(-2.5deg); }
+.dtask-suspectCard:nth-child(2) { transform: rotate(1.2deg); }
+.dtask-suspectCard:nth-child(3) { transform: rotate(-1.5deg); }
+.dtask-suspectCard:nth-child(4) { transform: rotate(1.8deg); }
+.dtask-suspectCard .tape {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 18px;
+  background: rgba(214, 198, 152, 0.65);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+.dtask-suspectPhoto {
+  height: 170px;
+  background: linear-gradient(180deg, #b8b2a7 0%, #8f887d 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  overflow: hidden;
+  filter: grayscale(100%) contrast(1.05);
+  transition: filter 0.2s ease;
+}
+.dtask-suspectPhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  display: block;
+}
+.dtask-suspectNum {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: #171412;
+  color: #f4efe6;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  z-index: 2;
+}
+.dtask-suspectSilhouette { position: relative; width: 78px; height: 78px; margin-top: 12px; }
+.dtask-suspectSilhouette .head {
+  position: absolute; inset: 0; border-radius: 50%; background: #4e4943; display: block;
+}
+.dtask-suspectSilhouette .body {
+  content: "";
+  position: absolute;
+  width: 112px;
+  height: 54px;
+  border-radius: 56px 56px 0 0;
+  background: #2f2b27;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: block;
+}
+.dtask-suspectStamp {
+  display: none;
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-12deg);
+  background: rgba(245, 240, 232, 0.92);
+  border: 3px solid #b92c2c;
+  color: #b92c2c;
+  font-family: "Barlow Condensed", "Oswald", sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 2px 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  z-index: 3;
+  white-space: nowrap;
+}
+.dtask-suspectCard.selected {
+  transform: translateY(-10px) scale(1.04) rotate(0deg) !important;
+  border-color: #d64545;
+  box-shadow: 0 0 28px var(--dt-accent-red-glow), 0 18px 34px rgba(0, 0, 0, 0.65);
+  z-index: 10;
+}
+.dtask-suspectCard.selected .dtask-suspectPhoto { filter: grayscale(10%) contrast(1.08); }
+.dtask-suspectCard.selected .dtask-suspectStamp { display: block; }
+.dtask-suspectGrid.hasSelection .dtask-suspectCard:not(.selected) { opacity: 0.48; }
+.dtask-suspectName { font-size: 15px; font-weight: 700; line-height: 1.25; }
+.dtask-suspectRole { font-size: 11.5px; color: #524b43; margin-top: 3px; line-height: 1.4; white-space: pre-line; }
+
+/* MCQ */
+.dtask-mcqList {
+  max-width: 580px;
+  margin: 18px auto 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+.dtask-mcqOption {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #f0e9dc;
+  font-family: "IBM Plex Sans", "Be Vietnam Pro", sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+}
+.dtask-mcqOption:hover:not(:disabled) { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.36); }
+.dtask-mcqOption.selected {
+  background: rgba(185, 44, 44, 0.18);
+  border-color: #d64545;
+  box-shadow: 0 0 18px rgba(185, 44, 44, 0.25);
+}
+.dtask-mcqKey {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dt-accent-amber);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Noir footer */
+.dtask-noirFooter { max-width: 820px; width: 100%; margin: 0 auto; flex: 0 0 auto; }
+.dtask-noirSubmitRow { display: grid; grid-template-columns: 170px 1fr; gap: 0; }
+.dtask-noirHint {
+  border: 1px dashed rgba(255, 255, 255, 0.28);
+  background: rgba(0, 0, 0, 0.28);
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #e8e0d2;
+  font-family: "IBM Plex Mono", monospace;
+  text-align: left;
+}
+.dtask-noirHint.static { cursor: default; }
+.dtask-noirHint:disabled { opacity: 0.65; cursor: default; }
+.dtask-noirHint .lbl { font-size: 12px; font-weight: 700; display: block; }
+.dtask-noirHint .cost { font-size: 10px; color: var(--dt-accent-amber); }
+.dtask-noirHint .cnt { font-size: 11px; color: #b7ad9f; white-space: nowrap; }
+.dtask-noirSubmit {
+  border: none;
+  background: #4e4237;
+  color: #9e9184;
+  font-family: "Barlow Condensed", "Oswald", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: not-allowed;
+  transition: all 0.15s ease;
+  padding: 12px 18px;
+}
+.dtask-noirSubmit.ready { background: var(--dt-accent-red); color: #fff; cursor: pointer; }
+.dtask-noirSubmit.ready:hover { background: #c93535; }
+.dtask-noirPenalty { text-align: center; margin-top: 8px; font-size: 11.5px; color: #9e9487; }
+
+/* Success state */
+.dtask-success {
+  margin: auto;
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+  padding: 28px 20px;
+  background: radial-gradient(circle at 50% 35%, rgba(185, 44, 44, 0.16), transparent 68%);
+}
+.dtask-successKicker {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: #d45b5b;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.dtask-successStamp {
+  display: inline-block;
+  padding: 10px 26px;
+  border: 5px double #7fd08a;
+  color: #7fd08a;
+  font-family: "Barlow Condensed", "Oswald", sans-serif;
+  font-size: clamp(42px, 7vw, 72px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  transform: rotate(-7deg);
+  margin-bottom: 20px;
+}
+.dtask-successText { color: #d9d0c2; font-size: 14px; margin: 0 0 6px; }
+.dtask-successPen { color: #e6a05b; font-family: "IBM Plex Mono", monospace; font-size: 12px; margin: 0 0 22px; }
+.dtask-successBtn {
+  margin-top: 10px;
+  background: var(--dt-accent-red);
+  border: 0;
+  color: #fff;
+  padding: 12px 34px;
+  font-family: "Barlow Condensed", "Oswald", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.dtask-successBtn:hover { background: #c93535; }
+
+/* ================= TWO-SLOT EVIDENCE DRAWER ================= */
+.dtask-evidenceInner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.dtask-folderBadge {
+  width: 92px;
+  height: 100px;
+  background: linear-gradient(180deg, #ece6da, #d9d1c2);
+  color: #211c17;
+  border-radius: 3px;
+  padding: 8px 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+  transform: rotate(-3deg);
+  flex-shrink: 0;
+  position: relative;
+}
+.dtask-folderBadge .tag {
+  background: #a62b2b;
+  color: #fff;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 8px;
+  font-weight: 700;
+  padding: 2px 5px;
+  margin-bottom: 5px;
+  letter-spacing: 0.03em;
+}
+.dtask-folderBadge .txt {
+  font-family: "Barlow Condensed", "Oswald", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.05;
+  text-align: center;
+}
+.dtask-claimBox { width: 225px; flex-shrink: 0; }
+.dtask-claimBox .claimKicker {
+  display: inline-block;
+  background: #a62b2b;
+  color: #fff;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 6px;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+.dtask-claimTitle { font-size: 15px; font-weight: 700; line-height: 1.3; margin-bottom: 4px; color: #f3ede2; }
+.dtask-claimNote { font-size: 11px; color: var(--dt-text-muted); line-height: 1.4; }
+.dtask-arrowLabel {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  color: var(--dt-accent-amber);
+  text-align: center;
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+  line-height: 1.35;
+}
+.dtask-slotsWrap { display: flex; gap: 12px; flex: 1; min-width: 320px; }
+.dtask-evidenceSlot {
+  flex: 1;
+  min-height: 96px;
+  border: 1.5px dashed var(--dt-border-dashed);
+  background: rgba(0, 0, 0, 0.25);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 5px;
+  transition: all 0.15s ease;
+  min-width: 0;
+}
+.dtask-evidenceSlot.filled {
+  border-style: solid;
+  border-color: #d4a656;
+  background: rgba(212, 166, 86, 0.12);
+  cursor: pointer;
+}
+.dtask-evidenceSlot.dragOver {
+  border-color: var(--dt-accent-amber);
+  background: rgba(212, 166, 86, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(212, 166, 86, 0.4);
+}
+.dtask-evidenceSlot .slotTitle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #f0e8da;
+}
+.dtask-slotWho { font-family: "Barlow Condensed", "Oswald", sans-serif; font-size: 17px; font-weight: 700; color: #ffd58a; letter-spacing: 0.02em; line-height: 1.1; }
+.dtask-slotCode { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--dt-accent-amber); letter-spacing: 0.06em; }
+.dtask-slotText { font-size: 12px; line-height: 1.4; color: #f1e9db; max-height: 74px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+.dtask-slotSub { font-size: 10.5px; color: #a99d8d; line-height: 1.35; }
+.dtask-slotSub.hint { color: #7f7466; }
+.dtask-roundBtn {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 3px solid #4c433c;
+  background: radial-gradient(circle at 35% 30%, #3b3530, #1c1815);
+  color: #7d746b;
+  font-family: "Barlow Condensed", "Oswald", sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  cursor: not-allowed;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+.dtask-roundBtn.ready {
+  border-color: #d64545;
+  background: radial-gradient(circle at 35% 30%, #d43f3f, #7d1919);
+  color: #fff;
+  box-shadow: 0 0 18px rgba(185, 44, 44, 0.55);
+  cursor: pointer;
+}
+.dtask-roundBtn.ready:hover { filter: brightness(1.08); }
+
+/* Statement pool (two_testimonies) */
+.dtask-statementPool {
+  max-width: 1080px;
+  margin: 12px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.dtask-statementCard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #eee6d8;
+  cursor: pointer;
+  font-family: "IBM Plex Sans", "Be Vietnam Pro", sans-serif;
+  transition: all 0.15s ease;
+  min-width: 0;
+}
+.dtask-statementCard:hover:not(:disabled) { border-color: rgba(212, 166, 86, 0.55); background: rgba(212, 166, 86, 0.08); }
+.dtask-statementCard.used { border-color: #d4a656; background: rgba(212, 166, 86, 0.14); }
+.dtask-statementCard .who {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  color: #d9c9a9;
+}
+.dtask-statementCard .who img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; border: 1px solid #d4a656; }
+.dtask-statementCard .who i {
+  width: 22px; height: 22px; border-radius: 50%;
+  display: grid; place-items: center; font-style: normal;
+  background: #3a2d20; color: #f1e3c4; border: 1px solid #d4a656;
+  font-size: 10px; font-weight: 700;
+}
+.dtask-statementCard .who b { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: #ffd58a; }
+.dtask-statementCard .who em { font-style: normal; color: #9f9382; font-size: 10.5px; }
+.dtask-statementCard .txt { font-size: 11.5px; line-height: 1.4; color: #ece4d6; }
+.dtask-statementCard .pickBadge {
+  margin-left: auto;
+  background: #a62b2b;
+  color: #fff;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 1px 5px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.dtask-drawerFoot {
+  max-width: 1080px;
+  margin: 10px auto 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10.5px;
+  color: var(--dt-text-muted);
+}
+.dtask-drawerFootHint { color: #8e8172; }
+
+/* ================= RESULT / TOAST ================= */
+.dtask-resultBanner {
+  margin-top: 10px;
+  padding: 9px 12px;
+  border-left: 4px solid;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  line-height: 1.45;
+  text-align: left;
+}
+.dtask-resultBanner.ok { background: rgba(70, 140, 86, 0.18); border-color: #7fd08a; color: #d5f5da; }
+.dtask-resultBanner.bad { background: rgba(185, 44, 44, 0.18); border-color: #e05757; color: #ffd9d4; }
+.dtask-resultBanner.drawer { max-width: 1080px; margin-left: auto; margin-right: auto; }
+.dtask-toast {
+  position: fixed;
+  top: 88px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 220;
+  padding: 10px 18px;
+  background: #241a13;
+  color: #f4efe6;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-left: 4px solid var(--dt-accent-amber);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+  animation: dtaskToastIn 0.18s ease-out;
+  max-width: min(520px, calc(100vw - 32px));
+  text-align: center;
+}
+.dtask-toast.ok { border-left-color: #7fd08a; background: #17251a; color: #dcf7e0; }
+.dtask-toast.bad { border-left-color: #e05757; background: #2a1412; color: #ffd9d4; }
+@keyframes dtaskToastIn {
+  from { opacity: 0; transform: translate(-50%, -8px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* Board cards when picking evidence for contradiction_pair */
+.boardStage .card.dtaskPickable {
+  cursor: copy;
+  outline: 2px dashed rgba(185, 44, 44, 0.85);
+  outline-offset: 4px;
+}
+.boardStage .card.dtaskPickable:hover { outline-style: solid; }
+.boardStage .card.dtaskPicked {
+  outline: 3px solid #d4a656;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 6px rgba(212, 166, 86, 0.25), 2px 6px 10px #0007;
+}
+.boardStage .card .dtaskPickBadge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 6;
+  background: #a62b2b;
+  color: #fff;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 5px;
+  letter-spacing: 0.03em;
+  pointer-events: none;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .dtask-drawer { max-height: 60vh; padding: 12px 16px 14px; }
+  .dtask-auditLayout { gap: 16px; }
+  .dtask-evidenceInner { gap: 12px; }
+  .dtask-claimBox { width: 200px; }
+  .dtask-arrowLabel { display: none; }
+  .dtask-folderBadge { width: 78px; height: 88px; }
+}
+@media (max-width: 820px) {
+  .dtask-auditLayout { grid-template-columns: 1fr; }
+  .dtask-stampControls { padding-bottom: 4px; }
+  .dtask-paperHead { grid-template-columns: 1fr; gap: 4px; text-align: left; }
+  .dtask-paperHead .center { text-align: left; }
+  .dtask-paperHead .right { display: none; }
+  .dtask-noir { padding: 16px 16px 20px; }
+  .dtask-stageStamp { left: auto; right: 86px; top: 14px; width: 58px; height: 58px; }
+  .dtask-stageStamp .lg { font-size: 15px; }
+  .dtask-noirSubmitRow { grid-template-columns: 132px 1fr; }
+  .dtask-noirSubmit { font-size: 17px; }
+  .dtask-suspectCard { width: 158px; padding: 8px 8px 12px; }
+  .dtask-suspectPhoto { height: 140px; }
+  .dtask-suspectName { font-size: 13.5px; }
+  .dtask-suspectGrid { gap: 16px; }
+  .dtask-slotsWrap { min-width: 0; width: 100%; order: 5; }
+  .dtask-roundBtn { order: 6; margin: 0 auto; }
+  .dtask-folderBadge { order: 1; }
+  .dtask-claimBox { order: 2; flex: 1; width: auto; }
+  .dtask-statementPool { grid-template-columns: 1fr; }
+  .dtask-evidenceSlot { min-height: 86px; }
+}
+@media (max-width: 560px) {
+  .dtask-drawer { max-height: 64vh; padding: 10px 10px 12px; }
+  .dtask-drawerTop { position: static; justify-content: flex-end; margin-bottom: 6px; display: flex; }
+  .dtask-hintReveal.drawer { margin-top: 8px; }
+  .dtask-stampsRow { gap: 6px; }
+  .dtask-stampFooter { flex-direction: column; align-items: stretch; }
+  .dtask-submitInline { width: 100%; }
+  .dtask-slotsWrap { flex-direction: column; }
+  .dtask-noirQuestion { font-size: clamp(26px, 8vw, 36px); }
+  .dtask-suspectGrid { gap: 12px; }
+  .dtask-suspectCard { width: calc(50% - 8px); min-width: 136px; }
+  .dtask-noirSubmitRow { grid-template-columns: 1fr; }
+  .dtask-noirHint { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dtask-toast { animation: none; }
+  .dtask-suspectCard, .dtask-rubberStamp, .dtask-stampImgWrap { transition: none; }
+}

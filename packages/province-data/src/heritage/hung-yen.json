@@ -1,0 +1,34 @@
+{
+  "provinceId": "hung-yen",
+  "name": "Hưng Yên",
+  "region": "Đồng bằng sông Hồng",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "hung-yen-specialty-1",
+        "name": "Nhãn lồng Hưng Yên",
+        "description": "Đặc sản nổi tiếng của Hưng Yên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hung-yen-specialty-2",
+        "name": "Tương Bần",
+        "description": "Đặc sản nổi tiếng của Hưng Yên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hung-yen-specialty-3",
+        "name": "Chả rươi",
+        "description": "Đặc sản nổi tiếng của Hưng Yên.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

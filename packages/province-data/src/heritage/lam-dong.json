@@ -1,0 +1,42 @@
+{
+  "provinceId": "lam-dong",
+  "name": "Lâm Đồng",
+  "region": "Tây Nguyên",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "lam-dong-specialty-1",
+        "name": "Bánh mì xíu mại",
+        "description": "Đặc sản nổi tiếng của Lâm Đồng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "lam-dong-specialty-2",
+        "name": "Dâu tây Đà Lạt",
+        "description": "Đặc sản nổi tiếng của Lâm Đồng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "lam-dong-specialty-3",
+        "name": "Mứt hoa",
+        "description": "Đặc sản nổi tiếng của Lâm Đồng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "lam-dong-specialty-4",
+        "name": "Cà phê Cầu Đất",
+        "description": "Đặc sản nổi tiếng của Lâm Đồng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

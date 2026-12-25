@@ -1,0 +1,34 @@
+{
+  "provinceId": "tien-giang",
+  "name": "Tiền Giang",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "tien-giang-specialty-1",
+        "name": "Hủ tiếu Mỹ Tho",
+        "description": "Đặc sản nổi tiếng của Tiền Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "tien-giang-specialty-2",
+        "name": "Kẹo dừa",
+        "description": "Đặc sản nổi tiếng của Tiền Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "tien-giang-specialty-3",
+        "name": "Vú sữa Lò Rèn",
+        "description": "Đặc sản nổi tiếng của Tiền Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+
+    <defs>
+      <linearGradient id="ag_frozen_crystal" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#bae6fd"/>
+        <stop offset="100%" stop-color="#7dd3fc"/>
+      </linearGradient>
+    </defs>
+    <rect width="256" height="256" fill="url(#ag_frozen_crystal)"/>
+    <rect x="2" y="2" width="252" height="252" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="3"/>
+    <path d="M 128 0 V 256 M 0 128 H 256" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+    
+    <path d="M 35 35 L 90 95 M 160 150 L 220 210" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+  
+</svg>

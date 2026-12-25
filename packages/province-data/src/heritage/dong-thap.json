@@ -1,0 +1,34 @@
+{
+  "provinceId": "dong-thap",
+  "name": "Đồng Tháp",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "dong-thap-specialty-1",
+        "name": "Bánh xèo",
+        "description": "Đặc sản nổi tiếng của Đồng Tháp.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dong-thap-specialty-2",
+        "name": "Hủ tiếu Sa Đéc",
+        "description": "Đặc sản nổi tiếng của Đồng Tháp.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "dong-thap-specialty-3",
+        "name": "Quýt hồng Lai Vung",
+        "description": "Đặc sản nổi tiếng của Đồng Tháp.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

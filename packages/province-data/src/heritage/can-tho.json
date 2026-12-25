@@ -1,0 +1,34 @@
+{
+  "provinceId": "can-tho",
+  "name": "Cần Thơ",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "can-tho-specialty-1",
+        "name": "Lẩu mắm",
+        "description": "Đặc sản nổi tiếng của Cần Thơ.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "can-tho-specialty-2",
+        "name": "Bánh xèo",
+        "description": "Đặc sản nổi tiếng của Cần Thơ.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "can-tho-specialty-3",
+        "name": "Cá lóc nướng trui",
+        "description": "Đặc sản nổi tiếng của Cần Thơ.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

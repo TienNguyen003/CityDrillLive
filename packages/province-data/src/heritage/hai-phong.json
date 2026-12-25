@@ -1,0 +1,34 @@
+{
+  "provinceId": "hai-phong",
+  "name": "Hải Phòng",
+  "region": "Đồng bằng sông Hồng",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "hai-phong-specialty-1",
+        "name": "Bánh đa cua",
+        "description": "Đặc sản nổi tiếng của Hải Phòng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hai-phong-specialty-2",
+        "name": "Nem chua Hải Phòng",
+        "description": "Đặc sản nổi tiếng của Hải Phòng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hai-phong-specialty-3",
+        "name": "Hải sản Đồ Sơn",
+        "description": "Đặc sản nổi tiếng của Hải Phòng.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

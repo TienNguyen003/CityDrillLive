@@ -1,0 +1,34 @@
+{
+  "provinceId": "quang-ninh",
+  "name": "Quảng Ninh",
+  "region": "Đông Bắc Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "quang-ninh-specialty-1",
+        "name": "Chả mực Hạ Long",
+        "description": "Đặc sản nổi tiếng của Quảng Ninh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-ninh-specialty-2",
+        "name": "Sá sùng",
+        "description": "Đặc sản nổi tiếng của Quảng Ninh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-ninh-specialty-3",
+        "name": "Ngán",
+        "description": "Đặc sản nổi tiếng của Quảng Ninh.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

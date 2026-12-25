@@ -1,0 +1,34 @@
+{
+  "provinceId": "ninh-thuan",
+  "name": "Ninh Thuận",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "ninh-thuan-specialty-1",
+        "name": "Nho Ninh Thuận",
+        "description": "Đặc sản nổi tiếng của Ninh Thuận.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ninh-thuan-specialty-2",
+        "name": "Thịt dê",
+        "description": "Đặc sản nổi tiếng của Ninh Thuận.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ninh-thuan-specialty-3",
+        "name": "Bánh căn",
+        "description": "Đặc sản nổi tiếng của Ninh Thuận.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

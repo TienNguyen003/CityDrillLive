@@ -1,0 +1,52 @@
+# Ví dụ Nginx đặt trước Vietnam Live Games (TLS + WebSocket).
+# Ứng dụng đã tự phục vụ SPA và API ở cổng 4000; Nginx chỉ làm reverse proxy.
+
+upstream vlg_app {
+    server 127.0.0.1:4000;
+    keepalive 32;
+}
+
+server {
+    listen 80;
+    server_name vlg.example.com;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    http2 on;
+    server_name vlg.example.com;
+
+    ssl_certificate     /etc/letsencrypt/live/vlg.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/vlg.example.com/privkey.pem;
+
+    # Ảnh tỉnh thành / quà tặng tải lên tối đa 5MB
+    client_max_body_size 6m;
+
+    location / {
+        proxy_pass http://vlg_app;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    # WebSocket cho Socket.IO
+    location /socket.io/ {
+        proxy_pass http://vlg_app;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_read_timeout 7d;
+    }
+
+    # Overlay không nên bị cache bởi CDN/proxy
+    location ~ ^/overlay/ {
+        proxy_pass http://vlg_app;
+        proxy_set_header Host $host;
+        add_header Cache-Control "no-store";
+    }
+}

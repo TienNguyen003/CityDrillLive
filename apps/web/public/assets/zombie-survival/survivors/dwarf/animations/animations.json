@@ -1,0 +1,38 @@
+{
+ "dwarf_axeman": {
+  "directions": [
+   "down",
+   "left",
+   "right",
+   "up"
+  ],
+  "animations": {
+   "walk": {
+    "frames": 8,
+    "fps": 10,
+    "loop": true,
+    "frame_size": [
+     273,
+     330
+    ],
+    "ground_point_in_frame": [
+     136,
+     288
+    ]
+   },
+   "idle": {
+    "frames": 8,
+    "fps": 6,
+    "loop": true,
+    "frame_size": [
+     273,
+     330
+    ],
+    "ground_point_in_frame": [
+     136,
+     288
+    ]
+   }
+  }
+ }
+}

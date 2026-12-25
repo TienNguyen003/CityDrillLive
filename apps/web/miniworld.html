@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THẾ GIỚI MINI LIVE • VIETNAM LIVE GAMES</title>
+</head>
+<body>
+  <div id="app">
+    <div class="live-shell" id="liveShell">
+      <header class="hud hud-top">
+        <div class="brand">
+          <div class="brand-badge">
+            <span class="live-pulse"></span>
+            <span>LIVE</span>
+          </div>
+          <div>
+            <div class="brand-title">THẾ GIỚI MINI <span class="brand-accent">LIVE</span></div>
+            <div class="brand-sub">Interactive Pixel City • TikTok Live Simulation</div>
+          </div>
+        </div>
+
+        <div class="hud-center-controls">
+          <div class="segmented" role="group" aria-label="Chế độ khung hình">
+            <button class="seg-btn active" data-layout="studio" title="Giao diện điều khiển đầy đủ">🖥️ Studio</button>
+            <button class="seg-btn" data-layout="portrait" title="Khung dọc 9:16 cho TikTok Live">📱 TikTok 9:16</button>
+            <button class="seg-btn" id="btnCleanStream" title="Ẩn bảng điều khiển (phím F)">🎬 Clean</button>
+          </div>
+        </div>
+
+        <div class="hud-stats">
+          <div class="stat-pill">
+            <span class="label">Cư dân</span>
+            <span id="statCitizens" class="value">0</span>
+          </div>
+          <div class="stat-pill">
+            <span class="label">Khu vực</span>
+            <span id="statZone" class="value">Quảng trường</span>
+          </div>
+          <div class="stat-pill">
+            <span class="label">Camera</span>
+            <span id="statCamera" class="value">AUTO</span>
+          </div>
+          <a href="/admin/miniworld" class="admin-link" title="Mở Dashboard Quản trị">⚙️ Admin</a>
+        </div>
+      </header>
+
+      <main class="stage">
+        <aside class="panel panel-left">
+          <div class="panel-section">
+            <div class="panel-title">
+              <span>🗺️ Bản đồ trực tiếp</span>
+              <span class="pill-mini" id="minimapHint">Click để di chuyển</span>
+            </div>
+            <div class="panel-body">
+              <div class="minimap-wrap">
+                <canvas id="minimapCanvas" width="260" height="148"></canvas>
+              </div>
+              <div class="zone-buttons" id="zoneButtons"></div>
+              <div class="camera-actions">
+                <button id="btnAutoCam" class="btn btn-primary">✨ Auto Tour Camera</button>
+                <button id="btnZoomIn" class="btn">🔍 Zoom +</button>
+                <button id="btnZoomOut" class="btn">🔎 Zoom -</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-section">
+            <div class="panel-title">
+              <span>🌤️ Bầu không khí</span>
+              <span class="pill-mini" id="phaseBadge">Tự động</span>
+            </div>
+            <div class="panel-body">
+              <div class="phase-grid" id="phaseButtons">
+                <button class="btn phase-btn active" data-phase="auto">⏱️ Auto</button>
+                <button class="btn phase-btn" data-phase="day">☀️ Ngày</button>
+                <button class="btn phase-btn" data-phase="sunset">🌅 Chiều</button>
+                <button class="btn phase-btn" data-phase="night">🌙 Đêm</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-section">
+            <div class="panel-title">
+              <span>🎮 Giả lập Chat &amp; Quà</span>
+              <span class="pill-mini">Test Local</span>
+            </div>
+            <div class="panel-body">
+              <div class="input-row">
+                <input id="testUsername" class="input" placeholder="Tên viewer..." value="viewer01" />
+              </div>
+              <div class="cmd-row">
+                <button id="btnTestJoin" class="btn btn-mint">!join</button>
+                <button id="btnTestHome" class="btn">!home</button>
+                <button id="btnTestTop" class="btn">!top</button>
+              </div>
+              <div class="gift-dock-label">Chọn quà để kích hoạt hiệu ứng:</div>
+              <div id="giftGrid" class="gift-grid"></div>
+              <select id="giftSelect" class="sr-only" aria-hidden="true"></select>
+              <button id="btnTestGift" class="btn btn-gift-send">🎁 Gửi quà đang chọn</button>
+              <p class="muted cmd-help">Lệnh chat: <code>!join</code> <code>!home</code> <code>!top</code> <code>!city</code> <code>!help</code></p>
+            </div>
+          </div>
+        </aside>
+
+        <section class="game-stage-col">
+          <div class="game-wrap" id="gameWrap">
+            <canvas id="gameCanvas" width="1280" height="720"></canvas>
+
+            <div class="overlay overlay-top-bar">
+              <div class="status-chip">
+                <span class="status-dot" id="wsDot"></span>
+                <span id="statusText" class="mini-value">Đang tải...</span>
+              </div>
+
+              <div class="top-right-tools">
+                <div class="camera-chip" id="cameraHudPill">
+                  <span>📷</span>
+                  <span id="cameraHudLabel">Tự động</span>
+                </div>
+                <button id="btnFullscreen" class="icon-btn" title="Toàn màn hình (Phím F)" aria-label="Toàn màn hình">⛶</button>
+              </div>
+            </div>
+
+            <div class="gift-banner" id="giftBanner" aria-live="polite">
+              <div class="gift-banner-icon" id="giftBannerIcon">🎁</div>
+              <div class="gift-banner-body">
+                <div class="gift-banner-title" id="giftBannerTitle">Quà tặng mới!</div>
+                <div class="gift-banner-sub" id="giftBannerSub">viewer01 vừa gửi quà</div>
+              </div>
+            </div>
+
+            <div class="overlay overlay-bottom" id="announcementBar">
+              <span class="dot"></span>
+              <span id="announcementText">Chào mừng đến THẾ GIỚI MINI LIVE!</span>
+              <span class="cta-pill">Gõ <b>!join</b> để nhận nhà</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel panel-right">
+          <div class="panel-section flex-grow">
+            <div class="panel-title">
+              <span>🏆 Bảng Xếp Hạng</span>
+              <span class="pill-mini" id="lbCountPill">Top Cư Dân</span>
+            </div>
+            <div class="panel-body">
+              <div id="leaderboard" class="leaderboard">
+                <div class="lb-empty">Đang tải bảng xếp hạng...</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-section flex-grow">
+            <div class="panel-title">
+              <span>⚡ Nhật Ký Trực Tiếp</span>
+              <span class="pill-mini">Realtime</span>
+            </div>
+            <div class="panel-body">
+              <div id="eventLog" class="event-log">
+                <div class="event-item">Hệ thống: Khởi tạo thành phố pixel.</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="hud hud-bottom">
+        <div class="footer-left">🎮 Mini World Live • Pixel Art City</div>
+        <div class="footer-center" id="footerHint">Kéo chuột để di chuyển • Lăn chuột để zoom • Phím F để mở toàn màn hình</div>
+        <div class="footer-right" id="clockText">--:--:--</div>
+      </footer>
+    </div>
+  </div>
+
+  <script type="module" src="/src/game/miniworld/entry.ts"></script>
+</body>
+</html>

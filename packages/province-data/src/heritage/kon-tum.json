@@ -1,0 +1,34 @@
+{
+  "provinceId": "kon-tum",
+  "name": "Kon Tum",
+  "region": "Tây Nguyên",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "kon-tum-specialty-1",
+        "name": "Gỏi lá",
+        "description": "Đặc sản nổi tiếng của Kon Tum.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "kon-tum-specialty-2",
+        "name": "Cơm lam",
+        "description": "Đặc sản nổi tiếng của Kon Tum.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "kon-tum-specialty-3",
+        "name": "Rượu ghè",
+        "description": "Đặc sản nổi tiếng của Kon Tum.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

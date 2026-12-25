@@ -1,0 +1,2381 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dossier UI Prototype — Mẫu giao diện trả lời câu hỏi theo chặng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-noir: #17120e;
+      --bg-topbar: #0e1012;
+      --bg-subbar: #15181c;
+      --bg-wood: #21150f;
+      --bg-card: #1d1712;
+      --border-soft: rgba(255, 255, 255, 0.14);
+      --border-dashed: rgba(255, 255, 255, 0.28);
+      --text-main: #f3ede2;
+      --text-muted: #a99d8d;
+      --accent-red: #b92c2c;
+      --accent-red-glow: rgba(185, 44, 44, 0.45);
+      --accent-amber: #d4a656;
+      --stamp-blue: #1e4079;
+      --stamp-red: #8f2424;
+      --stamp-gray: #4b4f54;
+      --paper: #ebe6db;
+      --paper-ink: #1e1b18;
+      --cork-base: #b87e3b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      background: var(--bg-noir);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ===== TOP DEMO SWITCHER ===== */
+    .demo-bar {
+      background: #090a0c;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .demo-bar-title {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      color: var(--accent-amber);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .mode-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mode-tab {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      padding: 6px 11px;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      letter-spacing: 0.03em;
+    }
+
+    .mode-tab:hover {
+      border-color: rgba(255, 255, 255, 0.4);
+      color: var(--text-main);
+    }
+
+    .mode-tab.active {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* ===== VIEWS CONTAINER ===== */
+    .view-panel {
+      display: none;
+      flex: 1;
+      flex-direction: column;
+      min-height: calc(100vh - 48px);
+    }
+
+    .view-panel.active {
+      display: flex;
+    }
+
+    /* ===== SHARED HEADER (CORKBOARD VIEWS) ===== */
+    .case-header {
+      background: var(--bg-topbar);
+      padding: 12px 24px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .case-header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .case-agency {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10px;
+      color: #7d8590;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .case-title {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.05;
+    }
+
+    .score-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 5px 12px;
+      font-family: "IBM Plex Mono", monospace;
+    }
+
+    .score-box .label {
+      font-size: 10px;
+      color: #a9a296;
+      letter-spacing: 0.08em;
+    }
+
+    .score-box .val {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .stage-progress {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      padding-bottom: 8px;
+    }
+
+    .stage-item {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #7d8590;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.16);
+      padding-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .stage-item.done {
+      color: #d8d2c6;
+      border-bottom-color: #d8d2c6;
+    }
+
+    .stage-item.current {
+      color: #fff;
+      font-weight: 600;
+      border-bottom-color: #c93737;
+    }
+
+    .stage-badge-done {
+      font-size: 9px;
+      color: #d45b5b;
+      border: 1px solid #d45b5b;
+      border-radius: 999px;
+      padding: 1px 5px;
+      transform: rotate(-8deg);
+    }
+
+    .mission-bar {
+      background: var(--bg-subbar);
+      padding: 10px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .mission-kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10px;
+      color: #d45b5b;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .mission-title {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .mission-meta {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #b7b1a6;
+    }
+
+    .brief-btn {
+      background: #101214;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #e8e1d5;
+      padding: 5px 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+    }
+
+    /* ===== CORKBOARD CANVAS ===== */
+    .corkboard {
+      flex: 1;
+      position: relative;
+      background-color: var(--cork-base);
+      background-image:
+        radial-gradient(rgba(92, 53, 18, 0.35) 1px, transparent 1px),
+        radial-gradient(rgba(255, 224, 178, 0.2) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.05) 18%, rgba(0, 0, 0, 0.25));
+      background-size: 14px 14px, 19px 19px, 100% 100%;
+      background-position: 0 0, 7px 7px, 0 0;
+      padding: 18px 24px 28px;
+      overflow: hidden;
+      min-height: 290px;
+    }
+
+    .cork-hint {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: rgba(34, 20, 8, 0.72);
+      margin-bottom: 18px;
+    }
+
+    .pin-grid {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    .pin-card {
+      width: 112px;
+      background: #f4efe6;
+      padding: 6px 6px 8px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+      position: relative;
+      cursor: grab;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      user-select: none;
+    }
+
+    .pin-card:hover {
+      transform: translateY(-3px) rotate(0deg) !important;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.45);
+      z-index: 5;
+    }
+
+    .pin-card.dragging {
+      opacity: 0.55;
+      cursor: grabbing;
+    }
+
+    .pin-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #ff6b6b, #b31919 70%, #5c0a0a);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+      position: absolute;
+      top: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .pin-tag-new {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      background: #b92c2c;
+      color: #fff;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 9px;
+      font-weight: 700;
+      padding: 1px 4px;
+      transform: rotate(6deg);
+    }
+
+    .pin-thumb {
+      height: 98px;
+      background: #d8d2c7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #3c352e;
+      text-align: center;
+      padding: 6px;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+    }
+
+    .pin-thumb.doc {
+      background: linear-gradient(180deg, #faf8f3, #e9e2d4);
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .pin-lines {
+      width: 78%;
+      height: 3px;
+      background: rgba(0, 0, 0, 0.18);
+      border-radius: 2px;
+    }
+
+    .pin-caption {
+      margin-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 9.5px;
+      color: #1f1a16;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-weight: 600;
+    }
+
+    /* ===== BOTTOM WOOD DRAWER ===== */
+    .drawer {
+      background:
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.015) 0px,
+          rgba(255, 255, 255, 0.015) 2px,
+          transparent 2px,
+          transparent 14px
+        ),
+        linear-gradient(180deg, #2d1e15 0%, #1d130e 100%);
+      border-top: 3px solid #3c291d;
+      padding: 16px 24px 18px;
+      box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.45);
+      position: relative;
+    }
+
+    .drawer-top-actions {
+      position: absolute;
+      top: 12px;
+      right: 18px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .hint-btn, .collapse-btn {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      padding: 5px 10px;
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #ddd4c6;
+      cursor: pointer;
+    }
+
+    .hint-btn:hover, .collapse-btn:hover {
+      border-color: var(--accent-amber);
+      color: #fff;
+    }
+
+    /* ===== MODE 1: STAMP AUDIT TABLE ===== */
+    .audit-layout {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .paper-sheet {
+      background: var(--paper);
+      color: var(--paper-ink);
+      padding: 14px 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      border: 1px solid #bfb6a3;
+      position: relative;
+    }
+
+    .paper-header {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      font-size: 10px;
+      align-items: start;
+      margin-bottom: 10px;
+      text-align: center;
+      font-family: "Newsreader", serif;
+    }
+
+    .paper-header .left { text-align: left; font-weight: 600; font-size: 9.5px; }
+    .paper-header .center h3 { font-size: 16px; font-weight: 700; letter-spacing: 0.03em; }
+    .paper-header .center p { font-style: italic; font-size: 10px; color: #4c453c; }
+    .paper-header .right { text-align: right; font-size: 9.5px; color: #4c453c; }
+
+    .audit-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      font-family: "Newsreader", serif;
+    }
+
+    .audit-table th, .audit-table td {
+      border: 1px solid #8a8274;
+      padding: 6px 8px;
+      vertical-align: middle;
+    }
+
+    .audit-table th {
+      font-family: "IBM Plex Sans", sans-serif;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: rgba(0, 0, 0, 0.05);
+    }
+
+    .audit-table tr.active-row {
+      background: rgba(212, 166, 86, 0.22);
+      cursor: pointer;
+    }
+
+    .audit-table tr {
+      cursor: pointer;
+    }
+
+    .audit-result-cell {
+      width: 145px;
+      text-align: center;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 700;
+      font-size: 11px;
+    }
+
+    .stamp-mark {
+      display: inline-block;
+      padding: 2px 7px;
+      border: 2px solid;
+      border-radius: 3px;
+      transform: rotate(-4deg);
+      font-size: 10px;
+      letter-spacing: 0.04em;
+    }
+
+    .stamp-mark.proven { color: #1b4385; border-color: #1b4385; }
+    .stamp-mark.refuted { color: #9c1f1f; border-color: #9c1f1f; }
+    .stamp-mark.unknown { color: #4d5156; border-color: #4d5156; }
+
+    .stamp-controls-title {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: var(--accent-amber);
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .stamps-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .rubber-stamp {
+      background: transparent;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.08s ease, filter 0.15s ease;
+    }
+
+    .stamp-img-wrap {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 16px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 9px 16px rgba(0, 0, 0, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.08s ease, filter 0.15s ease, box-shadow 0.08s ease;
+    }
+
+    .rubber-stamp img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 48%;
+      transform: scale(1.36);
+      display: block;
+    }
+
+    .rubber-stamp:hover .stamp-img-wrap {
+      filter: brightness(1.08);
+      box-shadow: 0 11px 20px rgba(0, 0, 0, 0.7);
+    }
+
+    .rubber-stamp:active .stamp-img-wrap {
+      transform: translateY(4px) scale(0.97);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+    }
+
+    .stamp-key {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      line-height: 18px;
+      text-align: center;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10.5px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 3px;
+      color: #e5ded2;
+    }
+
+    .stamp-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .submit-inline-btn {
+      padding: 11px 18px;
+      background: #2f2620;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #8c8276;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      cursor: not-allowed;
+      transition: all 0.15s ease;
+    }
+
+    .submit-inline-btn.ready {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #fff;
+      cursor: pointer;
+    }
+
+    /* ===== FULLSCREEN NOIR VIEWS (MODES 2 & 3) ===== */
+    .noir-screen {
+      flex: 1;
+      background:
+        radial-gradient(circle at 50% 30%, rgba(72, 46, 28, 0.28), transparent 60%),
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.012) 0px,
+          rgba(255, 255, 255, 0.012) 1px,
+          transparent 1px,
+          transparent 4px
+        ),
+        #18110c;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 32px 26px;
+      position: relative;
+    }
+
+    .noir-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back-btn {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      color: #d6cec2;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+
+    .noir-score {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #b7ad9f;
+      letter-spacing: 0.08em;
+    }
+
+    .noir-score strong {
+      font-size: 14px;
+      color: #fff;
+      margin-left: 6px;
+    }
+
+    .stage-stamp-circle {
+      position: absolute;
+      top: 18px;
+      left: 110px;
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      border: 2px solid rgba(185, 62, 62, 0.65);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: rgba(212, 92, 92, 0.8);
+      font-family: "IBM Plex Mono", monospace;
+      transform: rotate(-14deg);
+      pointer-events: none;
+    }
+
+    .stage-stamp-circle .sm { font-size: 8px; letter-spacing: 0.08em; }
+    .stage-stamp-circle .lg { font-size: 18px; font-weight: 700; line-height: 1; }
+
+    .noir-center {
+      max-width: 960px;
+      width: 100%;
+      margin: 12px auto;
+      text-align: center;
+    }
+
+    .noir-speaker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #d45b5b;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .noir-question {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: clamp(32px, 4.4vw, 52px);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #f4efe6;
+      margin-bottom: 10px;
+    }
+
+    .noir-sub {
+      font-size: 14px;
+      color: #b7ad9f;
+      margin-bottom: 6px;
+    }
+
+    .noir-kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #8f8476;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    /* ===== MODE 2: SUSPECT LINEUP ===== */
+    .suspect-grid {
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      margin: 22px 0 18px;
+    }
+
+    .suspect-card {
+      width: 190px;
+      background: #ece7dc;
+      color: #1f1b18;
+      padding: 10px 10px 16px;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55);
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      border: 3px solid transparent;
+    }
+
+    .suspect-card:nth-child(1) { transform: rotate(-2.5deg); }
+    .suspect-card:nth-child(2) { transform: rotate(1.2deg); }
+    .suspect-card:nth-child(3) { transform: rotate(-1.5deg); }
+
+    .suspect-card .tape {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 48px;
+      height: 18px;
+      background: rgba(214, 198, 152, 0.65);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    }
+
+    .suspect-photo {
+      height: 170px;
+      background: linear-gradient(180deg, #b8b2a7 0%, #8f887d 100%);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      overflow: hidden;
+      filter: grayscale(100%) contrast(1.05);
+      transition: filter 0.2s ease;
+    }
+
+    .suspect-num {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      background: #171412;
+      color: #f4efe6;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+    }
+
+    .suspect-avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      background: #4e4943;
+      position: relative;
+      margin-top: 12px;
+    }
+
+    .suspect-avatar::after {
+      content: "";
+      position: absolute;
+      width: 112px;
+      height: 54px;
+      border-radius: 56px 56px 0 0;
+      background: #2f2b27;
+      bottom: -44px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .suspect-stamp {
+      display: none;
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-12deg);
+      background: rgba(245, 240, 232, 0.92);
+      border: 3px solid #b92c2c;
+      color: #b92c2c;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 2px 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      z-index: 3;
+    }
+
+    .suspect-card.selected {
+      transform: translateY(-10px) scale(1.04) rotate(0deg) !important;
+      border-color: #d64545;
+      box-shadow: 0 0 28px var(--accent-red-glow), 0 18px 34px rgba(0, 0, 0, 0.65);
+      z-index: 10;
+    }
+
+    .suspect-card.selected .suspect-photo {
+      filter: grayscale(10%) contrast(1.08);
+    }
+
+    .suspect-card.selected .suspect-stamp {
+      display: block;
+    }
+
+    .suspect-grid.has-selection .suspect-card:not(.selected) {
+      opacity: 0.48;
+    }
+
+    .suspect-name {
+      font-family: "IBM Plex Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .suspect-role {
+      font-size: 11.5px;
+      color: #524b43;
+      margin-top: 2px;
+    }
+
+    /* ===== MODE 3: MULTIPLE CHOICE ===== */
+    .mcq-list {
+      max-width: 580px;
+      margin: 24px auto 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .mcq-option {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 14px 18px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #f0e9dc;
+      font-size: 14px;
+      line-height: 1.45;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .mcq-option:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.36);
+    }
+
+    .mcq-option.selected {
+      background: rgba(185, 44, 44, 0.18);
+      border-color: #d64545;
+      box-shadow: 0 0 18px rgba(185, 44, 44, 0.25);
+    }
+
+    .mcq-key {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-amber);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* ===== SHARED NOIR BOTTOM SUBMIT BAR ===== */
+    .noir-footer {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .noir-submit-row {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 0;
+    }
+
+    .noir-hint-box {
+      border: 1px dashed rgba(255, 255, 255, 0.28);
+      background: rgba(0, 0, 0, 0.28);
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      color: #e8e0d2;
+      font-family: "IBM Plex Mono", monospace;
+      text-align: left;
+    }
+
+    .noir-hint-box .lbl { font-size: 12px; font-weight: 700; display: block; }
+    .noir-hint-box .cost { font-size: 10px; color: var(--accent-amber); }
+    .noir-hint-box .cnt { font-size: 11px; color: #b7ad9f; }
+
+    .noir-submit-btn {
+      border: none;
+      background: #4e4237;
+      color: #9e9184;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: not-allowed;
+      transition: all 0.15s ease;
+    }
+
+    .noir-submit-btn.ready {
+      background: var(--accent-red);
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .noir-penalty {
+      text-align: center;
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: #9e9487;
+    }
+
+    /* ===== MODES 4 & 5: TWO-SLOT EVIDENCE DRAWER ===== */
+    .evidence-drawer-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .folder-badge {
+      width: 90px;
+      height: 100px;
+      background: linear-gradient(180deg, #ece6da, #d9d1c2);
+      color: #211c17;
+      border-radius: 3px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+      transform: rotate(-3deg);
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .folder-badge .tag {
+      background: #a62b2b;
+      color: #fff;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 8px;
+      font-weight: 700;
+      padding: 2px 6px;
+      margin-bottom: 4px;
+    }
+
+    .folder-badge .txt {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .claim-box {
+      width: 225px;
+      flex-shrink: 0;
+    }
+
+    .claim-kicker {
+      display: inline-block;
+      background: #a62b2b;
+      color: #fff;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 9px;
+      font-weight: 700;
+      padding: 2px 6px;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .claim-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.28;
+      margin-bottom: 4px;
+    }
+
+    .claim-note {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .arrow-label {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 9px;
+      color: var(--accent-amber);
+      text-align: center;
+      letter-spacing: 0.06em;
+      flex-shrink: 0;
+    }
+
+    .slots-wrap {
+      display: flex;
+      gap: 12px;
+      flex: 1;
+      min-width: 320px;
+    }
+
+    .evidence-slot {
+      flex: 1;
+      min-height: 92px;
+      border: 1.5px dashed var(--border-dashed);
+      background: rgba(0, 0, 0, 0.25);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .evidence-slot.drag-over {
+      border-color: var(--accent-amber);
+      background: rgba(212, 166, 86, 0.15);
+    }
+
+    .evidence-slot.filled {
+      border-style: solid;
+      border-color: #d4a656;
+      background: rgba(212, 166, 86, 0.12);
+    }
+
+    .slot-title {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #f0e8da;
+    }
+
+    .slot-sub {
+      font-size: 10.5px;
+      color: #a99d8d;
+    }
+
+    .mini-avatars {
+      display: flex;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .mini-avatar-btn {
+      background: #17120e;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #e8e0d2;
+      padding: 4px 7px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10px;
+      cursor: pointer;
+    }
+
+    .mini-avatar-btn.selected {
+      background: var(--accent-red);
+      border-color: var(--accent-red);
+      color: #fff;
+    }
+
+    .round-submit-btn {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 3px solid #4c433c;
+      background: radial-gradient(circle at 35% 30%, #3b3530, #1c1815);
+      color: #7d746b;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      cursor: not-allowed;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .round-submit-btn.ready {
+      border-color: #d64545;
+      background: radial-gradient(circle at 35% 30%, #d43f3f, #7d1919);
+      color: #fff;
+      box-shadow: 0 0 18px rgba(185, 44, 44, 0.55);
+      cursor: pointer;
+    }
+
+    /* ===== TOAST FEEDBACK ===== */
+    /* ===== VIEW 6: STAGE DEBRIEF & TYPEWRITER BRIEFING ===== */
+    .debrief-shell {
+      max-width: 780px;
+      width: 100%;
+      margin: 18px auto;
+      background:
+        repeating-linear-gradient(
+          0deg,
+          rgba(255, 255, 255, 0.015) 0px,
+          rgba(255, 255, 255, 0.015) 1px,
+          transparent 1px,
+          transparent 3px
+        ),
+        #1b1511;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 28px 34px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+      position: relative;
+      text-align: left;
+    }
+
+    .debrief-stamp {
+      position: absolute;
+      top: 22px;
+      right: 26px;
+      border: 2.5px solid #c93737;
+      color: #d64c4c;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 3px 12px;
+      transform: rotate(-8deg);
+      opacity: 0.9;
+    }
+
+    .debrief-kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: var(--accent-amber);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .debrief-title {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+
+    .debrief-points {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 16px 0;
+      margin: 14px 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: #e6dfd2;
+    }
+
+    .debrief-point {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .debrief-point .dot {
+      color: #d45b5b;
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .debrief-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .debrief-score {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .debrief-score strong {
+      color: var(--accent-amber);
+      font-size: 15px;
+    }
+
+    .primary-noir-btn {
+      background: var(--accent-red);
+      border: 1px solid #d64545;
+      color: #fff;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 10px 24px;
+      cursor: pointer;
+      transition: filter 0.15s ease;
+    }
+
+    .primary-noir-btn:hover { filter: brightness(1.1); }
+
+    .typewriter-box {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 14.5px;
+      line-height: 1.75;
+      color: #f3ede2;
+      min-height: 170px;
+      white-space: pre-wrap;
+      padding: 16px 18px;
+      background: rgba(0, 0, 0, 0.35);
+      border-left: 3px solid var(--accent-red);
+      margin: 14px 0 18px;
+    }
+
+    .tw-cursor {
+      display: inline-block;
+      width: 9px;
+      height: 16px;
+      background: var(--accent-amber);
+      vertical-align: -2px;
+      margin-left: 2px;
+      animation: blinkCursor 0.7s steps(1) infinite;
+    }
+
+    @keyframes blinkCursor {
+      50% { opacity: 0; }
+    }
+
+    .tw-controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .tw-mini-btn {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #ded6c8;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      padding: 6px 11px;
+      cursor: pointer;
+    }
+
+    .tw-mini-btn:hover { border-color: var(--accent-amber); color: #fff; }
+
+    /* ===== INLINE BRIEFING DROPDOWN (UNDER MISSION BAR) ===== */
+    .brief-dropdown {
+      background: #14181d;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 14px 24px 16px;
+      display: grid;
+      grid-template-columns: 1.8fr 280px;
+      gap: 24px;
+      align-items: start;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+      position: relative;
+      z-index: 15;
+    }
+
+    .brief-dropdown.collapsed {
+      display: none;
+    }
+
+    .brief-dd-kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10.5px;
+      color: #a99d8d;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .brief-dd-kicker .sq {
+      width: 6px;
+      height: 6px;
+      background: #c93737;
+      display: inline-block;
+    }
+
+    .brief-dd-text {
+      font-family: "IBM Plex Sans", sans-serif;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: #f3ede2;
+      min-height: 52px;
+      white-space: pre-wrap;
+    }
+
+    .brief-dd-controls {
+      margin-top: 10px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .brief-dd-right-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10px;
+      color: #9e9487;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .brief-dd-folder {
+      border: 1px solid rgba(212, 166, 86, 0.55);
+      background: rgba(212, 166, 86, 0.07);
+      padding: 6px 10px;
+      margin-bottom: 6px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px;
+      color: #e6d5b2;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brief-dd-folder .cnt {
+      color: #9e9487;
+      font-size: 10px;
+    }
+
+    .report-float-btn {
+      position: absolute;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #b92c2c;
+      border: none;
+      color: #fff;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 10px 28px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+      cursor: pointer;
+    }
+
+    @media (max-width: 900px) {
+      .brief-dropdown { grid-template-columns: 1fr; }
+    }
+
+    /* ===== VIEW 7: ATMOSPHERIC CASE UPDATE / STAGE EXPLANATION ===== */
+    .case-update-screen {
+      flex: 1;
+      background:
+        radial-gradient(circle at 72% 40%, rgba(74, 102, 114, 0.22), transparent 45%),
+        radial-gradient(circle at 22% 28%, rgba(168, 128, 76, 0.14), transparent 42%),
+        linear-gradient(180deg, rgba(16, 17, 19, 0.78) 0%, rgba(12, 12, 13, 0.92) 100%),
+        #121417;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .case-update-inner {
+      max-width: 520px;
+      width: 100%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cu-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      gap: 12px;
+    }
+
+    .cu-kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10.5px;
+      color: #c94646;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .cu-explain-btn {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10.5px;
+      color: #c9c2b6;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 4px 10px;
+      cursor: pointer;
+    }
+
+    .cu-explain-btn:hover {
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #fff;
+    }
+
+    .cu-heading {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #f3ede2;
+      margin-bottom: 16px;
+    }
+
+    .cu-body {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12.5px;
+      line-height: 1.85;
+      color: #d6d0c4;
+      margin-bottom: 18px;
+    }
+
+    .cu-callout {
+      border-left: 2.5px solid #c94646;
+      padding: 4px 0 4px 14px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: #f3ede2;
+      margin: 16px 0 18px;
+    }
+
+    .cu-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 22px;
+    }
+
+    .cu-open-btn {
+      background: #eae4d8;
+      color: #161412;
+      border: none;
+      padding: 9px 18px;
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.1s ease, filter 0.15s ease;
+    }
+
+    .cu-open-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    .cu-explain-drawer {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 14px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11.5px;
+      line-height: 1.7;
+      color: #d6d0c4;
+    }
+
+    .cu-explain-drawer.open {
+      display: block;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #121619;
+      border: 1px solid var(--accent-amber);
+      color: #f4efe6;
+      padding: 10px 18px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 900px) {
+      .audit-layout { grid-template-columns: 1fr; }
+      .stage-stamp-circle { display: none; }
+      .noir-submit-row { grid-template-columns: 120px 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP PROTOTYPE SWITCHER -->
+  <header class="demo-bar">
+    <div class="demo-bar-title">Dossier UI Prototype · 5 Mẫu Giao Diện Câu Hỏi</div>
+    <nav class="mode-tabs" aria-label="Chọn mẫu giao diện">
+      <button class="mode-tab active" data-target="view-audit">1. Đóng dấu rà soát</button>
+      <button class="mode-tab" data-target="view-suspect">2. Chọn nghi phạm</button>
+      <button class="mode-tab" data-target="view-mcq">3. Trắc nghiệm A/B/C/D</button>
+      <button class="mode-tab" data-target="view-testimony">4. Chọn 2 lời khai</button>
+      <button class="mode-tab" data-target="view-contradiction">5. Kéo thả mâu thuẫn</button>
+      <button class="mode-tab" data-target="view-debrief">6. Lời Trung tá</button>
+      <button class="mode-tab" data-target="view-stage-explain">7. Giải thích chặng</button>
+    </nav>
+  </header>
+
+  <!-- =================================================================== -->
+  <!-- VIEW 1: STAMP AUDIT TABLE (CORKBOARD + BOTTOM DRAWER)               -->
+  <!-- =================================================================== -->
+  <section id="view-audit" class="view-panel active">
+    <div class="case-header">
+      <div class="case-header-top">
+        <div>
+          <div class="case-agency">Công an phường Lâm Sương (Hư cấu) · Hồ sơ vụ án số 02</div>
+          <div class="case-title">Biệt Thự Sương Mù</div>
+        </div>
+        <div class="score-box"><span class="label">ĐIỂM</span><span class="val" id="global-score-1">900</span></div>
+      </div>
+      <div class="stage-progress">
+        <div class="stage-item done"><span>CHẶNG 1 · SƯƠNG PHỦ</span><span class="stage-badge-done">XONG</span></div>
+        <div class="stage-item done"><span>CHẶNG 2 · XUYÊN SƯƠNG</span><span class="stage-badge-done">XONG</span></div>
+        <div class="stage-item current"><span>CHẶNG 3 · MƯỜI NĂM TRONG SƯƠNG</span></div>
+        <div class="stage-item"><span>CHẶNG 4</span></div>
+      </div>
+    </div>
+
+    <div class="mission-bar">
+      <div>
+        <div class="mission-kicker">Lệnh giao · Chặng 3/4</div>
+        <div class="mission-title">Mở lại hồ sơ đêm Giáng sinh 2015</div>
+      </div>
+      <div class="mission-meta">
+        <button class="brief-btn">■ LỜI TRUNG TÁ KHẢI ▾</button>
+        <span>HỒ SƠ ĐÃ XEM <strong>13 / 23</strong></span>
+        <span>HÔM NAY <strong>26/12/2025</strong></span>
+      </div>
+    </div>
+
+    <div class="corkboard">
+      <div class="cork-hint">Kéo tài liệu để sắp xếp · bấm đinh ghim đỏ để nối dây · dùng phím 1 / 2 / 3 để đóng dấu nhanh</div>
+      <div class="pin-grid">
+        <div class="pin-card" style="transform: rotate(-1.5deg)">
+          <span class="pin-dot"></span>
+          <div class="pin-thumb doc"><div class="pin-lines"></div><div class="pin-lines"></div><div class="pin-lines"></div><div style="font-size:9px;margin-top:4px">E11</div></div>
+          <div class="pin-caption">E11 Lời khai lần 2</div>
+        </div>
+        <div class="pin-card" style="transform: rotate(1deg)">
+          <span class="pin-dot"></span>
+          <div class="pin-thumb doc"><div class="pin-lines"></div><div class="pin-lines"></div><div class="pin-lines"></div><div style="font-size:9px;margin-top:4px">E12</div></div>
+          <div class="pin-caption">E12 Lời khai lần 2</div>
+        </div>
+        <div class="pin-card" style="transform: rotate(-2deg)">
+          <span class="pin-dot"></span><span class="pin-tag-new">MỚI</span>
+          <div class="pin-thumb" style="background:#cfc5b7">Ảnh hiện trường<br/>E48</div>
+          <div class="pin-caption">E48 Bàn tay phải</div>
+        </div>
+        <div class="pin-card" style="transform: rotate(1.8deg)">
+          <span class="pin-dot"></span>
+          <div class="pin-thumb doc"><div class="pin-lines"></div><div class="pin-lines"></div><div class="pin-lines"></div><div style="font-size:9px;margin-top:4px">E45</div></div>
+          <div class="pin-caption">E45 Bản trích xuất</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer">
+      <div class="drawer-top-actions">
+        <button class="hint-btn" onclick="showToast('Manh mối: Đối chiếu E11 và E45 để kiểm tra mốc thời gian 23:10.')">Manh mối 0/1 -100</button>
+        <button class="collapse-btn">Thu gọn ▾</button>
+      </div>
+
+      <div class="audit-layout">
+        <div class="paper-sheet">
+          <div class="paper-header">
+            <div class="left">CÔNG AN TỈNH LÂM ĐỒNG<br/>CƠ QUAN CẢNH SÁT ĐIỀU TRA</div>
+            <div class="center">
+              <h3>PHIẾU RÀ SOÁT HỒ SƠ LƯU TRỮ</h3>
+              <p>Hồ sơ 2512/15-LS · vụ việc đêm 24/12/2015 · rà soát ngày 26/12/2025</p>
+            </div>
+            <div class="right">Mẫu RS-03<br/>Tờ 1/1</div>
+          </div>
+
+          <table class="audit-table" id="audit-table">
+            <thead>
+              <tr>
+                <th style="width:36px">TT</th>
+                <th>Nhận định trong hồ sơ 2015</th>
+                <th style="width:150px">Kết luận rà soát</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-row="0" class="active-row">
+                <td style="text-align:center">1</td>
+                <td>An cho biết cô về tới nơi nhưng không vào được nhà.</td>
+                <td class="audit-result-cell">?</td>
+              </tr>
+              <tr data-row="1">
+                <td style="text-align:center">2</td>
+                <td>Khi viết tường trình ngày 25/12/2015, cả bốn người đều đã biết An không vào được nhà.</td>
+                <td class="audit-result-cell"></td>
+              </tr>
+              <tr data-row="2">
+                <td style="text-align:center">3</td>
+                <td>Việc cửa chính "chỉ khóa chốt như mọi đêm" là điều nhóm tự biết qua những đêm ở biệt thự.</td>
+                <td class="audit-result-cell"></td>
+              </tr>
+              <tr data-row="3">
+                <td style="text-align:center">4</td>
+                <td>An ngã xuống vực trước 23 giờ 10.</td>
+                <td class="audit-result-cell"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <div class="stamp-controls-title" id="audit-status">Rà soát hồ sơ 2015 · Nhận định 1/4</div>
+          <div class="stamps-row">
+            <button class="rubber-stamp" aria-label="Đã chứng minh" onclick="applyStamp('proven', 'ĐÃ CHỨNG MINH')">
+              <span class="stamp-img-wrap"><img src="img/Đã Chứng Minh.png" alt="ĐÃ CHỨNG MINH" /></span>
+              <span class="stamp-key">1</span>
+            </button>
+            <button class="rubber-stamp" aria-label="Bị bác bỏ" onclick="applyStamp('refuted', 'BỊ BÁC BỎ')">
+              <span class="stamp-img-wrap"><img src="img/Bị Bác Bỏ.png" alt="BỊ BÁC BỎ" /></span>
+              <span class="stamp-key">2</span>
+            </button>
+            <button class="rubber-stamp" aria-label="Chưa đủ căn cứ" onclick="applyStamp('unknown', 'CHƯA ĐỦ CĂN CỨ')">
+              <span class="stamp-img-wrap"><img src="img/Chưa đủ căn cứ.png" alt="CHƯA ĐỦ CĂN CỨ" /></span>
+              <span class="stamp-key">3</span>
+            </button>
+          </div>
+          <div class="stamp-footer">
+            <div>
+              Đã đóng <strong id="audit-count">0/4</strong><br/>
+              Điểm hồ sơ 900 · Trình sai -50
+            </div>
+            <button class="submit-inline-btn" id="audit-submit" onclick="submitAudit()">KÝ &amp; TRÌNH TRUNG TÁ KHẢI</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- VIEW 2: SUSPECT LINEUP                                              -->
+  <!-- =================================================================== -->
+  <section id="view-suspect" class="view-panel">
+    <div class="noir-screen">
+      <div class="noir-topbar">
+        <button class="back-btn" onclick="switchTab('view-audit')">‹ Quay lại hồ sơ</button>
+        <div class="noir-score">ĐIỂM HỒ SƠ <strong>1000</strong></div>
+      </div>
+
+      <div class="noir-center">
+        <div class="noir-speaker">Trung tá Khải</div>
+        <h1 class="noir-question">Trước khi pháp y lên tiếng,<br/>ai đã đưa câu chuyện tai nạn vào hồ sơ?</h1>
+        <p class="noir-sub">Xem lại những thông tin được cung cấp trước khi có kết luận pháp y.</p>
+        <div class="noir-kicker">Chọn một người</div>
+
+        <div class="suspect-grid" id="suspect-grid">
+          <div class="suspect-card" data-suspect="Trần Minh Quang">
+            <span class="tape"></span>
+            <div class="suspect-photo">
+              <span class="suspect-num">N°01</span>
+              <div class="suspect-avatar"></div>
+              <span class="suspect-stamp">NGHI VẤN</span>
+            </div>
+            <div class="suspect-name">Trần Minh Quang</div>
+            <div class="suspect-role">Biên tập viên truyền hình<br/>Phòng ngủ 1</div>
+          </div>
+
+          <div class="suspect-card" data-suspect="Phạm Thu Hương">
+            <span class="tape"></span>
+            <div class="suspect-photo">
+              <span class="suspect-num">N°02</span>
+              <div class="suspect-avatar"></div>
+              <span class="suspect-stamp">NGHI VẤN</span>
+            </div>
+            <div class="suspect-name">Phạm Thu Hương</div>
+            <div class="suspect-role">Bác sĩ<br/>Phòng ngủ 2</div>
+          </div>
+
+          <div class="suspect-card" data-suspect="Lê Thị Linh">
+            <span class="tape"></span>
+            <div class="suspect-photo">
+              <span class="suspect-num">N°03</span>
+              <div class="suspect-avatar"></div>
+              <span class="suspect-stamp">NGHI VẤN</span>
+            </div>
+            <div class="suspect-name">Lê Thị Linh</div>
+            <div class="suspect-role">Giáo viên<br/>Phòng ngủ 2</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="noir-footer">
+        <div class="noir-submit-row">
+          <button class="noir-hint-box" onclick="showToast('Manh mối: Kiểm tra biên bản tiếp nhận ban đầu E01.')">
+            <span><span class="lbl">MANH MỐI</span><span class="cost">-100 điểm</span></span>
+            <span class="cnt">0/1</span>
+          </button>
+          <button class="noir-submit-btn" id="suspect-submit" onclick="submitSuspect()">Gửi Trung tá Khải</button>
+        </div>
+        <div class="noir-penalty">Trả lời sai sẽ bị trừ 100 điểm.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- VIEW 3: MULTIPLE CHOICE (A/B/C/D)                                   -->
+  <!-- =================================================================== -->
+  <section id="view-mcq" class="view-panel">
+    <div class="noir-screen">
+      <div class="stage-stamp-circle">
+        <span class="sm">CHẶNG</span>
+        <span class="lg">01</span>
+      </div>
+
+      <div class="noir-topbar">
+        <button class="back-btn" onclick="switchTab('view-audit')">‹ Quay lại hồ sơ</button>
+        <div class="noir-score">ĐIỂM HỒ SƠ <strong>1000</strong></div>
+      </div>
+
+      <div class="noir-center">
+        <div class="noir-speaker">Trung tá Khải</div>
+        <h1 class="noir-question">Từ những gì đang có, cậu kết luận<br/>được gì về thương tích của Trung?</h1>
+        <p class="noir-sub">Dựa vào kết quả khám nghiệm và dấu vết tại hiện trường, hãy đưa ra nhận định có căn cứ nhất.</p>
+
+        <div class="mcq-list" id="mcq-list">
+          <button class="mcq-option" data-choice="A">
+            <span class="mcq-key">A</span>
+            <span>Thương tích nhiều khả năng bắt nguồn từ một cú ngã trong phòng ngủ.</span>
+          </button>
+          <button class="mcq-option" data-choice="B">
+            <span class="mcq-key">B</span>
+            <span>Chưa đủ căn cứ để xác định thương tích phát sinh trong hoàn cảnh nào.</span>
+          </button>
+          <button class="mcq-option" data-choice="C">
+            <span class="mcq-key">C</span>
+            <span>Những xáo trộn tại hiện trường cho thấy thương tích có thể là hậu quả của một cuộc xô xát.</span>
+          </button>
+          <button class="mcq-option" data-choice="D">
+            <span class="mcq-key">D</span>
+            <span>Vị trí thi thể và tình trạng đồ vật cho thấy thương tích phát sinh tại khu vực cạnh giường.</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="noir-footer">
+        <div class="noir-submit-row">
+          <button class="noir-hint-box" onclick="showToast('Manh mối: Báo cáo pháp y chưa xác định góc va chạm.')">
+            <span><span class="lbl">MANH MỐI</span><span class="cost">-100 điểm</span></span>
+            <span class="cnt">0/1</span>
+          </button>
+          <button class="noir-submit-btn" id="mcq-submit" onclick="submitMcq()">Gửi Trung tá Khải</button>
+        </div>
+        <div class="noir-penalty">Trả lời sai sẽ bị trừ 100 điểm.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- VIEW 4: TWO-SLOT TESTIMONY SELECTOR                                 -->
+  <!-- =================================================================== -->
+  <section id="view-testimony" class="view-panel">
+    <div class="case-header">
+      <div class="case-header-top">
+        <div>
+          <div class="case-agency">Công an phường Lâm Sương (Hư cấu) · Hồ sơ vụ án số 02</div>
+          <div class="case-title">Biệt Thự Sương Mù</div>
+        </div>
+        <div class="score-box"><span class="label">ĐIỂM</span><span class="val">1000</span></div>
+      </div>
+      <div class="stage-progress">
+        <div class="stage-item current"><span>CHẶNG 1 · SƯƠNG PHỦ</span></div>
+        <div class="stage-item"><span>CHẶNG 2</span></div>
+        <div class="stage-item"><span>CHẶNG 3</span></div>
+        <div class="stage-item"><span>CHẶNG 4</span></div>
+      </div>
+    </div>
+
+    <div class="mission-bar">
+      <div>
+        <div class="mission-kicker">Lệnh giao · Chặng 1/4</div>
+        <div class="mission-title">Lý do thật của chuyến đi Đà Lạt</div>
+      </div>
+      <div class="mission-meta">
+        <button class="brief-btn">■ LỜI TRUNG TÁ KHẢI ▾</button>
+        <span>HỒ SƠ ĐÃ XEM <strong>0 / 10</strong></span>
+      </div>
+    </div>
+
+    <div class="corkboard">
+      <div class="cork-hint">Chọn hai lời khai của hai nhân chứng khác nhau ở thanh bên dưới để trình kết luận</div>
+      <div class="pin-grid">
+        <div class="pin-card" style="transform: rotate(-1deg)"><span class="pin-dot"></span><div class="pin-thumb">Trung<br/>Nạn nhân</div><div class="pin-caption">Trung · Nạn nhân</div></div>
+        <div class="pin-card" style="transform: rotate(1.5deg)"><span class="pin-dot"></span><div class="pin-thumb">Quang<br/>Biên tập viên</div><div class="pin-caption">Quang · Biên tập viên</div></div>
+        <div class="pin-card" style="transform: rotate(-1.5deg)"><span class="pin-dot"></span><div class="pin-thumb">Hương<br/>Bác sĩ</div><div class="pin-caption">Hương · Bác sĩ</div></div>
+        <div class="pin-card" style="transform: rotate(1deg)"><span class="pin-dot"></span><div class="pin-thumb">Linh<br/>Giáo viên</div><div class="pin-caption">Linh · Giáo viên</div></div>
+      </div>
+    </div>
+
+    <div class="drawer">
+      <div class="drawer-top-actions">
+        <button class="hint-btn" onclick="showToast('Manh mối: Chú ý lời khai về lý do đặt phòng của Quang và Linh.')">Manh mối 0/1 -100</button>
+        <button class="collapse-btn">Thu gọn ▾</button>
+      </div>
+
+      <div class="evidence-drawer-inner">
+        <div class="folder-badge">
+          <span class="tag">VẬT CHỨNG</span>
+          <span class="txt">LỜI KHAI<br/>E09 · 3 NGƯỜI</span>
+        </div>
+
+        <div class="claim-box">
+          <span class="claim-kicker">CẦN CHỨNG MINH</span>
+          <div class="claim-title">Những lời khai nào cho thấy chuyến đi còn có mục đích khác?</div>
+          <div class="claim-note">Chọn hai đoạn, của hai người khác nhau.</div>
+        </div>
+
+        <div class="arrow-label">CHỨNG<br/>MINH<br/>BẰNG<br/>──▸</div>
+
+        <div class="slots-wrap">
+          <div class="evidence-slot" id="t-slot-1">
+            <div class="slot-title">CHỨNG CỨ 1</div>
+            <div class="slot-sub">Chọn lời khai của</div>
+            <div class="mini-avatars">
+              <button class="mini-avatar-btn" onclick="pickTestimony(1, 'Quang', this)">Quang</button>
+              <button class="mini-avatar-btn" onclick="pickTestimony(1, 'Hương', this)">Hương</button>
+              <button class="mini-avatar-btn" onclick="pickTestimony(1, 'Linh', this)">Linh</button>
+            </div>
+          </div>
+
+          <div class="evidence-slot" id="t-slot-2">
+            <div class="slot-title">CHỨNG CỨ 2</div>
+            <div class="slot-sub">Chọn lời khai của</div>
+            <div class="mini-avatars">
+              <button class="mini-avatar-btn" onclick="pickTestimony(2, 'Quang', this)">Quang</button>
+              <button class="mini-avatar-btn" onclick="pickTestimony(2, 'Hương', this)">Hương</button>
+              <button class="mini-avatar-btn" onclick="pickTestimony(2, 'Linh', this)">Linh</button>
+            </div>
+          </div>
+        </div>
+
+        <button class="round-submit-btn" id="testimony-submit" onclick="submitTestimony()">TRÌNH</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- VIEW 5: DRAG & DROP CONTRADICTION                                   -->
+  <!-- =================================================================== -->
+  <section id="view-contradiction" class="view-panel">
+    <div class="case-header">
+      <div class="case-header-top">
+        <div>
+          <div class="case-agency">Công an phường Lâm Sương (Hư cấu) · Hồ sơ vụ án số 02</div>
+          <div class="case-title">Biệt Thự Sương Mù</div>
+        </div>
+        <div class="score-box"><span class="label">ĐIỂM</span><span class="val">1000</span></div>
+      </div>
+      <div class="stage-progress">
+        <div class="stage-item done"><span>CHẶNG 1 · SƯƠNG PHỦ</span><span class="stage-badge-done">XONG</span></div>
+        <div class="stage-item current"><span>CHẶNG 2 · XUYÊN SƯƠNG</span></div>
+        <div class="stage-item"><span>CHẶNG 3</span></div>
+        <div class="stage-item"><span>CHẶNG 4</span></div>
+      </div>
+    </div>
+
+    <div class="mission-bar">
+      <div>
+        <div class="mission-kicker">Lệnh giao · Chặng 2/4</div>
+        <div class="mission-title">Lời kể của Hương hở ở đâu</div>
+      </div>
+      <div class="mission-meta">
+        <button class="brief-btn">■ LỜI TRUNG TÁ KHẢI ▾</button>
+        <span>HỒ SƠ ĐÃ XEM <strong>1 / 18</strong></span>
+      </div>
+    </div>
+
+    <div class="corkboard">
+      <div class="cork-hint">Kéo 2 tài liệu từ bảng ghim thả vào 2 ô chứng cứ bên dưới (hoặc bấm trực tiếp vào thẻ)</div>
+      <div class="pin-grid" id="draggable-grid">
+        <div class="pin-card" draggable="true" data-evidence="E01 · Biên bản tiếp nhận" style="transform: rotate(-1.5deg)">
+          <span class="pin-dot"></span><span class="pin-tag-new">MỚI</span>
+          <div class="pin-thumb doc"><div class="pin-lines"></div><div class="pin-lines"></div><div style="font-size:9px;margin-top:4px">E01</div></div>
+          <div class="pin-caption">E01 Biên bản tiếp nhận</div>
+        </div>
+        <div class="pin-card" draggable="true" data-evidence="E02 · Bản trích xuất" style="transform: rotate(1deg)">
+          <span class="pin-dot"></span><span class="pin-tag-new">MỚI</span>
+          <div class="pin-thumb doc"><div class="pin-lines"></div><div class="pin-lines"></div><div style="font-size:9px;margin-top:4px">E02</div></div>
+          <div class="pin-caption">E02 Bản trích xuất</div>
+        </div>
+        <div class="pin-card" draggable="true" data-evidence="E06 · Mặt bằng biệt thự" style="transform: rotate(-2deg)">
+          <span class="pin-dot"></span><span class="pin-tag-new">MỚI</span>
+          <div class="pin-thumb" style="background:#d6d0c0">Sơ đồ<br/>E06</div>
+          <div class="pin-caption">E06 Mặt bằng biệt thự</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer">
+      <div class="drawer-top-actions">
+        <button class="hint-btn" onclick="showToast('Manh mối: So sánh lời khai ban đầu (E01) với bản trích xuất (E02).')">Manh mối 0/1 -100</button>
+        <button class="collapse-btn">Thu gọn ▾</button>
+      </div>
+
+      <div class="evidence-drawer-inner">
+        <div class="folder-badge">
+          <span class="tag">VẬT CHỨNG</span>
+          <span class="txt">LỜI KỂ<br/>CỦA HƯƠNG</span>
+        </div>
+
+        <div class="claim-box">
+          <span class="claim-kicker">CẦN CHỨNG MINH</span>
+          <div class="claim-title">Tìm hai chứng cứ cho thấy Hương đã khai không nhất quán về vết thương của Trung.</div>
+        </div>
+
+        <div class="arrow-label">CHỨNG<br/>MINH<br/>BẰNG<br/>──▸</div>
+
+        <div class="slots-wrap">
+          <div class="evidence-slot drop-slot" data-slot="0" onclick="clearDropSlot(0)">
+            <div class="slot-title">CHỨNG CỨ 1</div>
+            <div class="slot-sub">Kéo chứng cứ vào đây hoặc bấm thẻ trên bảng</div>
+          </div>
+
+          <div class="evidence-slot drop-slot" data-slot="1" onclick="clearDropSlot(1)">
+            <div class="slot-title">CHỨNG CỨ 2</div>
+            <div class="slot-sub">Kéo chứng cứ vào đây hoặc bấm thẻ trên bảng</div>
+          </div>
+        </div>
+
+        <button class="round-submit-btn" id="contradiction-submit" onclick="submitContradiction()">TRÌNH</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- VIEW 6: INLINE BRIEFING DROPDOWN (TYPEWRITER + SOUND) + DEBRIEF     -->
+  <!-- =================================================================== -->
+  <section id="view-debrief" class="view-panel">
+    <div class="case-header">
+      <div class="case-header-top">
+        <div>
+          <div class="case-agency">Công an phường Lâm Sương (Hư cấu) · Hồ sơ vụ án số 02</div>
+          <div class="case-title">Biệt Thự Sương Mù</div>
+        </div>
+        <div class="score-box"><span class="label">ĐIỂM</span><span class="val">1000</span></div>
+      </div>
+      <div class="stage-progress">
+        <div class="stage-item current"><span>CHẶNG 1 · SƯƠNG PHỦ</span></div>
+        <div class="stage-item"><span>CHẶNG 2</span></div>
+        <div class="stage-item"><span>CHẶNG 3</span></div>
+        <div class="stage-item"><span>CHẶNG 4</span></div>
+      </div>
+    </div>
+
+    <div class="mission-bar">
+      <div>
+        <div class="mission-kicker">Lệnh giao · Chặng 1/4</div>
+        <div class="mission-title">Lý do thật của chuyến đi Đà Lạt</div>
+      </div>
+      <div class="mission-meta">
+        <button class="brief-btn" id="inline-brief-toggle" onclick="toggleInlineBrief()">THU GỌN ▴</button>
+        <span>HỒ SƠ ĐÃ XEM <strong>0 / 10</strong></span>
+        <span>HÔM NAY <strong>25/12/2025</strong></span>
+      </div>
+    </div>
+
+    <!-- INLINE TYPEWRITER BRIEFING STRIP (EXACTLY BELOW MISSION BAR) -->
+    <div class="brief-dropdown" id="inline-brief-panel">
+      <div>
+        <div class="brief-dd-kicker"><span class="sq"></span> TRUNG TÁ KHẢI · 25/12/2025 · LỆNH GIAO MỚI</div>
+        <div class="brief-dd-text"><span id="tw-text"></span><span class="tw-cursor" id="tw-cursor"></span></div>
+      </div>
+
+      <div>
+        <div class="brief-dd-right-hdr">
+          <span>Hồ sơ vừa chuyển đến</span>
+          <button class="tw-mini-btn" style="padding:3px 8px;font-size:9.5px" onclick="toggleInlineBrief()">ĐÃ RÕ ▴</button>
+        </div>
+        <div class="brief-dd-folder"><span><strong>HS-03</strong> Lời khai ban đầu</span><span class="cnt">1 tài liệu</span></div>
+        <div class="brief-dd-folder"><span><strong>HS-04</strong> Hồ sơ cấp cứu</span><span class="cnt">1 tài liệu</span></div>
+      </div>
+    </div>
+
+    <div class="corkboard">
+      <div class="cork-hint">Thanh lời Trung tá Khải nằm ngay dưới thanh Lệnh giao và có thể bấm THU GỌN / ĐÃ RÕ để ẩn</div>
+      <div class="pin-grid">
+        <div class="pin-card" style="transform: rotate(-1.5deg)"><span class="pin-dot"></span><div class="pin-thumb">Trung<br/>Nạn nhân</div><div class="pin-caption">Trung · Nạn nhân</div></div>
+        <div class="pin-card" style="transform: rotate(1deg)"><span class="pin-dot"></span><div class="pin-thumb">Quang<br/>Biên tập viên</div><div class="pin-caption">Quang · Biên tập viên</div></div>
+        <div class="pin-card" style="transform: rotate(-1deg)"><span class="pin-dot"></span><span class="pin-tag-new">MỚI</span><div class="pin-thumb doc"><div class="pin-lines"></div><div class="pin-lines"></div><div style="font-size:9px;margin-top:4px">E02</div></div><div class="pin-caption">E02 Bản trích xuất</div></div>
+        <div class="pin-card" style="transform: rotate(1.6deg)"><span class="pin-dot"></span><span class="pin-tag-new">MỚI</span><div class="pin-thumb doc"><div class="pin-lines"></div><div class="pin-lines"></div><div style="font-size:9px;margin-top:4px">E01</div></div><div class="pin-caption">E01 Biên bản tiếp nhận</div></div>
+      </div>
+      <button class="report-float-btn" onclick="showToast('Mở phần Báo cáo / Trình kết luận chặng!')">BÁO CÁO</button>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- VIEW 7: STAGE EXPLANATION / CASE UPDATE (MATCHING DOSSIER STYLE)    -->
+  <!-- =================================================================== -->
+  <section id="view-stage-explain" class="view-panel">
+    <div class="case-update-screen">
+      <div class="case-update-inner">
+        <div class="cu-top-row">
+          <div class="cu-kicker">Cập nhật vụ án</div>
+          <button class="cu-explain-btn" onclick="toggleExplainDetail()">? Giải thích chặng 1</button>
+        </div>
+
+        <h2 class="cu-heading">TRƯA 25/12/2025 · BIỆT THỰ SỐ 14 ĐƯỜNG DỐC THÔNG</h2>
+
+        <p class="cu-body">
+          Nguyên nhân dẫn đến cái chết của Trung vẫn chưa được làm rõ. Tuy nhiên, lời khai của ba người còn sống cho thấy chuyến trở về Đà Lạt lần này không đơn thuần là một cuộc đoàn tụ.
+        </p>
+
+        <div class="cu-callout">
+          Họ có một cuộc hẹn vào sáng nay. Trung là người muốn mọi chuyện được nói rõ.
+        </div>
+
+        <p class="cu-body" style="margin-bottom: 0;">
+          Buổi chiều, từng người được mời về trụ sở công an phường để lấy lời khai riêng.
+        </p>
+
+        <div class="cu-explain-drawer" id="cu-explain-drawer">
+          <strong>Tóm tắt đáp án chặng 1:</strong><br/>
+          • Biên bản tiếp nhận E01 và bản trích xuất E02 chứng minh nhóm bạn có mục đích riêng trước khi đến Đà Lạt.<br/>
+          • Điểm chặng: +100 điểm.
+        </div>
+
+        <div class="cu-actions">
+          <button class="cu-open-btn" onclick="switchTab('view-debrief')">MỞ HỒ SƠ MỚI</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ===== TAB SWITCHING =====
+    const tabs = document.querySelectorAll(".mode-tab");
+    const panels = document.querySelectorAll(".view-panel");
+
+    function switchTab(targetId) {
+      tabs.forEach(t => t.classList.toggle("active", t.dataset.target === targetId));
+      panels.forEach(p => p.classList.toggle("active", p.id === targetId));
+      if (targetId === "view-debrief") {
+        startBriefing();
+      }
+    }
+
+    tabs.forEach(tab => tab.addEventListener("click", () => switchTab(tab.dataset.target)));
+
+    // ===== TOAST =====
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    // ===== MODE 1: STAMP AUDIT =====
+    let activeRow = 0;
+    const rowResults = [null, null, null, null];
+    const rows = document.querySelectorAll("#audit-table tbody tr");
+
+    rows.forEach((tr, idx) => {
+      tr.addEventListener("click", () => {
+        activeRow = idx;
+        updateAuditUI();
+      });
+    });
+
+    function applyStamp(type, label) {
+      rowResults[activeRow] = { type, label };
+      if (activeRow < 3) {
+        const nextEmpty = rowResults.findIndex((r, i) => i > activeRow && r === null);
+        if (nextEmpty !== -1) activeRow = nextEmpty;
+      }
+      updateAuditUI();
+    }
+
+    function updateAuditUI() {
+      rows.forEach((tr, idx) => {
+        tr.classList.toggle("active-row", idx === activeRow);
+        const cell = tr.querySelector(".audit-result-cell");
+        if (rowResults[idx]) {
+          cell.innerHTML = `<span class="stamp-mark ${rowResults[idx].type}">${rowResults[idx].label}</span>`;
+        } else {
+          cell.textContent = idx === activeRow ? "?" : "";
+        }
+      });
+
+      const done = rowResults.filter(Boolean).length;
+      document.getElementById("audit-count").textContent = `${done}/4`;
+      document.getElementById("audit-status").textContent = `Rà soát hồ sơ 2015 · Nhận định ${activeRow + 1}/4`;
+      document.getElementById("audit-submit").classList.toggle("ready", done === 4);
+    }
+
+    function submitAudit() {
+      if (rowResults.filter(Boolean).length < 4) return;
+      showToast("Đã ký và trình phiếu rà soát cho Trung tá Khải!");
+    }
+
+    // Keyboard shortcuts 1/2/3 for Mode 1
+    document.addEventListener("keydown", e => {
+      if (!document.getElementById("view-audit").classList.contains("active")) return;
+      if (e.key === "1") applyStamp("proven", "ĐÃ CHỨNG MINH");
+      if (e.key === "2") applyStamp("refuted", "BỊ BÁC BỎ");
+      if (e.key === "3") applyStamp("unknown", "CHƯA ĐỦ CĂN CỨ");
+    });
+
+    // ===== MODE 2: SUSPECT LINEUP =====
+    let selectedSuspect = null;
+    const suspectGrid = document.getElementById("suspect-grid");
+    const suspectCards = document.querySelectorAll(".suspect-card");
+    const suspectSubmit = document.getElementById("suspect-submit");
+
+    suspectCards.forEach(card => {
+      card.addEventListener("click", () => {
+        selectedSuspect = card.dataset.suspect;
+        suspectGrid.classList.add("has-selection");
+        suspectCards.forEach(c => c.classList.toggle("selected", c === card));
+        suspectSubmit.classList.add("ready");
+      });
+    });
+
+    function submitSuspect() {
+      if (!selectedSuspect) return;
+      showToast(`Đã gửi nghi vấn: ${selectedSuspect} cho Trung tá Khải!`);
+    }
+
+    // ===== MODE 3: MCQ =====
+    let selectedMcq = null;
+    const mcqOptions = document.querySelectorAll(".mcq-option");
+    const mcqSubmit = document.getElementById("mcq-submit");
+
+    mcqOptions.forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedMcq = btn.dataset.choice;
+        mcqOptions.forEach(b => b.classList.toggle("selected", b === btn));
+        mcqSubmit.classList.add("ready");
+      });
+    });
+
+    function submitMcq() {
+      if (!selectedMcq) return;
+      showToast(`Đã gửi kết luận đáp án ${selectedMcq} cho Trung tá Khải!`);
+    }
+
+    // ===== MODE 4: TWO-SLOT TESTIMONY =====
+    const testimonyPicks = { 1: null, 2: null };
+
+    function pickTestimony(slot, person, btn) {
+      const other = slot === 1 ? 2 : 1;
+      if (testimonyPicks[other] === person) {
+        showToast("Hãy chọn lời khai của hai người khác nhau!");
+        return;
+      }
+      testimonyPicks[slot] = person;
+      const slotEl = document.getElementById(`t-slot-${slot}`);
+      slotEl.classList.add("filled");
+      slotEl.querySelectorAll(".mini-avatar-btn").forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+
+      const ready = testimonyPicks[1] && testimonyPicks[2];
+      document.getElementById("testimony-submit").classList.toggle("ready", ready);
+    }
+
+    function submitTestimony() {
+      if (!testimonyPicks[1] || !testimonyPicks[2]) return;
+      showToast(`Đã trình 2 lời khai: ${testimonyPicks[1]} & ${testimonyPicks[2]}`);
+    }
+
+    // ===== MODE 5: DRAG & DROP CONTRADICTION =====
+    const dropped = [null, null];
+    const dropSlots = document.querySelectorAll(".drop-slot");
+    const dragCards = document.querySelectorAll("#draggable-grid .pin-card");
+
+    dragCards.forEach(card => {
+      card.addEventListener("dragstart", e => {
+        e.dataTransfer.setData("text/plain", card.dataset.evidence);
+        card.classList.add("dragging");
+      });
+      card.addEventListener("dragend", () => card.classList.remove("dragging"));
+      // Also allow click-to-assign for quick demo
+      card.addEventListener("click", () => {
+        const val = card.dataset.evidence;
+        if (dropped.includes(val)) return;
+        const emptyIdx = dropped.indexOf(null);
+        if (emptyIdx === -1) return;
+        dropped[emptyIdx] = val;
+        renderDropSlots();
+      });
+    });
+
+    dropSlots.forEach(slot => {
+      slot.addEventListener("dragover", e => {
+        e.preventDefault();
+        slot.classList.add("drag-over");
+      });
+      slot.addEventListener("dragleave", () => slot.classList.remove("drag-over"));
+      slot.addEventListener("drop", e => {
+        e.preventDefault();
+        slot.classList.remove("drag-over");
+        const val = e.dataTransfer.getData("text/plain");
+        const idx = Number(slot.dataset.slot);
+        if (!val || dropped.includes(val)) return;
+        dropped[idx] = val;
+        renderDropSlots();
+      });
+    });
+
+    function clearDropSlot(idx) {
+      if (!dropped[idx]) return;
+      dropped[idx] = null;
+      renderDropSlots();
+    }
+
+    function renderDropSlots() {
+      dropSlots.forEach((slot, idx) => {
+        if (dropped[idx]) {
+          slot.classList.add("filled");
+          slot.innerHTML = `<div class="slot-title">${dropped[idx]}</div><div class="slot-sub">Bấm để gỡ bỏ</div>`;
+        } else {
+          slot.classList.remove("filled");
+          slot.innerHTML = `<div class="slot-title">CHỨNG CỨ ${idx + 1}</div><div class="slot-sub">Kéo chứng cứ vào đây hoặc bấm thẻ trên bảng</div>`;
+        }
+      });
+      document.getElementById("contradiction-submit").classList.toggle("ready", Boolean(dropped[0] && dropped[1]));
+    }
+
+    function submitContradiction() {
+      if (!dropped[0] || !dropped[1]) return;
+      showToast(`Đã trình mâu thuẫn: ${dropped[0]} ↔ ${dropped[1]}`);
+    }
+
+    // ===== MODE 6: INLINE BRIEFING DROPDOWN (TYPEWRITER + SOUND) =====
+    const BRIEFING_TEXT =
+`“Được. Tôi vừa lấy xong lời khai ba người bạn đi cùng Trung, bệnh viện cũng chuyển biên bản của tổ cấp cứu sang.”
+“Đọc kỹ lời khai đi. Tôi muốn biết họ thực sự đến Đà Lạt vì chuyện gì.”`;
+
+    let twTimer = null;
+    let twIndex = 0;
+    let twSoundEnabled = true;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playKeyClick(isNewline) {
+      if (!twSoundEnabled) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = isNewline ? "triangle" : "square";
+      osc.frequency.setValueAtTime(isNewline ? 220 : 680 + Math.random() * 190, now);
+      osc.frequency.exponentialRampToValueAtTime(isNewline ? 110 : 180, now + (isNewline ? 0.09 : 0.025));
+
+      gain.gain.setValueAtTime(isNewline ? 0.06 : 0.028, now);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + (isNewline ? 0.1 : 0.03));
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + (isNewline ? 0.1 : 0.032));
+    }
+
+    function toggleSound() {
+      twSoundEnabled = !twSoundEnabled;
+      document.getElementById("tw-sound-btn").textContent = twSoundEnabled ? "🔊 Âm thanh: BẬT" : "🔇 Âm thanh: TẮT";
+    }
+
+    function startBriefing() {
+      const panel = document.getElementById("inline-brief-panel");
+      if (panel) panel.classList.remove("collapsed");
+      const toggleBtn = document.getElementById("inline-brief-toggle");
+      if (toggleBtn) toggleBtn.textContent = "THU GỌN ▴";
+      clearTimeout(twTimer);
+      twIndex = 0;
+      document.getElementById("tw-text").textContent = "";
+      document.getElementById("tw-cursor").style.display = "inline-block";
+      getAudioCtx();
+      tickTypewriter();
+    }
+
+    function toggleInlineBrief() {
+      const panel = document.getElementById("inline-brief-panel");
+      const toggleBtn = document.getElementById("inline-brief-toggle");
+      const isCollapsed = panel.classList.toggle("collapsed");
+      toggleBtn.textContent = isCollapsed ? "■ LỜI TRUNG TÁ KHẢI ▾" : "THU GỌN ▴";
+      if (!isCollapsed) {
+        startBriefing();
+      } else {
+        clearTimeout(twTimer);
+      }
+    }
+
+    function tickTypewriter() {
+      if (twIndex >= BRIEFING_TEXT.length) {
+        return;
+      }
+      const ch = BRIEFING_TEXT[twIndex++];
+      document.getElementById("tw-text").textContent += ch;
+      if (ch !== " ") {
+        playKeyClick(ch === "\n");
+      }
+      const delay = ch === "\n" ? 260 : ch === "." || ch === ":" ? 180 : 28 + Math.random() * 24;
+      twTimer = setTimeout(tickTypewriter, delay);
+    }
+
+    function skipTypewriter() {
+      clearTimeout(twTimer);
+      twIndex = BRIEFING_TEXT.length;
+      document.getElementById("tw-text").textContent = BRIEFING_TEXT;
+    }
+
+    function backToDebrief() {
+      clearTimeout(twTimer);
+      document.getElementById("briefing-card").style.display = "none";
+      document.getElementById("debrief-card").style.display = "block";
+    }
+
+    function toggleExplainDetail() {
+      document.getElementById("cu-explain-drawer").classList.toggle("open");
+    }
+  </script>
+</body>
+</html>

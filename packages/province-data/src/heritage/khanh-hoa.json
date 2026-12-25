@@ -1,0 +1,34 @@
+{
+  "provinceId": "khanh-hoa",
+  "name": "Khánh Hoà",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "khanh-hoa-specialty-1",
+        "name": "Nem nướng Ninh Hoà",
+        "description": "Đặc sản nổi tiếng của Khánh Hoà.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "khanh-hoa-specialty-2",
+        "name": "Bún sứa",
+        "description": "Đặc sản nổi tiếng của Khánh Hoà.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "khanh-hoa-specialty-3",
+        "name": "Yến sào",
+        "description": "Đặc sản nổi tiếng của Khánh Hoà.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

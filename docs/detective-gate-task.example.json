@@ -1,0 +1,108 @@
+{
+  "_comment": "Mẫu cấu hình 5 dạng câu hỏi điều tra theo chặng. Chỉ là ví dụ cấu trúc với nội dung giữ chỗ — KHÔNG phải dữ liệu vụ án thật. Dán vào `chapters[i].gate.task` trong seedCases.ts; `hint` và `answer` chỉ nằm ở server, không bao giờ gửi xuống client.",
+  "examples": [
+    {
+      "description": "1. audit_stamps — Phiếu rà soát nhận định (thanh gỗ dưới bảng). Mỗi option là một nhận định; answer map option.id -> proven | refuted | unknown.",
+      "task": {
+        "id": "task-chang-1",
+        "type": "audit_stamps",
+        "stage": 1,
+        "speaker": "[TÊN NGƯỜI GIAO VIỆC]",
+        "speakerRole": "[CHỨC DANH]",
+        "title": "[TIÊU ĐỀ PHIẾU RÀ SOÁT]",
+        "subtitle": "[MÔ TẢ NGẮN]",
+        "hint": "[MANH MỐI — CHỈ SERVER GIỮ]",
+        "penalty": 50,
+        "options": [
+          { "id": "n1", "label": "[NHẬN ĐỊNH 1]" },
+          { "id": "n2", "label": "[NHẬN ĐỊNH 2]" },
+          { "id": "n3", "label": "[NHẬN ĐỊNH 3]" }
+        ],
+        "answer": { "n1": "proven", "n2": "refuted", "n3": "unknown" }
+      }
+    },
+    {
+      "description": "2. suspect_lineup — Toàn màn hình tối, chọn 1 nghi phạm. answer là option.id hoặc mảng option.id được chấp nhận.",
+      "task": {
+        "id": "task-chang-2",
+        "type": "suspect_lineup",
+        "stage": 2,
+        "speaker": "[TÊN NGƯỜI GIAO VIỆC]",
+        "speakerRole": "[CHỨC DANH]",
+        "title": "[CÂU HỎI LỚN]",
+        "subtitle": "[MÔ TẢ / GỢI Ý BỐI CẢNH]",
+        "hint": "[MANH MỐI — CHỈ SERVER GIỮ]",
+        "penalty": 100,
+        "options": [
+          { "id": "s1", "label": "[TÊN NGHI PHẠM 1]", "image": "/img/caseX/avatar-1.png", "description": "[VAI TRÒ / VỊ TRÍ]" },
+          { "id": "s2", "label": "[TÊN NGHI PHẠM 2]", "image": "/img/caseX/avatar-2.png", "description": "[VAI TRÒ / VỊ TRÍ]" },
+          { "id": "s3", "label": "[TÊN NGHI PHẠM 3]", "image": "/img/caseX/avatar-3.png", "description": "[VAI TRÒ / VỊ TRÍ]" }
+        ],
+        "answer": "s2"
+      }
+    },
+    {
+      "description": "3. mcq — Toàn màn hình tối, trắc nghiệm A/B/C/D. answer là option.id hoặc mảng option.id được chấp nhận.",
+      "task": {
+        "id": "task-chang-3",
+        "type": "mcq",
+        "stage": 3,
+        "speaker": "[TÊN NGƯỜI GIAO VIỆC]",
+        "speakerRole": "[CHỨC DANH]",
+        "title": "[CÂU HỎI LỚN]",
+        "subtitle": "[MÔ TẢ / GỢI Ý BỐI CẢNH]",
+        "hint": "[MANH MỐI — CHỈ SERVER GIỮ]",
+        "penalty": 100,
+        "options": [
+          { "id": "a", "label": "[ĐÁP ÁN A]" },
+          { "id": "b", "label": "[ĐÁP ÁN B]" },
+          { "id": "c", "label": "[ĐÁP ÁN C]" },
+          { "id": "d", "label": "[ĐÁP ÁN D]" }
+        ],
+        "answer": "c"
+      }
+    },
+    {
+      "description": "4. two_testimonies — Thanh gỗ dưới bảng, chọn 2 lời khai của 2 người khác nhau. answer là cặp option.id (không phân biệt thứ tự) hoặc mảng các cặp được chấp nhận. Mỗi option cần personId hoặc personName.",
+      "task": {
+        "id": "task-chang-4",
+        "type": "two_testimonies",
+        "stage": 4,
+        "speaker": "[TÊN NGƯỜI GIAO VIỆC]",
+        "speakerRole": "[CHỨC DANH]",
+        "title": "[ĐIỀU CẦN CHỨNG MINH]",
+        "subtitle": "[MÔ TẢ NGẮN]",
+        "hint": "[MANH MỐI — CHỈ SERVER GIỮ]",
+        "penalty": 100,
+        "badge": "LỜI KHAI",
+        "options": [
+          { "id": "t1", "label": "[LỜI KHAI 1]", "personId": "p1", "personName": "[TÊN NGƯỜI 1]", "role": "[VAI TRÒ]", "avatar": "/img/caseX/avatar-1.png" },
+          { "id": "t2", "label": "[LỜI KHAI 2]", "personId": "p2", "personName": "[TÊN NGƯỜI 2]", "role": "[VAI TRÒ]", "avatar": "/img/caseX/avatar-2.png" },
+          { "id": "t3", "label": "[LỜI KHAI 3]", "personId": "p3", "personName": "[TÊN NGƯỜI 3]", "role": "[VAI TRÒ]", "avatar": "/img/caseX/avatar-3.png" }
+        ],
+        "answer": [["t1", "t2"]]
+      }
+    },
+    {
+      "description": "5. contradiction_pair — Thanh gỗ dưới bảng, kéo thả hoặc bấm 2 thẻ tài liệu trên bảng vào 2 ô. answer là cặp option.id hoặc mảng các cặp được chấp nhận. docId là id tài liệu thật trên bảng (mặc định = option.id nếu bỏ trống).",
+      "task": {
+        "id": "task-chang-5",
+        "type": "contradiction_pair",
+        "stage": 5,
+        "speaker": "[TÊN NGƯỜI GIAO VIỆC]",
+        "speakerRole": "[CHỨC DANH]",
+        "title": "[ĐIỀU CẦN CHỨNG MINH]",
+        "subtitle": "[MÔ TẢ NGẮN]",
+        "hint": "[MANH MỐI — CHỈ SERVER GIỮ]",
+        "penalty": 100,
+        "badge": "VẬT CHỨNG",
+        "options": [
+          { "id": "d1", "label": "[TÊN TÀI LIỆU 1]", "docId": "d1", "code": "E01" },
+          { "id": "d2", "label": "[TÊN TÀI LIỆU 2]", "docId": "d2", "code": "E02" },
+          { "id": "d3", "label": "[TÊN TÀI LIỆU 3]", "docId": "d3", "code": "E03" }
+        ],
+        "answer": ["d1", "d3"]
+      }
+    }
+  ]
+}

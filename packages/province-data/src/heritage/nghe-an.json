@@ -1,0 +1,34 @@
+{
+  "provinceId": "nghe-an",
+  "name": "Nghệ An",
+  "region": "Bắc Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "nghe-an-specialty-1",
+        "name": "Cháo lươn",
+        "description": "Đặc sản nổi tiếng của Nghệ An.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "nghe-an-specialty-2",
+        "name": "Bánh mướt",
+        "description": "Đặc sản nổi tiếng của Nghệ An.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "nghe-an-specialty-3",
+        "name": "Cam Xã Đoài",
+        "description": "Đặc sản nổi tiếng của Nghệ An.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

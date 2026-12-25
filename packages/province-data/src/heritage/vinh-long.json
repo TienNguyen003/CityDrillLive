@@ -1,0 +1,34 @@
+{
+  "provinceId": "vinh-long",
+  "name": "Vĩnh Long",
+  "region": "Đồng bằng sông Cửu Long",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "vinh-long-specialty-1",
+        "name": "Bánh tét Trà Cuôn",
+        "description": "Đặc sản nổi tiếng của Vĩnh Long.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "vinh-long-specialty-2",
+        "name": "Bưởi Năm Roi",
+        "description": "Đặc sản nổi tiếng của Vĩnh Long.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "vinh-long-specialty-3",
+        "name": "Khoai lang Bình Tân",
+        "description": "Đặc sản nổi tiếng của Vĩnh Long.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

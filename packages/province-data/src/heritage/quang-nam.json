@@ -1,0 +1,34 @@
+{
+  "provinceId": "quang-nam",
+  "name": "Quảng Nam",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "quang-nam-specialty-1",
+        "name": "Cao lầu",
+        "description": "Đặc sản nổi tiếng của Quảng Nam.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-nam-specialty-2",
+        "name": "Mì Quảng",
+        "description": "Đặc sản nổi tiếng của Quảng Nam.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "quang-nam-specialty-3",
+        "name": "Cơm gà Hội An",
+        "description": "Đặc sản nổi tiếng của Quảng Nam.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

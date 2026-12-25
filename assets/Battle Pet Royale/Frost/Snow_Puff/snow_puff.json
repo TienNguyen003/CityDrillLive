@@ -1,0 +1,336 @@
+{
+ "name": "Snow Puff",
+ "type": "Frost",
+ "kind": "blob",
+ "canvas": [
+  52,
+  60
+ ],
+ "pivot": [
+  26,
+  58
+ ],
+ "sprite_canvas": [
+  48,
+  48
+ ],
+ "sprite_pivot": [
+  24,
+  46
+ ],
+ "palette": "palette/evolving_creatures_48.hex",
+ "durations_note": "durations_ms gives each frame its own duration",
+ "looping": [
+  "idle",
+  "move",
+  "victory"
+ ],
+ "stages": {
+  "snow_puff_1": {
+   "idle": {
+    "frames": 16,
+    "durations_ms": [
+     110,
+     100,
+     110,
+     150,
+     110,
+     100,
+     110,
+     140,
+     110,
+     90,
+     90,
+     110,
+     120,
+     100,
+     110,
+     150
+    ]
+   },
+   "move": {
+    "frames": 8,
+    "durations_ms": [
+     83,
+     83,
+     83,
+     83,
+     83,
+     83,
+     83,
+     83
+    ]
+   },
+   "attack": {
+    "frames": 11,
+    "durations_ms": [
+     100,
+     200,
+     50,
+     67,
+     33,
+     67,
+     83,
+     100,
+     67,
+     83,
+     117
+    ]
+   },
+   "special": {
+    "frames": 9,
+    "durations_ms": [
+     117,
+     117,
+     117,
+     117,
+     50,
+     150,
+     117,
+     150,
+     150
+    ]
+   },
+   "hurt": {
+    "frames": 5,
+    "durations_ms": [
+     67,
+     83,
+     100,
+     83,
+     133
+    ]
+   },
+   "faint": {
+    "frames": 7,
+    "durations_ms": [
+     67,
+     150,
+     133,
+     83,
+     83,
+     117,
+     600
+    ]
+   },
+   "victory": {
+    "frames": 9,
+    "durations_ms": [
+     100,
+     83,
+     150,
+     83,
+     100,
+     83,
+     150,
+     83,
+     200
+    ]
+   }
+  },
+  "snow_puff_2": {
+   "idle": {
+    "frames": 16,
+    "durations_ms": [
+     110,
+     100,
+     110,
+     150,
+     110,
+     100,
+     110,
+     140,
+     110,
+     90,
+     90,
+     110,
+     120,
+     100,
+     110,
+     150
+    ]
+   },
+   "move": {
+    "frames": 8,
+    "durations_ms": [
+     83,
+     83,
+     83,
+     83,
+     83,
+     83,
+     83,
+     83
+    ]
+   },
+   "attack": {
+    "frames": 11,
+    "durations_ms": [
+     100,
+     200,
+     50,
+     67,
+     33,
+     67,
+     83,
+     100,
+     67,
+     83,
+     117
+    ]
+   },
+   "special": {
+    "frames": 9,
+    "durations_ms": [
+     117,
+     117,
+     117,
+     117,
+     50,
+     150,
+     117,
+     150,
+     150
+    ]
+   },
+   "hurt": {
+    "frames": 5,
+    "durations_ms": [
+     67,
+     83,
+     100,
+     83,
+     133
+    ]
+   },
+   "faint": {
+    "frames": 7,
+    "durations_ms": [
+     67,
+     150,
+     133,
+     83,
+     83,
+     117,
+     600
+    ]
+   },
+   "victory": {
+    "frames": 9,
+    "durations_ms": [
+     100,
+     83,
+     150,
+     83,
+     100,
+     83,
+     150,
+     83,
+     200
+    ]
+   }
+  },
+  "snow_puff_3": {
+   "idle": {
+    "frames": 16,
+    "durations_ms": [
+     110,
+     100,
+     110,
+     150,
+     110,
+     100,
+     110,
+     140,
+     110,
+     90,
+     90,
+     110,
+     120,
+     100,
+     110,
+     150
+    ]
+   },
+   "move": {
+    "frames": 8,
+    "durations_ms": [
+     83,
+     83,
+     83,
+     83,
+     83,
+     83,
+     83,
+     83
+    ]
+   },
+   "attack": {
+    "frames": 11,
+    "durations_ms": [
+     100,
+     200,
+     50,
+     67,
+     33,
+     67,
+     83,
+     100,
+     67,
+     83,
+     117
+    ]
+   },
+   "special": {
+    "frames": 9,
+    "durations_ms": [
+     117,
+     117,
+     117,
+     117,
+     50,
+     150,
+     117,
+     150,
+     150
+    ]
+   },
+   "hurt": {
+    "frames": 5,
+    "durations_ms": [
+     67,
+     83,
+     100,
+     83,
+     133
+    ]
+   },
+   "faint": {
+    "frames": 7,
+    "durations_ms": [
+     67,
+     150,
+     133,
+     83,
+     83,
+     117,
+     600
+    ]
+   },
+   "victory": {
+    "frames": 9,
+    "durations_ms": [
+     100,
+     83,
+     150,
+     83,
+     100,
+     83,
+     150,
+     83,
+     200
+    ]
+   }
+  }
+ }
+}

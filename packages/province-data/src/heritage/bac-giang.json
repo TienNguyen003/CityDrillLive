@@ -1,0 +1,34 @@
+{
+  "provinceId": "bac-giang",
+  "name": "Bắc Giang",
+  "region": "Đông Bắc Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "bac-giang-specialty-1",
+        "name": "Vải thiều Lục Ngạn",
+        "description": "Đặc sản nổi tiếng của Bắc Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "bac-giang-specialty-2",
+        "name": "Gà đồi Yên Thế",
+        "description": "Đặc sản nổi tiếng của Bắc Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "bac-giang-specialty-3",
+        "name": "Mì Chũ",
+        "description": "Đặc sản nổi tiếng của Bắc Giang.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

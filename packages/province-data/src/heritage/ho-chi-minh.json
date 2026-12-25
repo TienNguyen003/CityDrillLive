@@ -1,0 +1,138 @@
+{
+  "provinceId": "ho-chi-minh",
+  "name": "TP. Hồ Chí Minh",
+  "region": "Đông Nam Bộ",
+  "logo": null,
+  "heritage": {
+    "relic": [
+      {
+        "id": "hcm-dinh-doc-lap",
+        "name": "Dinh Độc Lập",
+        "description": "Công trình kiến trúc lịch sử, nơi ghi dấu ngày thống nhất đất nước.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-nha-tho-duc-ba",
+        "name": "Nhà thờ Đức Bà",
+        "description": "Vương cung thánh đường đỏ gạch giữa trung tâm Sài Gòn.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-cho-ben-thanh",
+        "name": "Chợ Bến Thành",
+        "description": "Biểu tượng nhịp sống thương hồ từ thời Gia Định.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ],
+    "food": [
+      {
+        "id": "hcm-com-tam",
+        "name": "Cơm tấm",
+        "description": "Cơm hạt tấm, sườn nướng, bì chả và nước mắm ngọt đặc trưng.",
+        "image": "/media/provinces/ho-chi-minh/food-2.jpg",
+        "credit": "Kham Tran",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "id": "hcm-banh-mi",
+        "name": "Bánh mì Sài Gòn",
+        "description": "Vỏ giòn, nhân phong phú, di sản ẩm thực đường phố.",
+        "image": "/media/provinces/ho-chi-minh/food-3.jpg",
+        "credit": "stu_spivack",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "id": "hcm-hu-tieu",
+        "name": "Hủ tiếu",
+        "description": "Sợi dai, nước lèo ngọt thanh, ăn cùng tôm thịt và rau thơm.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ],
+    "festival": [
+      {
+        "id": "hcm-duong-hoa",
+        "name": "Đường hoa Nguyễn Huệ",
+        "description": "Phố hoa Tết rực rỡ dọc đại lộ trung tâm mỗi dịp xuân về.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-tet",
+        "name": "Tết Nguyên Đán",
+        "description": "Lễ hội lớn nhất năm với chợ hoa, bánh chưng và đoàn tụ gia đình.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-hoi-banh-mi",
+        "name": "Lễ hội bánh mì",
+        "description": "Tôn vinh món ăn đường phố được cả thế giới biết đến.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ],
+    "culture": [
+      {
+        "id": "hcm-cai-luong",
+        "name": "Cải lương",
+        "description": "Loại hình sân khấu ca nhạc đặc trưng của miền Nam.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-nhac-tai-tu",
+        "name": "Nhạc tài tử",
+        "description": "Đờn ca tài tử - di sản âm nhạc phi vật thể của Nam Bộ.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-bao-tang-chung-tich",
+        "name": "Bảo tàng Chứng tích Chiến tranh",
+        "description": "Nơi lưu giữ ký ức và bài học lịch sử của một thời khói lửa.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ],
+    "specialty": [
+      {
+        "id": "hcm-banh-xeo",
+        "name": "Bánh xèo Sài Gòn",
+        "description": "Vỏ vàng giòn, nhân tôm thịt, cuốn rau sống chấm mắm.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-banh-khot",
+        "name": "Bánh khọt",
+        "description": "Bánh nhỏ chiên vàng, nhân tôm, ăn kèm nước mắm chua ngọt.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "hcm-che",
+        "name": "Chè Sài Gòn",
+        "description": "Muôn vàn món chè ngọt mát, từ chè ba màu đến chè đậu.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

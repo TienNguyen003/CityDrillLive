@@ -1,0 +1,34 @@
+{
+  "provinceId": "ha-nam",
+  "name": "Hà Nam",
+  "region": "Đồng bằng sông Hồng",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "ha-nam-specialty-1",
+        "name": "Cá kho Đại Hoàng",
+        "description": "Đặc sản nổi tiếng của Hà Nam.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ha-nam-specialty-2",
+        "name": "Bánh cuốn Phủ Lý",
+        "description": "Đặc sản nổi tiếng của Hà Nam.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "ha-nam-specialty-3",
+        "name": "Chuối ngự",
+        "description": "Đặc sản nổi tiếng của Hà Nam.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

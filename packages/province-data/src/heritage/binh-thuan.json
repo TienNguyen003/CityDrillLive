@@ -1,0 +1,34 @@
+{
+  "provinceId": "binh-thuan",
+  "name": "Bình Thuận",
+  "region": "Duyên hải Nam Trung Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "binh-thuan-specialty-1",
+        "name": "Bánh căn",
+        "description": "Đặc sản nổi tiếng của Bình Thuận.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-thuan-specialty-2",
+        "name": "Mực một nắng",
+        "description": "Đặc sản nổi tiếng của Bình Thuận.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-thuan-specialty-3",
+        "name": "Thanh long",
+        "description": "Đặc sản nổi tiếng của Bình Thuận.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

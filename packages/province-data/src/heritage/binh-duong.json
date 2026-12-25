@@ -1,0 +1,34 @@
+{
+  "provinceId": "binh-duong",
+  "name": "Bình Dương",
+  "region": "Đông Nam Bộ",
+  "logo": null,
+  "heritage": {
+    "specialty": [
+      {
+        "id": "binh-duong-specialty-1",
+        "name": "Măng cụt Lái Thiêu",
+        "description": "Đặc sản nổi tiếng của Bình Dương.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-duong-specialty-2",
+        "name": "Heo quay",
+        "description": "Đặc sản nổi tiếng của Bình Dương.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      },
+      {
+        "id": "binh-duong-specialty-3",
+        "name": "Bánh khọt",
+        "description": "Đặc sản nổi tiếng của Bình Dương.",
+        "image": null,
+        "credit": "",
+        "license": ""
+      }
+    ]
+  }
+}

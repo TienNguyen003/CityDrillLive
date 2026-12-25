@@ -1,0 +1,38 @@
+{
+ "skeleton_soldier": {
+  "directions": [
+   "down",
+   "left",
+   "right",
+   "up"
+  ],
+  "animations": {
+   "walk": {
+    "frames": 8,
+    "fps": 10,
+    "loop": true,
+    "frame_size": [
+     306,
+     394
+    ],
+    "ground_point_in_frame": [
+     153,
+     392
+    ]
+   },
+   "idle": {
+    "frames": 8,
+    "fps": 6,
+    "loop": true,
+    "frame_size": [
+     306,
+     394
+    ],
+    "ground_point_in_frame": [
+     153,
+     392
+    ]
+   }
+  }
+ }
+}

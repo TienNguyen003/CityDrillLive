@@ -1,0 +1,350 @@
+@import "./spin-base.css";
+
+/* =========================================================================
+   Spin Clash - lớp giao diện theo bộ nhận diện VIETNAM LIVE GAMES
+   (ink navy · lacquer đỏ · gold · jade · rice; Be Vietnam Pro + Lora)
+   ========================================================================= */
+
+.spin-root {
+  --bg: #0a0e18;
+  --bg-deep: #06080f;
+  --cyan: #2dd4bf;
+  --magenta: #f43f5e;
+  --purple: #f5c451;
+  --gold: #f5c451;
+  --silver: #e9dfc8;
+  --bronze: #ca8a04;
+  --green: #2dd4bf;
+  --danger: #fb7185;
+  --text: #f4ecd8;
+  --muted: rgba(244, 236, 216, 0.55);
+  --panel-bg: rgba(10, 14, 24, 0.8);
+  --panel-border: rgba(245, 196, 81, 0.16);
+  --font-display: "Lora", Georgia, serif;
+  --font: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(900px 500px at 15% 0%, rgba(225, 29, 72, 0.14), transparent 60%),
+    radial-gradient(800px 500px at 85% 5%, rgba(245, 196, 81, 0.1), transparent 60%),
+    radial-gradient(900px 600px at 60% 110%, rgba(45, 212, 191, 0.08), transparent 60%),
+    #06080f;
+  color: var(--text);
+  font-family: var(--font);
+}
+
+.spin-root #app {
+  position: absolute;
+  inset: 0;
+}
+
+.spin-root .space-planet {
+  background: radial-gradient(circle at 35% 35%, rgba(245, 196, 81, 0.22), rgba(225, 29, 72, 0.12) 55%, transparent 72%);
+}
+.spin-root .space-planet::after {
+  border-color: rgba(245, 196, 81, 0.12);
+}
+.spin-root .space-grid {
+  background-image:
+    linear-gradient(to right, rgba(245, 196, 81, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 196, 81, 0.05) 1px, transparent 1px);
+}
+
+.spin-root .brand-text {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  background: linear-gradient(100deg, #fef3c7 0%, #f5c451 45%, #b8860b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+
+.spin-root .spinning-pill {
+  background: linear-gradient(135deg, #fde68a, #f5c451 55%, #d9a520);
+  color: #06080f;
+  box-shadow: 0 2px 14px rgba(245, 196, 81, 0.35);
+}
+
+.spin-root .round-timer {
+  font-family: var(--font-display);
+  color: #f4ecd8;
+}
+
+.spin-root .admin-btn {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  padding-left: 4px;
+}
+.spin-root .admin-btn:hover {
+  color: var(--gold);
+}
+
+/* ---------------- Thẻ người chơi (HUD trái) ---------------- */
+
+.spin-root .player-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.spin-root .player-card.dead,
+.spin-root .player-card.ko {
+  opacity: 0.4;
+  filter: grayscale(0.8);
+}
+.spin-root .avatar {
+  position: relative;
+  display: flex;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 28%, #0a0e18);
+  border: 1px solid color-mix(in srgb, var(--c) 65%, transparent);
+  color: var(--c);
+  font-size: 10px;
+  font-weight: 800;
+}
+.spin-root .avatar .lvl {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  border-radius: 999px;
+  background: #f5c451;
+  color: #06080f;
+  font-size: 8px;
+  font-weight: 900;
+  padding: 0 3px;
+}
+.spin-root .pc-body {
+  min-width: 0;
+  flex: 1;
+}
+.spin-root .pc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.spin-root .pc-row.small {
+  font-size: 9px;
+  color: var(--muted);
+}
+.spin-root .pc-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text);
+}
+.spin-root .pc-type {
+  flex-shrink: 0;
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+  opacity: 0.8;
+}
+.spin-root .hp-bar {
+  margin: 3px 0;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+.spin-root .hp-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2dd4bf, #f5c451);
+  transition: width 0.2s ease;
+}
+.spin-root .hp-fill.mid {
+  background: linear-gradient(90deg, #f5c451, #f97316);
+}
+.spin-root .hp-fill.low {
+  background: linear-gradient(90deg, #f43f5e, #fb7185);
+}
+.spin-root .buff-row {
+  margin-top: 3px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.spin-root .buff-chip {
+  border-radius: 4px;
+  border: 1px solid color-mix(in srgb, var(--c) 55%, transparent);
+  background: color-mix(in srgb, var(--c) 14%, transparent);
+  color: var(--c);
+  padding: 0 4px;
+  font-size: 8px;
+  font-weight: 700;
+}
+.spin-root .buff-chip i {
+  font-style: normal;
+  opacity: 0.6;
+}
+
+/* ---------------- Bảng xếp hạng ---------------- */
+
+.spin-root .lb-avatar {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 25%, #0a0e18);
+  border: 1px solid color-mix(in srgb, var(--c) 55%, transparent);
+  color: var(--c);
+  font-size: 8px;
+  font-weight: 800;
+}
+.spin-root .lb-main {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.spin-root .lb-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+}
+.spin-root .lb-stats {
+  display: flex;
+  gap: 8px;
+  font-size: 8.5px;
+  color: var(--muted);
+}
+.spin-root .lb-stats b {
+  color: var(--gold);
+}
+.spin-root .lb-hp {
+  width: 36px;
+  height: 4px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+.spin-root .lb-hp i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f43f5e, #f5c451);
+}
+.spin-root .leaderboard-list li.top1 {
+  border: 1px solid rgba(245, 196, 81, 0.45);
+  background: rgba(245, 196, 81, 0.1);
+}
+.spin-root .leaderboard-list li.dead {
+  opacity: 0.45;
+}
+
+/* ---------------- Feed sự kiện ---------------- */
+
+.spin-root .feed-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--c) 35%, transparent);
+  background: rgba(10, 14, 24, 0.85);
+  backdrop-filter: blur(8px);
+  font-size: 11px;
+  color: var(--text);
+  animation: spin-toast-in 0.24s ease-out;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.spin-root .feed-item.out {
+  opacity: 0;
+  transform: translateX(16px);
+}
+.spin-root .feed-icon {
+  color: var(--c);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.spin-root .feed-text {
+  min-width: 0;
+}
+.spin-root .feed-sub {
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+@keyframes spin-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.spin-root .banner-count {
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: 84px;
+}
+
+.spin-root .banner-main.gold {
+  color: var(--gold);
+}
+.spin-root .banner-main.green {
+  color: var(--green);
+}
+
+/* Nút quay lại / quản trị nổi trên HUD */
+.spin-root .spin-nav {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.spin-root .spin-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 196, 81, 0.25);
+  background: rgba(10, 14, 24, 0.75);
+  color: rgba(244, 236, 216, 0.7);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+}
+.spin-root .spin-nav a:hover {
+  border-color: rgba(245, 196, 81, 0.6);
+  color: #f5c451;
+}
+
+/* Overlay OBS: trong suốt hoàn toàn, chỉ giữ canvas + HUD */
+.overlay-body .spin-root {
+  background: transparent;
+}
+.overlay-body .spin-root .space-backdrop {
+  display: none;
+}
