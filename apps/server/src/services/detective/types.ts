@@ -201,6 +201,8 @@ export interface DetectiveCaseIntro {
   audioDurationSeconds?: number;
   /** Các câu thoại hiện lần lượt. */
   lines: DetectiveIntroLine[];
+  /** Caption đồng bộ theo timestamp audio (giây hoặc "HH:MM:SS"). Nếu có, UI ưu tiên dùng captions thay cho timer lines. */
+  captions?: Array<{ at: number | string; text: string; speaker?: string; role?: string }>;
   /** Nhãn nút bỏ qua (mặc định "Bỏ qua"). */
   skipLabel?: string;
   /** Nhãn nút bắt đầu phát (mặc định "Bắt đầu phát"). */

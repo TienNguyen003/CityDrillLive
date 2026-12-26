@@ -118,6 +118,19 @@ export function CaseLoadScreen(props: {
 /* 2. Đoạn mở đầu toàn màn hình                                        */
 /* ------------------------------------------------------------------ */
 
+function parseClock(v: any): number {
+  if (typeof v === 'number' && Number.isFinite(v)) return v;
+  if (typeof v !== 'string') return NaN;
+  const t = v.trim();
+  if (!t) return NaN;
+  if (/^d+(.d+)?$/.test(t)) return Number(t);
+  const parts = t.split(':').map((x) => Number(x));
+  if (parts.some((n) => !Number.isFinite(n))) return NaN;
+  if (parts.length === 3) return (parts[0] || 0) * 3600 + (parts[1] || 0) * 60 + (parts[2] || 0);
+  if (parts.length === 2) return (parts[0] || 0) * 60 + (parts[1] || 0);
+  return NaN;
+}
+
 export function CaseIntroOverlay(props: {
   c: any;
   slug: string;
@@ -126,6 +139,16 @@ export function CaseIntroOverlay(props: {
 }) {
   const { c, slug, intro, onDone } = props;
   const lines: any[] = Array.isArray(intro?.lines) ? intro.lines.filter((l: any) => l && (l.speaker || l.text)) : [];
+  const captions: any[] = Array.isArray(intro?.captions)
+    ? intro.captions
+        .filter((l: any) => l && typeof l.text === "string" && l.text.trim())
+        .map((l: any) => ({ ...l, at: typeof l.at === "number" ? l.at : parseClock(l.at) }))
+        .filter((l: any) => Number.isFinite(l.at))
+        .sort((a: any, b: any) => a.at - b.at)
+    : [];
+  const displayLines: any[] = captions.length > 0
+    ? captions.map((c0: any) => ({ speaker: c0.speaker || "", role: c0.role || "", text: c0.text, _at: c0.at }))
+    : lines;
   const bgUrl: string = typeof intro?.backgroundImage === "string" ? intro.backgroundImage.trim() : "";
   const audioUrl: string = typeof intro?.audioUrl === "string" ? intro.audioUrl.trim() : "";
   const suggestedBg = `/img/${slug}/intro-bg.jpg`;
@@ -145,6 +168,7 @@ export function CaseIntroOverlay(props: {
 
   const hasBg = !!bgUrl && !bgBroken;
   const hasAudio = !!audioUrl && !audioFailed;
+  const timedMode = captions.length > 0 && hasAudio;
   const missing: string[] = [];
   if (!hasBg) missing.push(`ảnh nền ${bgUrl || suggestedBg} (1920×1080, JPG/WebP, ≤ 600 KB)`);
   if (!hasAudio) missing.push(`âm thanh ${audioUrl || suggestedAudio} (MP3 128 kbps, 30–60 giây)`);
@@ -200,15 +224,52 @@ export function CaseIntroOverlay(props: {
   // Tự động chuyển câu theo thời lượng thật của từng câu (hoặc ước lượng theo độ dài).
   useEffect(() => {
     if (!started || visibleCount <= 0) return;
-    const cur = lines[visibleCount - 1];
+    if (timedMode) return; // timed by audio
+    const cur = displayLines[visibleCount - 1];
     if (!cur) return;
     const ms = Math.max(900, lineDurationSeconds(cur, intro) * 1000);
     timerRef.current = window.setTimeout(() => {
-      if (visibleCount >= lines.length) finishRef.current();
-      else setVisibleCount((v) => Math.min(lines.length, v + 1));
+      if (visibleCount >= displayLines.length) finishRef.current();
+      else setVisibleCount((v) => Math.min(displayLines.length, v + 1));
     }, ms);
     return clearTimer;
-  }, [started, visibleCount, lines.length]);
+  }, [started, visibleCount, displayLines.length, timedMode]);
+
+  // Đồng bộ caption theo thời gian audio (khi có intro.captions).
+  useEffect(() => {
+    if (!started || !timedMode) return;
+    const a = audioRef.current;
+    if (!a) return;
+    const sync = () => {
+      const t = a.currentTime;
+      let n = 0;
+      for (let i = 0; i < captions.length; i++) {
+        if (t + 0.05 >= captions[i].at) n = i + 1;
+      }
+      setVisibleCount((prev) => (n > prev ? n : prev));
+    };
+    a.addEventListener('timeupdate', sync);
+    a.addEventListener('seeked', sync);
+    a.addEventListener('loadedmetadata', sync);
+    const id = window.setInterval(sync, 250);
+    sync();
+    return () => {
+      a.removeEventListener('timeupdate', sync);
+      a.removeEventListener('seeked', sync);
+      a.removeEventListener('loadedmetadata', sync);
+      window.clearInterval(id);
+    };
+  }, [started, timedMode, captions.length]);
+
+  // Khi audio kết thúc ở chế độ timed: hiện hết câu.
+  useEffect(() => {
+    if (!started || !timedMode) return;
+    const a = audioRef.current;
+    if (!a) return;
+    const onEnd = () => setVisibleCount(displayLines.length);
+    a.addEventListener('ended', onEnd);
+    return () => a.removeEventListener('ended', onEnd);
+  }, [started, timedMode, displayLines.length]);
 
   // Cuộn hội thoại tới câu mới nhất.
   useEffect(() => {
@@ -237,8 +298,8 @@ export function CaseIntroOverlay(props: {
   const advance = () => {
     if (!started) { begin(); return; }
     clearTimer();
-    if (visibleCount >= lines.length) finish();
-    else setVisibleCount((v) => Math.min(lines.length, v + 1));
+    if (visibleCount >= displayLines.length) finish();
+    else setVisibleCount((v) => Math.min(displayLines.length, v + 1));
   };
 
   const toggleSound = () => {
@@ -346,7 +407,7 @@ export function CaseIntroOverlay(props: {
       ) : (
         <div className="f2IntroStage">
           <div className="f2IntroTranscript" ref={stackRef} aria-live="polite">
-            {lines.slice(0, visibleCount).map((ln: any, i: number) => {
+            {displayLines.slice(0, visibleCount).map((ln: any, i: number) => {
               const current = i === visibleCount - 1;
               return (
                 <div key={i} className={`f2IntroLine ${current ? "current" : "past"}`}>
@@ -366,11 +427,11 @@ export function CaseIntroOverlay(props: {
           </div>
           <div className="f2IntroFooter">
             <div className="f2IntroDots" aria-hidden="true">
-              {lines.map((_: any, i: number) => <i key={i} className={i < visibleCount ? "on" : ""} />)}
+              {displayLines.map((_: any, i: number) => <i key={i} className={i < visibleCount ? "on" : ""} />)}
             </div>
-            <span className="f2IntroCount">{Math.min(visibleCount, lines.length)}/{lines.length}</span>
+            <span className="f2IntroCount">{Math.min(visibleCount, displayLines.length)}/{displayLines.length}</span>
             <button type="button" className="f2IntroNext" onClick={advance}>
-              {visibleCount >= lines.length ? "Vào hồ sơ" : "Tiếp"} <ChevronRight size={16} />
+              {visibleCount >= displayLines.length ? "Vào hồ sơ" : "Tiếp"} <ChevronRight size={16} />
             </button>
           </div>
           {missing.length > 0 ? (

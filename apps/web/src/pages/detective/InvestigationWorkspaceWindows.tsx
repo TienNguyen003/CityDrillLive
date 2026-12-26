@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, Clock, Lightbulb, Link2, MessageSquare, NotebookPen, Search, X } from "lucide-react";
-import { resolveDocLayout, ReceiptPaper, ChatScreenshot } from "./DocRealViews";
+import { resolveDocLayout, ReceiptPaper, ChatScreenshot, NotePaper, PhotoPaper } from "./DocRealViews";
 import "./detectiveViewer.css";
 
 export type TrayPutResult = "added" | "full" | "dup" | void;
@@ -155,17 +155,11 @@ function SelectableLines({ content, selected, onSelect, renderLine, highlightMod
         return (
           <div key={i}
             className={'docLine' + (isSel ? ' sel' : '') + (highlightMode && isSel ? ' hl' : '') + (isEmpty ? ' empty' : '')}
-            onClick={() => {
+            onMouseUp={() => {
               if (isEmpty) return;
-              if (highlightMode) {
-                const gs = window.getSelection?.()?.toString().trim();
-                if (gs) return; // đang bôi đen — để mouseup xử lý đoạn bôi đen
-              }
-              onSelect(t);
+              const gs = window.getSelection?.()?.toString().trim();
+              if (gs) { onSelect(gs); }
             }}
-            role={isEmpty ? undefined : 'button'}
-            tabIndex={isEmpty ? -1 : 0}
-            onKeyDown={(e) => { if (!isEmpty && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); onSelect(t); } }}
           >
             {renderLine ? renderLine(t) : (t ? renderWithMark(t, highlightMark) : '\u00A0')}
           </div>
@@ -487,9 +481,11 @@ export function DocPagePreview({ doc, content, pages, slug }: { doc: any; conten
   const hp = { highlightMode: false, highlightMark: null };
   if (layout === 'receipt') return <ReceiptPaper doc={doc} content={bodyContent} selected={null} onSelect={noop} {...hp} variant="board" />;
   if (layout === 'chat') return <ChatScreenshot doc={doc} content={bodyContent} selected={null} onSelect={noop} {...hp} variant="board" />;
+  if (layout === 'note') return <NotePaper doc={doc} content={bodyContent} selected={null} onSelect={noop} {...hp} variant="board" />;
+  const hasImages = (Array.isArray(doc?.images) && doc.images.length > 0) || !!doc?.image;
+  if (layout === 'photo' || hasImages) return <PhotoPaper doc={doc} content={bodyContent} slug={slug} selected={null} onSelect={noop} {...hp} variant="board" />;
   if (tpl === 'chat') return <ChatDoc doc={doc} content={bodyContent} selected={null} onSelect={noop} {...hp} />;
   if (tpl === 'receipt') return <ReceiptDoc doc={doc} content={bodyContent} selected={null} onSelect={noop} {...hp} />;
-  if (tpl === 'photo') return <PhotoDoc doc={doc} content={bodyContent} slug={slug} selected={null} onSelect={noop} {...hp} />;
   if (tpl === 'newspaper') return <NewspaperDoc doc={doc} content={bodyContent} selected={null} onSelect={noop} {...hp} />;
   if (tpl === 'handwriting') return <HandwritingDoc doc={doc} content={bodyContent} selected={null} onSelect={noop} {...hp} />;
   if (tpl === 'audio') return <AudioDoc doc={doc} content={bodyContent} slug={slug} selected={null} onSelect={noop} {...hp} />;
@@ -601,9 +597,11 @@ export function DocWindow({ doc, opened, content, pages, slug, collectedEvidence
     const hp = { highlightMode: highlighterOn, highlightMark };
     if (layout === 'receipt') return <ReceiptPaper doc={doc} content={bodyContent} selected={selectedLine} onSelect={handleLineSelect} {...hp} variant="modal" />;
     if (layout === 'chat') return <ChatScreenshot doc={doc} content={bodyContent} selected={selectedLine} onSelect={handleLineSelect} {...hp} variant="modal" />;
+    if (layout === 'note') return <NotePaper doc={doc} content={bodyContent} selected={selectedLine} onSelect={handleLineSelect} {...hp} variant="modal" />;
+    const hasImages = (Array.isArray(doc?.images) && doc.images.length > 0) || !!doc?.image;
+    if (layout === 'photo' || hasImages) return <PhotoPaper doc={doc} content={bodyContent} slug={slug} selected={selectedLine} onSelect={handleLineSelect} {...hp} variant="modal" />;
     if (tpl === 'chat') return <ChatDoc doc={doc} content={bodyContent} selected={selectedLine} onSelect={handleLineSelect} {...hp} />;
     if (tpl === 'receipt') return <ReceiptDoc doc={doc} content={bodyContent} selected={selectedLine} onSelect={handleLineSelect} {...hp} />;
-    if (tpl === 'photo') return <PhotoDoc doc={doc} content={bodyContent} slug={slug} selected={selectedLine} onSelect={handleLineSelect} {...hp} />;
     if (tpl === 'newspaper') return <NewspaperDoc doc={doc} content={bodyContent} selected={selectedLine} onSelect={handleLineSelect} {...hp} />;
     if (tpl === 'handwriting') return <HandwritingDoc doc={doc} content={bodyContent} selected={selectedLine} onSelect={handleLineSelect} {...hp} />;
     if (tpl === 'audio') return <AudioDoc doc={doc} content={bodyContent} slug={slug} selected={selectedLine} onSelect={handleLineSelect} {...hp} />;

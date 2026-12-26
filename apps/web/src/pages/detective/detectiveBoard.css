@@ -22,8 +22,10 @@ background-size:7px 7px,11px 11px,100% 100%;min-height:220px;display:flex;flex-d
 .boardStage .docCard{width:170px}
 .boardStage .suspectCard{width:134px;background:#f7f3ea}
 
-.cardDocFrame{width:150px;height:200px;overflow:hidden;background:transparent;box-shadow:none}
-.cardDocScale{width:750px;min-height:1000px;transform:scale(0.2);transform-origin:top left;pointer-events:none;background:transparent}
+.cardDocFrame{width:150px;height:auto;overflow:hidden;background:transparent;box-shadow:none;aspect-ratio:3/4.05}
+.cardDocFrame.is-photo{width:auto;max-width:160px;aspect-ratio:auto;overflow:visible}
+.cardDocScale{width:750px;min-height:auto;transform:scale(0.2);transform-origin:top left;pointer-events:none;background:transparent}
+.cardDocFrame.is-photo .cardDocScale{width:150px;min-height:auto;transform:none;transform-origin:0 0;pointer-events:auto}
 .cardDocScale .a4doc{width:750px;min-height:0;margin:0;box-shadow:none}
 .cardDocScale .chatDoc,
 .cardDocScale .receiptDoc,
@@ -31,7 +33,9 @@ background-size:7px 7px,11px 11px,100% 100%;min-height:220px;display:flex;flex-d
 .cardDocScale .newsDoc,
 .cardDocScale .handwritingDoc,
 .cardDocScale .audioDoc{width:750px;min-height:0;margin:0;box-shadow:none}
+.cardDocFrame.is-photo .cardDocScale .photoPolaroid.is-board{width:150px;max-width:150px;transform:none;margin:0}
 .cardDocScale .photoFrame{min-height:0}
+.cardDocScale .photoPolaroid{max-width:100%;height:auto}
 .cardDocFallback{width:100%;height:100%;background:#e8e0cf}
 
 .cardPolaroid{padding:6px 6px 0;background:#f8f6f1}
@@ -371,8 +375,8 @@ body.vlg-flow2 main{padding:0!important;margin:0!important;max-width:none!import
 .cardDocScale.is-receipt,.cardDocScale.is-chat{width:auto;min-height:0;transform:none;background:transparent;pointer-events:none;display:flex;justify-content:center;}
 .cardDocScale.is-receipt .receiptPaper.is-board{width:150px;max-width:150px;font-size:9px;}
 .cardDocScale.is-receipt .receiptPaper-inner{padding:10px 8px 8px !important;font-size:9px !important;line-height:1.45 !important;}
-.cardDocScale.is-chat .chatPhone.is-board{width:150px;max-width:150px;}
-.cardDocScale.is-chat .chatPhone-frame{max-width:150px;border-radius:16px;}
+.cardDocScale.is-chat .chatPhone.is-board{width:170px;max-width:170px;}
+.cardDocScale.is-chat .chatPhone-frame{max-width:170px;border-radius:16px;}
 .cardDocScale.is-chat .chatPhone-body{min-height:90px;padding:8px 6px;}
 .cardDocScale.is-chat .chatPhone-bubble{font-size:9px;}
 .cardDocScale.is-chat .chatPhone-caption,.cardDocScale.is-chat .chatPhone-footerNote{font-size:9px;}
@@ -402,3 +406,25 @@ body.vlg-flow2 main{padding:0!important;margin:0!important;max-width:none!import
 .boardStage .card.is-handwriting,
 .boardCanvas .boardCard.realDocCard,
 .boardCanvas .boardCard.is-handwriting{background:transparent !important;background-color:transparent !important;box-shadow:none !important;border:0 !important;}
+
+/* pin: red sphere piercing object */
+.boardStage .pin.doc-pin,.boardCanvas .pin.doc-pin,.pin.doc-pin{width:16px !important;height:16px !important;border-radius:50% !important;background:radial-gradient(circle at 35% 35%, #ff8a80 0 18%, #e53935 28%, #8e1610 100%) !important;border:1px solid #6f120d !important;box-shadow:1px 2px 3px rgba(0,0,0,.45), inset 0 1px 2px rgba(255,255,255,.55) !important;transform:translateX(-50%) !important;padding:0 !important;min-width:0 !important;}
+.pin.doc-pin::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:6px;background:linear-gradient(#b7bcc2,#6f747a);transform:translateX(-50%);border-radius:0 0 1px 1px;opacity:.9;}
+.pin.doc-pin.sel{outline:2px solid #ffd54a;outline-offset:2px;}
+
+/* note on board */
+.cardDocFrame.is-note{width:auto;height:auto;overflow:visible;background:transparent;box-shadow:none;display:flex;justify-content:center;align-items:flex-start;padding:4px 2px 2px;}
+.cardDocScale.is-note{width:auto;min-height:0;transform:none;background:transparent;pointer-events:none;display:flex;justify-content:center;}
+.cardDocScale.is-note .notePaper.is-board{width:190px;max-width:190px;}
+.cardDocScale.is-note .notePaper-inner{font-size:14px;line-height:20px;}
+.boardCard.realDocCard .notePaper{filter:drop-shadow(0 6px 8px rgba(0,0,0,.35));box-shadow:none;}
+.viewerBody .notePaper.is-modal{margin:12px auto;}
+.boardStage .o.note-real{background:transparent !important;background-color:transparent !important;box-shadow:none !important;border:0 !important;padding:0 !important;min-height:0 !important;transform:none !important;}
+
+/* photo on board */
+.cardDocFrame.is-photo{width:auto;height:auto;overflow:visible;background:transparent;box-shadow:none;display:flex;justify-content:center;align-items:flex-start;padding:4px 2px 2px;}
+.cardDocScale.is-photo{width:auto;min-height:0;transform:none;background:transparent;pointer-events:none;display:flex;justify-content:center;}
+.cardDocScale.is-photo .photoPolaroid.is-board{width:180px;max-width:180px;}
+.boardCard.realDocCard .photoPolaroid{filter:drop-shadow(0 6px 8px rgba(0,0,0,.35));box-shadow:none;}
+.viewerBody .photoPolaroid.is-modal{margin:12px auto;}
+.boardStage .o.photo-real{background:transparent !important;background-color:transparent !important;box-shadow:none !important;border:0 !important;padding:0 !important;min-height:0 !important;transform:none !important;}

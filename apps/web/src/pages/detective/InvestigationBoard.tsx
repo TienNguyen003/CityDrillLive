@@ -86,6 +86,24 @@ export function InvestigationBoard(props: {
   const draggedRef = useRef<Record<string, boolean>>({});
   // Ghim kết nối ghi chú (mới): chọn 2 đinh để nối, hoặc kéo từ đinh này sang đinh kia.
   const [pinSel, setPinSel] = useState<string | null>(null);
+  const [, setAnchorTick] = useState(0);
+  useEffect(() => {
+    const bump = () => setAnchorTick((n) => n + 1);
+    window.addEventListener('resize', bump);
+    // fonts/images may shift layout
+    (document as any).fonts?.ready?.then?.(bump).catch?.(() => {});
+    const t = window.setTimeout(bump, 80);
+    const t2 = window.setTimeout(bump, 400);
+    return () => { window.removeEventListener('resize', bump); window.clearTimeout(t); window.clearTimeout(t2); };
+  }, []);
+  useEffect(() => {
+    const wrap = wrapRef.current;
+    if (!wrap || typeof ResizeObserver === 'undefined') return;
+    const bump = () => setAnchorTick((n) => n + 1);
+    const ro = new ResizeObserver(bump);
+    wrap.querySelectorAll('.doc-object, .receiptPaper, .chatPhone-frame, .notePaper').forEach((el) => ro.observe(el));
+    return () => ro.disconnect();
+  }, [boardNotes?.length, docs?.length, suspects?.length, pos]);
   const [pinDragFrom, setPinDragFrom] = useState<string | null>(null);
   const [pinTemp, setPinTemp] = useState<Pt | null>(null);
   const dragRef = useRef<{ id: string; sx: number; sy: number; ox: number; oy: number; moved: boolean } | null>(null);
@@ -381,6 +399,27 @@ export function InvestigationBoard(props: {
     const bDoc = l.bSel?.docId || evidenceDocId(String(l.b));
     return { a: String(aDoc || l.a), b: String(bDoc || l.b) };
   }), [boardLinks, collectedEvidence]);
+  const getAnchorByCardId = (id: string) => {
+    const card = cards.find((c) => c.id === id);
+    if (!card) return null;
+    // Prefer actual pin DOM center (canvas space)
+    try {
+      const canvas = wrapRef.current?.querySelector('.boardCanvas') as HTMLElement | null;
+      const pin = wrapRef.current?.querySelector(`.doc-pin[data-pin-id="${CSS.escape(id)}"]`) as HTMLElement | null;
+      if (canvas && pin) {
+        const cRect = canvas.getBoundingClientRect();
+        const pRect = pin.getBoundingClientRect();
+        if (cRect.width > 0) {
+          const sc = cRect.width / 1400; // canvas is 1400px wide before transform scaling
+          return { x: (pRect.left - cRect.left + pRect.width / 2) / sc, y: (pRect.top - cRect.top + pRect.height / 2) / sc };
+        }
+      }
+    } catch {}
+    const p = pos[id];
+    if (!p) return null;
+    const sz = getCardSize(card);
+    return { x: p.x + sz.w / 2, y: p.y + 12 };
+  };
   const getAnchor = (key: string) => {
     // key is docId (preferred) or evidence id
     let card = cards.find((c) => c.kind === 'doc' && c.pinId === key);
@@ -389,19 +428,7 @@ export function InvestigationBoard(props: {
       if (docId) card = cards.find((c) => c.kind === 'doc' && c.pinId === docId);
     }
     if (!card) return null;
-    const p = pos[card.id];
-    if (!p) return null;
-    const sz = getCardSize(card);
-    return { x: p.x + sz.w / 2, y: p.y + 4 };
-  };
-  /** Anchor của một thẻ theo id thẻ (vd "doc:d1", "sus:s1"). */
-  const getAnchorByCardId = (id: string) => {
-    const card = cards.find((c) => c.id === id);
-    if (!card) return null;
-    const p = pos[id];
-    if (!p) return null;
-    const sz = getCardSize(card);
-    return { x: p.x + sz.w / 2, y: p.y + 4 };
+    return getAnchorByCardId(card.id);
   };
 
   // Kéo từ đinh này sang đinh kia: vẽ đường tạm theo con trỏ, nối khi thả lên đinh khác.
@@ -620,10 +647,19 @@ export function InvestigationBoard(props: {
             const transform = `translate(${offX}px, ${offY}px) rotate(${rot}deg)`;
             const pickable = !!contradictionPick && card.kind === "doc" && contradictionPick.pickableDocIds.includes(card.pinId);
             const pickedIdx = pickable ? contradictionPick!.pickedDocIds.indexOf(card.pinId) : -1;
-            const docLayout = card.kind === "doc" ? (card.doc?.layout || (card.doc?.type === 'receipt' ? 'receipt' : (card.doc?.type === 'message' || card.doc?.type === 'chat') ? 'chat' : 'a4')) : 'a4';
-            const isHandwriting = card.kind === "doc" && (card.doc?.type === 'handwriting' || card.doc?.template === 'handwriting');
-            const isRealDoc = card.kind === "doc" && (docLayout === 'receipt' || docLayout === 'chat');
-            const cardClass = `card ${card.kind === "suspect" ? "suspectCard" : "docCard"} ${card.docType === "photo" ? "photo" : ""} ${card.kind === "evidence" ? "evidenceCard" : ""} ${pickable ? "dtaskPickable" : ""} ${pickedIdx !== -1 ? "dtaskPicked" : ""} ${isRealDoc ? "realDocCard is-" + docLayout : ""} ${isHandwriting ? "is-handwriting" : ""}`;
+            const docLayout = card.kind === "doc"
+              ? (card.doc?.layout
+                || (card.doc?.type === 'receipt' ? 'receipt'
+                  : (card.doc?.type === 'message' || card.doc?.type === 'chat') ? 'chat'
+                  : (card.doc?.type === 'handwritten' || card.doc?.type === 'note' || card.doc?.type === 'handwriting') ? 'note'
+                  : (card.doc?.type === 'photo' || card.doc?.type === 'camera' || card.doc?.type === 'cctv' || (Array.isArray(card.doc?.images) && card.doc.images.length) || card.doc?.image) ? 'photo'
+                  : 'a4'))
+              : 'a4';
+            const isNote = card.kind === "doc" && docLayout === 'note';
+            const isHandwriting = isNote; // compat
+            const hasImages = !!(card.doc?.image || (Array.isArray(card.doc?.images) && card.doc.images.length));
+            const isRealDoc = card.kind === "doc" && (docLayout === 'receipt' || docLayout === 'chat' || docLayout === 'note' || docLayout === 'photo' || hasImages);
+            const cardClass = `card ${card.kind === "suspect" ? "suspectCard" : "docCard"} ${card.docType === "photo" ? "photo" : ""} ${card.kind === "evidence" ? "evidenceCard" : ""} ${pickable ? "dtaskPickable" : ""} ${pickedIdx !== -1 ? "dtaskPicked" : ""} ${isRealDoc ? "realDocCard bare is-" + docLayout : ""}`;
             const sz = getCardSize(card);
             const docRawId = card.id.startsWith("doc:") ? card.id.slice(4) : card.pinId;
             const docContent = card.kind === "doc" ? (docsContent?.[docRawId] ?? card.doc?.content) : undefined;
@@ -647,9 +683,10 @@ export function InvestigationBoard(props: {
               >
                 {pickable ? <span className="dtaskPickBadge">{pickedIdx !== -1 ? `Đã chọn ${pickedIdx + 1}` : "Kéo / bấm"}</span> : null}
                 <button
-                  className={`pin ${pinSel === card.id ? "sel" : ""}`}
+                  className={`pin doc-pin ${pinSel === card.id ? "sel" : ""} ${isRealDoc ? "is-real" : ""} ${isNote ? "is-note" : ""}`}
                   aria-label={`Ghim ${card.title}`}
                   data-pin-id={card.id}
+                  style={isRealDoc ? { top: docLayout === 'receipt' ? 12 : docLayout === 'note' ? 8 : 9 } : undefined}
                   onPointerDown={(e) => onPinPointerDown(e, card.id)}
                   onClick={(e) => { e.stopPropagation(); onPinClick(card.id); }}
                 />
@@ -667,11 +704,12 @@ export function InvestigationBoard(props: {
                   </div>
                 ) : (
                   (() => {
-                    const l = (card.doc?.layout || (card.doc?.type === 'receipt' ? 'receipt' : (card.doc?.type === 'message' || card.doc?.type === 'chat') ? 'chat' : 'a4'));
-                    const isReal = l === 'receipt' || l === 'chat';
+                    const l = docLayout;
+                    const hasImages = !!(card.doc?.image || (Array.isArray(card.doc?.images) && card.doc.images.length));
+                    const isReal = l === 'receipt' || l === 'chat' || l === 'note' || l === 'photo' || hasImages;
                     return (
-                  <div className={`cardDocFrame ${isReal ? `is-${l}` : ''}`}>
-                    <div className={`cardDocScale ${isReal ? `is-${l}` : ''}`}>
+                  <div className={`cardDocFrame ${isReal ? `is-${l}` : ''} doc-object-wrap`}>
+                    <div className={`cardDocScale ${isReal ? `is-${l}` : ''} doc-object`}>
                       {card.doc ? (
                         <DocPagePreview doc={card.doc} content={docContent} pages={docPages} slug={props.slug} />
                       ) : (
@@ -686,12 +724,16 @@ export function InvestigationBoard(props: {
                 {isRealDoc ? (
                   <div className="cardTapeLabel">
                     {card.code ? <span className="cardLabelCode">{card.code}</span> : null}
-                    <span className="cardLabelName" title={card.title}>{card.title}</span>
+                    <span className="cardLabelName" title={card.title}>{(() => {
+                      const t = String(card.title || '').trim();
+                      if (t === '-' || t === '.' || !t) return 'Ảnh hiện trường';
+                      return t;
+                    })()}</span>
                   </div>
                 ) : (
                   <div className="cardLabelStrip">
                     {card.kind !== "suspect" && card.code ? <span className="cardLabelCode">{card.code}</span> : null}
-                    <span className="cardLabelName" title={card.title}>{card.title}</span>
+                    <span className="cardLabelName" title={card.title}>{(() => { const t = String(card.title || '').trim(); return (t === '-' || t === '.' || !t) ? 'Ảnh hiện trường' : t; })()}</span>
                   </div>
                 )}
 

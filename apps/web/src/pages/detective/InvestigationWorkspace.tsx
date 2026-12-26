@@ -8,7 +8,7 @@ import { CaseVerdictPanel } from "./CaseVerdict";
 import { CaseIntroOverlay, CaseLoadScreen, CaseMenuScreen } from "./InvestigationFlow2Entry";
 import { DossierTask } from "./DossierTask";
 import CommanderBriefBar from "./CommanderBriefBar";
-import { ReceiptPaper, ChatScreenshot, resolveDocLayout } from "./DocRealViews";
+import { ReceiptPaper, ChatScreenshot, NotePaper, PhotoPaper, resolveDocLayout } from "./DocRealViews";
 import "./detectiveDesk.css";
 
 type OpenObj =
@@ -1351,6 +1351,22 @@ export const InvestigationWorkspacePage = () => {
                   return (
                     <button key={d.id} className="o extraDoc phone-real" onClick={() => openDoc(d.id)} style={{ background:'transparent', border:0, padding:0, boxShadow:'none', textAlign:'left' }}>
                       <ChatScreenshot doc={d} content={d.content || d.description || ''} variant="board" />
+                      {isOpened(d.id) && <div style={{marginTop:8,fontSize:10,color:'#d0a85f',fontWeight:700,textAlign:'center'}}>ĐÃ MỞ</div>}
+                    </button>
+                  );
+                }
+                if (layout === 'note') {
+                  return (
+                    <button key={d.id} className="o extraDoc note-real" onClick={() => openDoc(d.id)} style={{ background:'transparent', border:0, padding:0, boxShadow:'none', textAlign:'left' }}>
+                      <NotePaper doc={d} content={d.content || d.description || ''} variant="board" />
+                      {isOpened(d.id) && <div style={{marginTop:8,fontSize:10,color:'#d0a85f',fontWeight:700,textAlign:'center'}}>ĐÃ MỞ</div>}
+                    </button>
+                  );
+                }
+                if (layout === 'photo' || !!d?.image || (Array.isArray(d?.images) && d.images.length)) {
+                  return (
+                    <button key={d.id} className="o extraDoc photo-real" onClick={() => openDoc(d.id)} style={{ background:'transparent', border:0, padding:0, boxShadow:'none', textAlign:'left' }}>
+                      <PhotoPaper doc={d} content={d.content || d.description || ''} slug={slug} variant="board" />
                       {isOpened(d.id) && <div style={{marginTop:8,fontSize:10,color:'#d0a85f',fontWeight:700,textAlign:'center'}}>ĐÃ MỞ</div>}
                     </button>
                   );

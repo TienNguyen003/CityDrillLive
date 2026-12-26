@@ -169,6 +169,7 @@ export const DETECTIVE_SEED_CASES: DetectiveCaseRecord[] = [
       {
         id: "s5",
         name: "Trương Minh Hải",
+        avatar: "/img/case1/Trương Minh Hải.png",
         age: 39,
         role: "Chủ cửa hàng đồ cổ (TP.HCM)",
         bio: "Hải là đối tác mua bán cổ vật quen của Khôi, người được lưu tên 'M.H' trong các tin nhắn phục hồi. Các hóa đơn mua gốm men ngọc qua tay Hải có chênh lệch giá so với ghi chép của ông Đức. Hải khai chỉ làm ăn với Khôi, không quen ông Đức.",
@@ -179,6 +180,7 @@ export const DETECTIVE_SEED_CASES: DetectiveCaseRecord[] = [
       {
         id: "s6",
         name: "Vũ Thị Ngọc",
+        avatar: "/img/case1/Vũ Thị Ngọc.png",
         age: 34,
         role: "Dược sĩ nhà thuốc Hòa Bình (Đà Lạt)",
         bio: "Ngọc là dược sĩ ca tối tại nhà thuốc Hòa Bình. Hồ sơ bán thuốc cho thấy có một hộp thuốc an thần dạng viên được bán trong chiều 14/11 theo hóa đơn ghi tên người mua không rõ ràng. Ngọc không quen gia đình ông Đức.",
@@ -190,6 +192,7 @@ export const DETECTIVE_SEED_CASES: DetectiveCaseRecord[] = [
     documents: [
       {
         id: "d1",
+        
         title: "Biên bản hiện trường",
         type: "report",
         chapter: 1,
@@ -225,25 +228,61 @@ VII. Kết luận sơ bộ của bác sĩ pháp y tại hiện trường
 Nạn nhân tử vong do ngạt khí CO, khoảng 21:45-22:30 ngày 14/11. Có dấu hiệu của thuốc an thần nồng độ thấp trong mẫu máu nhanh; chờ xét nghiệm chính thức. Ghi nhận ban đầu: vụ việc không loại trừ khả năng có yếu tố can thiệp.`,
         evidenceIds: ["e1", "e2", "e3"],
       },
-      {
-        id: "d2",
-        title: "Ảnh hiện trường: khe cửa",
-        images: [
-          "/img/case1/case1-scene-1-chan-cua.png",
-          "/img/case1/case1-scene-2-o-khoa.png",
-          "/img/case1/case1-scene-3-num-van.png",
-        ],
+            {
+        id: "d1p1",
+        title: "Ảnh hiện trường",
         type: "photo",
         chapter: 1,
-        description: "Ảnh cận cảnh khe cửa và ổ khóa của phòng làm việc, chụp lúc 08:05.",
-        content: `Ảnh 1 (cận cảnh chân cửa phía trong): chiếc khăn tắm trắng nằm sát chân cửa, mép khăn đã khô nhưng phần giữa vẫn sẫm màu vì ẩm. Khe cửa phía trong có một sợi vải mỏng kẹt lại ở bản lề phụ, màu xám nhạt, chưa xác định có trùng chất liệu với khăn hay không (đã thu mẫu).
-
-Ảnh 2 (ổ khóa, nhìn từ hành lang): quanh lỗ chìa có nhiều vết xước mới do dụng cụ của thợ khóa. Riêng một vết xước nhỏ, dài khoảng 4 mm, nằm lệch ở mép phải lỗ chìa, nông hơn nhưng bám bụi đồng cũ, cho thấy có từ trước lúc thợ khóa đến. Hướng vết xước phù hợp với đầu chìa trượt khi tra chìa vội vào ổ từ phía ngoài.
-
-Ảnh 3 (núm vặn mặt trong): không có dấu tay lạ, chỉ có dấu vân tay của nạn nhân.
-
-Chú thích của kỹ thuật viên: 'Vết xước ở ảnh 2 không giống vết do dụng cụ thợ khóa, nên được ghi nhận để so sánh với chìa dự phòng.'`,
-        evidenceIds: ["e3", "e4"],
+        description: "",
+        image: "/img/can-phong-khoa-kin/doc-d1.png",
+        content: "-",
+      },
+      {
+        id: "d1p2",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/can-phong-khoa-kin/doc-d1b.png",
+        content: "-",
+      },
+      {
+        id: "d1p3",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/can-phong-khoa-kin/doc-d1c.png",
+        content: "-",
+      },
+      {
+        id: "d2p1",
+        title: "Ảnh hiện trường",
+        image: "/img/case1/case1-scene-1-chan-cua.png",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        content: "Ảnh cận cảnh chân cửa phía trong: chiếc khăn tắm trắng nằm sát chân cửa, mép khăn đã khô nhưng phần giữa vẫn sẫm màu vì ẩm. Khe cửa phía trong có một sợi vải mỏng kẹt lại ở bản lề phụ, màu xám nhạt, chưa xác định có trùng chất liệu với khăn hay không (đã thu mẫu). Một chiếc khăn ướt (khăn tắm trắng, gấp dọc) nằm sát chân cửa phía trong, lấp kín khe hở dưới cửa.",
+        evidenceIds: ["e3"],
+      },
+      {
+        id: "d2p2",
+        title: "Ảnh hiện trường",
+        image: "/img/case1/case1-scene-2-o-khoa.png",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        content: "Ổ khóa, nhìn từ hành lang: quanh lỗ chìa có nhiều vết xước mới do dụng cụ của thợ khóa. Riêng một vết xước nhỏ, dài khoảng 4 mm, nằm lệch ở mép phải lỗ chìa, nông hơn nhưng bám bụi đồng cũ, cho thấy có từ trước lúc thợ khóa đến. Hướng vết xước phù hợp với đầu chìa trượt khi tra chìa vội vào ổ từ phía ngoài.",
+        evidenceIds: ["e4"],
+      },
+      {
+        id: "d2p3",
+        title: "Ảnh hiện trường",
+        image: "/img/case1/case1-scene-3-num-van.png",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        content: "Núm vặn mặt trong: không có dấu tay lạ, chỉ có dấu vân tay của nạn nhân.",
       },
       {
         id: "d3",
@@ -372,7 +411,7 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
         chapter: 3,
         description: "Bản in trích đoạn chat phục hồi bổ sung giữa Khôi và số của Trương Minh Hải.",
         content:
-          "TRÍCH CHAT PHỤC HỒI BỔ SUNG (HƯ CẤU)\nKênh: ứng dụng nhắn tin (mã trích xuất 114-CHAT-02)\nĐối tượng: Ngô Văn Khôi ↔ M.H (Trương Minh Hải)\n\n13/11 21:08  Khôi: Ông Đức bắt đầu soi lại hóa đơn men ngọc.\n13/11 21:10  M.H: Mày nói giá 480 là hợp lý, đừng để ông ấy gọi tao.\n14/11 08:31  Khôi: Ổng đòi xem chứng từ gốc tối nay.\n14/11 08:33  M.H: Nếu ổng mở két thì mày chết. Thu xếp đi.\n14/11 20:12  Khôi: Ông ấy biết rồi. Tối nay ông đổi mã két. (đã trùng d6)\n\nGhi chú: Đoạn 14/11 20:12 trùng nội dung đã thu trong tài liệu d6.",
+          "TRÍCH CHAT PHỤC HỒI BỔ SUNG (HƯ CẤU)\nKênh: Ứng dụng nhắn tin (mã trích xuất 114-CHAT-02)\nĐối tượng: Ngô Văn Khôi ↔ M.H (Trương Minh Hải)\n\n13/11 21:08  Khôi: Ông Đức bắt đầu soi lại hóa đơn men ngọc.\n13/11 21:10  M.H: Mày nói giá 480 là hợp lý, đừng để ông ấy gọi tao.\n14/11 08:31  Khôi: Ông đòi xem chứng từ gốc tối nay.\n14/11 08:33  M.H: Nếu ông mở két thì mày chết. Thu xếp đi.\n14/11 20:12  Khôi: Ông ấy biết rồi. Tối nay ông đòi mở két. (Đã trùng d6)\n\nGhi chú: Đoạn 14/11 20:12 trùng nội dung đã thu trong tài liệu d6.",
         evidenceIds: ["e6", "e10"],
       },
       {
@@ -397,6 +436,7 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
       },
       {
         id: "d17",
+        image: "/img/can-phong-khoa-kin/doc-d17.png",
         title: "Trích xuất camera nhà thuốc Hòa Bình",
         type: "cctv",
         chapter: 4,
@@ -449,7 +489,7 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
         description:
           "Vết xước nhỏ ở mép phải lỗ chìa, nông hơn các vết do dụng cụ thợ khóa và bám bụi đồng cũ, cho thấy có từ trước lúc thợ khóa đến. Hướng vết xước phù hợp với đầu chìa trượt khi tra vào ổ từ phía ngoài. Núm vặn mặt trong chỉ có vân tay nạn nhân, nên cửa không thể bị khóa từ trong bởi người khác.",
         icon: "key",
-        sourceDocId: "d2",
+        sourceDocId: "d2p2",
         chapter: 1,
         pointValue: 35,
         critical: true,
@@ -957,6 +997,27 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
     intro: {
       audioUrl: "/img/case2/intro.mp3",
       backgroundImage: "/img/case2/intro.png",
+      captions: [
+        { at: "00:00:00", text: "113 xin nghe, bạn đang cần hỗ trợ gì?" },
+        { at: "00:00:03", text: "Xin chào, tôi muốn báo một việc khẩn cấp." },
+        { at: "00:00:07", text: "Tôi đã gọi bạn tôi nhiều lần nhưng không liên lạc được." },
+        { at: "00:00:10", text: "Tôi là hàng xóm. Tôi vừa đến trước cửa phòng." },
+        { at: "00:00:13", text: "Tôi nghe có tiếng động lạ bên trong từ tối qua." },
+        { at: "00:00:17", text: "Bạn bình tĩnh." },
+        { at: "00:00:18", text: "Bạn cho biết địa chỉ và tình trạng hiện tại." },
+        { at: "00:00:22", text: "Tôi đang ở chung cư The Vista. Cửa phòng vẫn khóa." },
+        { at: "00:00:25", text: "Tôi nghĩ có chuyện không ổn, tôi đang đứng ở hành lang." },
+        { at: "00:00:42", text: "Đi lên." },
+        { at: "00:00:44", text: "Tôi đã vào trong, mọi người cũng vừa tới." },
+        { at: "00:00:47", text: "Tôi nghĩ tình hình rất xấu, tôi không thấy phản ứng." },
+        { at: "00:00:50", text: "Tôi vừa kiểm tra nhanh, có vẻ không còn dấu hiệu tỉnh táo." },
+        { at: "00:00:56", text: "Tôi cũng vậy, tôi cũng hoảng lắm." },
+        { at: "00:00:59", text: "Tôi không chắc chuyện gì đã xảy ra. Tôi nghe rất mờ..." },
+        { at: "00:01:05", text: "Có người mới vào. Xin giữ hiện trường." },
+        { at: "00:01:08", text: "Đừng chạm vào đồ vật." },
+        { at: "00:01:10", text: "Chờ lực lượng chức năng tới." },
+        { at: "00:01:14", text: "Giữ máy, chúng tôi đang cử người đến ngay." },
+      ],
       sceneLabel: "Tổng đài 113 · 03/03, sáng sớm",
       lines: [
         { speaker: "Tổng đài 113", text: "113 xin nghe. Anh cần báo tin gì?" },
@@ -1033,24 +1094,10 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
           role: "Điều phối hiện trường",
           text: "Hiện trường đã khóa. Trước tiên, phân biệt dữ liệu cứng với lời đồn: xem hồ sơ ban đầu thực sự chứng minh được điều gì.",
         },
-        fileBundles: [{ id: "b1", code: "C02-HS01", label: "Hồ sơ hiện trường ban đầu", docIds: ["d1", "d2", "d3"] }],
-        unlocks: { docIds: ["d1", "d2", "d3"], suspectIds: [], board: true, notebook: true, hints: true },
+        fileBundles: [{ id: "b1", code: "C02-HS01", label: "Hồ sơ hiện trường ban đầu", docIds: ["d1", "d1p1", "d1p2", "d2", "d3"] }],
+        unlocks: { docIds: ["d1", "d1p1", "d1p2", "d2", "d3"], suspectIds: [], board: true, notebook: true, hints: true },
         gate: {
-          readDocIds: ["d1", "d2", "d3"],
-          // DRAFT content - pending user approval
-          assessment: {
-            id: "c1_a1",
-            prompt: "Sau khi đọc hồ sơ ban đầu, đánh dấu từng nhận định.",
-            items: [
-              { id: "s1", statement: "Tin nhắn lúc 02:17 chứng minh Bảo còn sống sau nửa đêm.", correct: "false" },
-              { id: "s2", statement: "Phúc có mặt tại căn hộ trong khoảng 21:05–21:48.", correct: "true" },
-              {
-                id: "s3",
-                statement: "Chỉ từ nội dung tin nhắn 02:17 đã có thể kết luận Tố My là người gửi.",
-                correct: "false",
-              },
-            ],
-          },
+          readDocIds: ["d1", "d1p1", "d1p2", "d2", "d3"],
           task: {
             id: "c1_task_audit",
             type: "audit_stamps",
@@ -1113,7 +1160,8 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
             penalty: 75,
             badge: "VẬT CHỨNG",
             options: [
-              { id: "d4", label: "Camera hành lang", docId: "d4", code: "C02-TL04" },
+              { id: "d4",
+              image: "/img/tin-nhan-luc-02-17/doc-d4.png", label: "Camera hành lang", docId: "d4", code: "C02-TL04" },
               { id: "d5", label: "Lời khai của Tố My", docId: "d5", code: "C02-TL05" },
               { id: "d6", label: "Hóa đơn khách sạn", docId: "d6", code: "C02-TL06" },
             ],
@@ -1204,7 +1252,8 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
               { id: "d14", label: "Trích chat My và Bảo/nhãn hàng", docId: "d14", code: "C02-TL14" },
               { id: "d15", label: "Mảnh ghi tay trong túi áo khoác", docId: "d15", code: "C02-TL15" },
               { id: "d7", label: "Mẩu tin địa phương", docId: "d7", code: "C02-TL07" },
-              { id: "d8", label: "Nhật ký bảo vệ tòa nhà", docId: "d8", code: "C02-TL08" },
+              { id: "d8",
+              image: "/img/tin-nhan-luc-02-17/doc-d8.png", label: "Nhật ký bảo vệ tòa nhà", docId: "d8", code: "C02-TL08" },
             ],
             answer: ["d14", "d15"],
           },
@@ -1280,6 +1329,7 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
       {
         id: "s5",
         name: "Lưu Ngọc Hà",
+        avatar: "/img/case2/Lưu Ngọc Hà.png",
         age: 27,
         role: "Lễ tân ca đêm khách sạn Hoàng Yến",
         bio: "Trực ca đêm, xác nhận My rời quầy khoảng 21:35-21:40 và quay lại gần 03:00 sáng.",
@@ -1290,6 +1340,7 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
       {
         id: "s6",
         name: "Đặng Văn Lộc",
+        avatar: "/img/case2/Đặng Văn Lộc.png",
         age: 34,
         role: "Tài xế công nghệ",
         bio: "Tài xế nhận cuốc đón khách nữ áo sáng tại cổng phụ khách sạn Hoàng Yến lúc 21:50 đi về gần The Vista.",
@@ -1301,6 +1352,7 @@ Ghi chú kỹ thuật: tin nhắn lúc 20:12-20:17 đã bị xóa khỏi điện
     documents: [
       {
         id: "d1",
+        
         code: "C02-TL01",
         title: "Báo cáo hiện trường",
         type: "report",
@@ -1327,7 +1379,25 @@ Ví và laptop còn nguyên. Ban công đóng, chốt trong.`,
         evidenceIds: ["e1", "e2"],
       },
 
+            {
+        id: "d1p1",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/tin-nhan-luc-02-17/doc-d1.png",
+        content: "-",
+      },
       {
+        id: "d1p2",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/tin-nhan-luc-02-17/doc-d1b.png",
+        content: "-",
+      },
+{
         id: "d2",
         code: "C02-TL02",
         title: "Trích xuất tin nhắn",
@@ -1514,6 +1584,7 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
       },
       {
         id: "d16",
+        image: "/img/tin-nhan-luc-02-17/doc-d16.png",
         code: "C02-TL16",
         title: "Camera cổng phụ khách sạn Hoàng Yến",
         type: "cctv",
@@ -1856,12 +1927,13 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
         alibi: "Ra vào bếp nhiều lần.",
         motive: "Không rõ động cơ cá nhân.",
       },
-      {"id":"s5","name":"Võ Minh Khang","age":36,"role":"Quản lý ca nhà hàng Sen Đêm","bio":"Quản lý ca tối, xác nhận sơ đồ bàn và việc nhân viên phục vụ mang khay nước vào phòng VIP.","alibi":"Làm việc tại quầy quản lý nhà hàng đến 23:30.","motive":"Không có mâu thuẫn với nạn nhân.","traits":["nguyên tắc","cẩn thận","áp lực công việc"]},
-      {"id":"s6","name":"Lê Thanh Nga","age":24,"role":"Nhân viên thu ngân nhà hàng","bio":"Thu ngân ca tối, lưu hóa đơn đồ uống và thời điểm thanh toán bàn VIP.","alibi":"Ở quầy thu ngân từ 18:00 đến 23:00.","motive":"Không liên quan cá nhân với nạn nhân.","traits":["nhanh nhẹn","rụt rè","chính xác"]}
+      {"id":"s5","name":"Võ Minh Khang","avatar":"/img/case3/Võ Minh Khang.png","age":36,"role":"Quản lý ca nhà hàng Sen Đêm","bio":"Quản lý ca tối, xác nhận sơ đồ bàn và việc nhân viên phục vụ mang khay nước vào phòng VIP.","alibi":"Làm việc tại quầy quản lý nhà hàng đến 23:30.","motive":"Không có mâu thuẫn với nạn nhân.","traits":["nguyên tắc","cẩn thận","áp lực công việc"]},
+      {"id":"s6","name":"Lê Thanh Nga","avatar":"/img/case3/Lê Thanh Nga.png","age":24,"role":"Nhân viên thu ngân nhà hàng","bio":"Thu ngân ca tối, lưu hóa đơn đồ uống và thời điểm thanh toán bàn VIP.","alibi":"Ở quầy thu ngân từ 18:00 đến 23:00.","motive":"Không liên quan cá nhân với nạn nhân.","traits":["nhanh nhẹn","rụt rè","chính xác"]}
     ],
     documents: [
       {
         id: "d1",
+        
         title: "Sơ đồ bàn tiệc",
         type: "map",
         chapter: 1,
@@ -1870,8 +1942,27 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
           'SƠ ĐỒ BÀN TIỆC (PHỤ LỤC HỒ SƠ - HƯ CẤU)\nVụ: Bữa tiệc cuối cùng (CASE-003)\nĐịa điểm: Phòng VIP, Nhà hàng Sen Đêm\nThời gian sự kiện: 19:00 ngày 18/01/2026\nNgười lập sơ đồ: Tổ điều tra hiện trường (hư cấu)\n\nMÔ TẢ SƠ ĐỒ BÀN U (mở phía nam):\nBàn U, 6 chỗ.\nVị trí: Nam (đầu bàn, phía bắc), Linh (bên trái Nam), Bảo (bên phải Nam), Tú (đối diện Nam), Duyên phục vụ phía ngoài.\nLy nước cam của Nam đặt bên phải, có ký hiệu đáy chữ N.\n\nGHI CHÚ:\n- Sơ đồ thể hiện vị trí tương đối theo lời khai ban đầu và ảnh chụp hiện trường.\n- Ký hiệu "N" ở đáy ly do nhân viên phục vụ ghi nhận.',
         evidenceIds: ["e1"],
       },
+            {
+        id: "d1p1",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/bua-tiec-cuoi-cung/doc-d1.png",
+        content: "-",
+      },
       {
+        id: "d1p2",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/bua-tiec-cuoi-cung/doc-d1b.png",
+        content: "-",
+      },
+{
         id: "d2",
+        image: "/img/bua-tiec-cuoi-cung/doc-d2.png",
         title: "Báo cáo y tế",
         type: "report",
         chapter: 1,
@@ -1962,7 +2053,7 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
       },
       {"id":"d11","code":"C03-TL11","title":"Hóa đơn đồ uống bàn VIP","type":"receipt","chapter":3,"description":"Hóa đơn đồ uống bàn VIP có ghi 3 ly nước cam, trong đó có ly ghi chú \"N\".","content":"HÓA ĐƠN NHÀ HÀNG SEN ĐÊM (HƯ CẤU)\nBàn: VIP-02\nNgày: 18/01/2026 19:15\n1) Nước cam (ly) x3  150.000\n2) Bia lon x4  240.000\n3) Khai vị tổng hợp x1  220.000\nGhi chú phục vụ: 1 ly nước cam đánh dấu N.\nThu ngân: Lê Thanh Nga","evidenceIds":["e9"]},
       {"id":"d12","code":"C03-TL12","title":"Lời khai quản lý ca Võ Minh Khang","type":"statement","chapter":3,"description":"Quản lý ca xác nhận quy trình phục vụ và việc Tú hỏi về ly của anh Nam.","content":"CƠ QUAN CẢNH SÁT ĐIỀU TRA (HƯ CẤU)\nBIÊN BẢN GHI LỜI KHAI\nNgười khai: Võ Minh Khang, 36 tuổi, quản lý ca nhà hàng Sen Đêm.\n\nHỏi: Anh có biết ai chạm vào khay đồ uống không?\nĐáp: Tôi không đứng sát bàn. Nhưng nhân viên phục vụ báo lại có chị Tú hỏi ly nào của anh Nam rồi tự chỉnh khay.\nHỏi: Khay nước lúc đó ở đâu?\nĐáp: Trên bàn phục vụ cạnh phòng VIP, trước khi bưng vào.","evidenceIds":["e8","e9"]},
-      {"id":"d13","code":"C03-TL13","title":"Camera bãi xe nhà hàng","type":"cctv","chapter":4,"description":"Camera bãi xe ghi Tú đến sớm và cầm túi xách nhỏ khi vào nhà hàng.","content":"TRÍCH XUẤT CAMERA BÃI XE (HƯ CẤU)\n18:42:10 - Đặng Minh Tú xuống xe, mang túi xách nhỏ màu đen.\n18:43:05 - Tú đi vào cửa nhân viên/ngõ hông, không đi cùng nhóm khách.\n20:20:30 - Tú rời nhà hàng cùng nhóm, tay vẫn mang túi xách nhỏ.","evidenceIds":["e10"]},
+      {"id":"d13","image":"/img/bua-tiec-cuoi-cung/doc-d13.png","code":"C03-TL13","title":"Camera bãi xe nhà hàng","type":"cctv","chapter":4,"description":"Camera bãi xe ghi Tú đến sớm và cầm túi xách nhỏ khi vào nhà hàng.","content":"TRÍCH XUẤT CAMERA BÃI XE (HƯ CẤU)\n18:42:10 - Đặng Minh Tú xuống xe, mang túi xách nhỏ màu đen.\n18:43:05 - Tú đi vào cửa nhân viên/ngõ hông, không đi cùng nhóm khách.\n20:20:30 - Tú rời nhà hàng cùng nhóm, tay vẫn mang túi xách nhỏ.","evidenceIds":["e10"]},
       {"id":"d14","code":"C03-TL14","title":"Mảnh ghi tay trong sổ đặt bàn","type":"handwriting","chapter":4,"description":"Mảnh ghi tay nhắc nhở chuẩn bị đúng ly cho \"anh Nam\" (hư cấu).","content":"MẢNH GHI TAY (HƯ CẤU)\n(ghi trong sổ đặt bàn)\n- VIP 19:00\n- Ly N để gần anh Nam\n- hỏi bếp không để nhầm\nGhi chú: chữ viết chưa đối chiếu, cần giám định.","evidenceIds":["e9"]}
     ],
     evidence: [
@@ -2273,12 +2364,13 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
         alibi: "Nói chỉ gặp ở sảnh 10 phút rồi về.",
         motive: "Bảo vệ công ty.",
       },
-      {"id":"s5","name":"Trần Quốc Bình","age":33,"role":"Bảo vệ bãi xe khách sạn","bio":"Bảo vệ ca đêm bãi xe, thấy xe của Sơn ra vào và người mặc hoodie di chuyển.","alibi":"Trực bãi xe khách sạn từ 22:00 đến 06:00.","motive":"Không có mâu thuẫn với nạn nhân.","traits":["thẳng","cẩn thận","quan sát"]},
-      {"id":"s6","name":"Nguyễn Mai Phương","age":29,"role":"Nhân viên buồng phòng","bio":"Nhân viên buồng phòng phụ trách tầng 3, có thấy hành lang tối hôm đó.","alibi":"Làm việc ở khu buồng phòng đến 22:30 rồi về khu nhân viên.","motive":"Không liên quan cá nhân với nạn nhân.","traits":["tỉ mỉ","hay sợ","ngắn gọn"]}
+      {"id":"s5","name":"Trần Quốc Bình","avatar":"/img/case4/Trần Quốc Bình.png","age":33,"role":"Bảo vệ bãi xe khách sạn","bio":"Bảo vệ ca đêm bãi xe, thấy xe của Sơn ra vào và người mặc hoodie di chuyển.","alibi":"Trực bãi xe khách sạn từ 22:00 đến 06:00.","motive":"Không có mâu thuẫn với nạn nhân.","traits":["thẳng","cẩn thận","quan sát"]},
+      {"id":"s6","name":"Nguyễn Mai Phương","avatar":"/img/case4/Nguyễn Mai Phương.png","age":29,"role":"Nhân viên buồng phòng","bio":"Nhân viên buồng phòng phụ trách tầng 3, có thấy hành lang tối hôm đó.","alibi":"Làm việc ở khu buồng phòng đến 22:30 rồi về khu nhân viên.","motive":"Không liên quan cá nhân với nạn nhân.","traits":["tỉ mỉ","hay sợ","ngắn gọn"]}
     ],
     documents: [
       {
         id: "d1",
+        
         title: "Báo cáo hiện trường",
         type: "report",
         chapter: 1,
@@ -2287,7 +2379,25 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
           "CƠ QUAN CẢNH SÁT ĐIỀU TRA (HƯ CẤU)\nĐỘI ĐIỀU TRA HIỆN TRƯỜNG\nBIÊN BẢN KHÁM NGHIỆM HIỆN TRƯỜNG\nSố: 307/BB-KNHT (hư cấu)\nThời gian lập: 23:40 ngày 21/02/2026\nĐịa điểm: Phòng 307, Khách sạn Minh Hà\n\nI. Tiếp nhận và phong tỏa\nTổ công tác tiếp nhận tin báo từ lễ tân khách sạn. Hiện trường được phong tỏa ngay khi đến nơi.\n\nII. Mô tả hiện trường\nKhánh bất tỉnh cạnh bàn. Hai ly nước trên bàn, một ly có vết son. Thẻ từ phòng nằm trong phòng.\nKhông có dấu đột nhập cửa chính. Cửa sổ khóa.\n\nIII. Thu giữ và ghi nhận\nThu giữ ly nước, thẻ từ, dữ liệu camera hành lang/bãi xe và log thẻ từ theo quy trình.\nBiên bản lập xong lúc 00:20 ngày 22/02/2026 (hư cấu).\n\nPHỤ LỤC BỔ SUNG HỒ SƠ (HƯ CẤU)\n- Hiện trường được phong tỏa ngay sau khi tổ công tác tiếp nhận tin báo từ lễ tân.\n- Biên bản ghi nhận các dấu hiệu ban đầu: hai ly nước trên bàn, một ly có vết son, thẻ từ phòng nằm trong phòng.\n- Ghi nhận “không có dấu đột nhập cửa chính, cửa sổ khóa” được dùng để đối chiếu với log thẻ từ và camera hành lang.\n- Danh mục vật chứng thu giữ được lập riêng và chuyển theo quy trình bảo quản.",
         evidenceIds: ["e1", "e2"],
       },
+            {
+        id: "d1p1",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/khach-phong-307/doc-d1.png",
+        content: "-",
+      },
       {
+        id: "d1p2",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/khach-phong-307/doc-d1b.png",
+        content: "-",
+      },
+{
         id: "d2",
         title: "Log thẻ từ",
         type: "report",
@@ -2299,6 +2409,7 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
       },
       {
         id: "d3",
+        image: "/img/khach-phong-307/doc-d3.png",
         title: "Camera hành lang",
         type: "report",
         chapter: 2,
@@ -2702,12 +2813,13 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
         alibi: "Nói đã về lúc 20:00.",
         motive: "Sợ mất việc.",
       },
-      {"id":"s5","name":"Lê Gia Minh","age":31,"role":"Nhân viên IT","bio":"Nhân viên IT trực hệ thống, biết mật khẩu máy chủ cục bộ và hỗ trợ reset mật khẩu.","alibi":"Nói ở phòng server tầng 2 trong khung giờ sự việc.","motive":"Bị nghi nếu hệ thống bị lạm dụng nhưng không có động cơ tài chính trực tiếp.","traits":["kỹ thuật","cẩn thận","hay phòng thủ"]},
-      {"id":"s6","name":"Ngô Thị Hạnh","age":42,"role":"Nhân viên tạp vụ","bio":"Lao công ca tối, có thể nhìn thấy người đi lại ở hành lang.","alibi":"Làm vệ sinh tầng 1-2, không lên tầng 3 sau 22:30.","motive":"Không có mâu thuẫn với nạn nhân.","traits":["thật thà","sợ chuyện","quan sát"]}
+      {"id":"s5","name":"Lê Gia Minh","avatar":"/img/case5/Lê Gia Minh.png","age":31,"role":"Nhân viên IT","bio":"Nhân viên IT trực hệ thống, biết mật khẩu máy chủ cục bộ và hỗ trợ reset mật khẩu.","alibi":"Nói ở phòng server tầng 2 trong khung giờ sự việc.","motive":"Bị nghi nếu hệ thống bị lạm dụng nhưng không có động cơ tài chính trực tiếp.","traits":["kỹ thuật","cẩn thận","hay phòng thủ"]},
+      {"id":"s6","name":"Ngô Thị Hạnh","avatar":"/img/case5/Ngô Thị Hạnh.png","age":42,"role":"Nhân viên tạp vụ","bio":"Lao công ca tối, có thể nhìn thấy người đi lại ở hành lang.","alibi":"Làm vệ sinh tầng 1-2, không lên tầng 3 sau 22:30.","motive":"Không có mâu thuẫn với nạn nhân.","traits":["thật thà","sợ chuyện","quan sát"]}
     ],
     documents: [
       {
         id: "d1",
+        
         title: "Biên bản hiện trường",
         type: "report",
         chapter: 1,
@@ -2716,7 +2828,25 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
           "CƠ QUAN CẢNH SÁT ĐIỀU TRA (HƯ CẤU)\nBIÊN BẢN KHÁM NGHIỆM HIỆN TRƯỜNG\nSố: 55/BB-KNHT (hư cấu)\nThời gian lập: 23:30 ngày 07/04/2026\nĐịa điểm: Cầu thang bộ tầng 3, Tòa nhà văn phòng Công ty An Phú\n\nI. Tiếp nhận\nTổ công tác nhận tin báo có nhân viên bị ngã cầu thang trong giờ làm muộn.\n\nII. Mô tả hiện trường\nVy nằm ở chân cầu thang. Giày cao gót bên phải bị gãy quai. Có vết trượt dài trên bậc thang.\nCamera cầu thang mất tín hiệu từ 22:55 đến 23:05.\n\nIII. Ghi nhận\nKhu vực cầu thang được phong tỏa để khám nghiệm. Thu thập camera, log thẻ từ và log hệ thống liên quan.\nBiên bản lập xong lúc 00:05 ngày 08/04/2026 (hư cấu).\n\nPHỤ LỤC BỔ SUNG HỒ SƠ (HƯ CẤU)\n- Biên bản được lập tại khu vực cầu thang bộ tầng 3, nơi phát hiện nạn nhân Mai Thảo Vy.\n- Các dấu hiệu tại hiện trường (giày cao gót gãy quai, vết trượt dài trên bậc thang) được ghi nhận để phục vụ giám định cơ học/tai nạn.\n- Mốc “camera cầu thang mất tín hiệu từ 22:55 đến 23:05” là dữ liệu quan trọng cần đối chiếu với thẻ ra vào và log hệ thống.\n- Khu vực được phong tỏa để tránh làm biến dạng dấu vết trước khi hoàn tất thu thập.",
         evidenceIds: ["e1", "e2"],
       },
+            {
+        id: "d1p1",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/ho-so-bi-xoa/doc-d1.png",
+        content: "-",
+      },
       {
+        id: "d1p2",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/ho-so-bi-xoa/doc-d1b.png",
+        content: "-",
+      },
+{
         id: "d2",
         title: "Log hệ thống",
         type: "report",
@@ -2758,6 +2888,7 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
       },
       {
         id: "d6",
+        image: "/img/ho-so-bi-xoa/doc-d6.png",
         title: "Camera hành lang tầng 3",
         type: "report",
         chapter: 3,
@@ -3123,16 +3254,16 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
           role: "Trưởng nhóm điều tra",
           text: "Đừng vội tin vào lời khai về tiếng đàn. Trước tiên, hãy xác định những gì thực sự xảy ra trong căn phòng này.",
         },
-        fileBundles: [{ id: "b1", code: "C06-HS01", label: "Hồ sơ hiện trường", docIds: ["d1", "d2"] }],
+        fileBundles: [{ id: "b1", code: "C06-HS01", label: "Hồ sơ hiện trường", docIds: ["d1", "d1p1", "d1p2", "d2"] }],
         unlocks: {
-          docIds: ["d1", "d2"],
+          docIds: ["d1", "d1p1", "d1p2", "d2"],
           suspectIds: [],
           board: true,
           notebook: true,
           hints: true,
         },
         gate: {
-          readDocIds: ["d1", "d2"],
+          readDocIds: ["d1", "d1p1", "d1p2", "d2"],
           assessment: {
             id: "c1_a1",
             prompt: "Hãy đánh giá các nhận định sau dựa trên hồ sơ hiện trường.",
@@ -3339,12 +3470,12 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
             hint: "Dòng đầu của d10 ghi rõ thiết bị phát âm thanh được cấu hình bằng tài khoản quản lý của ai.",
             penalty: 10,
             options: [
-              { id: "o0", label: "Tài khoản quản lý của Nguyễn Thanh Mai." },
-              { id: "o1", label: "Tài khoản quản lý của Trần Gia Bảo." },
-              { id: "o2", label: "Tài khoản của Phạm Thị Hường." },
-              { id: "o3", label: "Tài khoản của Lê Hoàng Yến." },
-            ],
-            answer: "o0",
+            { id: "o1", label: "Tài khoản quản lý của Trần Gia Bảo." },
+            { id: "o2", label: "Tài khoản của Phạm Thị Hường." },
+            { id: "o0", label: "Tài khoản quản lý của Nguyễn Thanh Mai." },
+            { id: "o3", label: "Tài khoản của Lê Hoàng Yến." }
+          ],
+          answer: "o0",
           },
         },
       },
@@ -3400,6 +3531,7 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
     documents: [
       {
         id: "d1",
+        
         code: "C06-TL01",
         title: "Biên bản khám nghiệm hiện trường",
         type: "report",
@@ -3409,8 +3541,27 @@ Lễ tân ca đêm: "Tôi không thấy chị ấy quay lại sau tối."`,
           "CƠ QUAN CẢNH SÁT ĐIỀU TRA (HƯ CẤU)\nĐƠN VỊ LẬP HỒ SƠ\nBIÊN BẢN KHÁM NGHIỆM HIỆN TRƯỜNG\nSố: CASE-006-HS (hư cấu)\nThời gian lập: 07:40 ngày 25/11/2025\nĐịa điểm: Phòng nhạc, tư gia Trần Minh Kha, TP. Huế\nCán bộ lập biên bản: Tổ hiện trường (hư cấu)\n\nNỘI DUNG GHI NHẬN:\nTrên bàn có một tách trà đã uống một nửa.\nCửa phòng nhạc khóa từ bên trong.\nNạn nhân: Trần Minh Kha (nam, 52 tuổi), được phát hiện ngồi bất động trước đàn piano.\nPhòng nhạc khóa từ bên trong. Cửa sổ đóng chặt.\nTrên đàn có bản nhạc viết tay dở dang. Một cốc trà đã nguội đặt cạnh đàn.\nKhông có dấu hiệu cạy phá.\n\nGHI CHÚ:\n- Tài liệu phục vụ công tác điều tra/giảng dạy (hư cấu).\n- Thông tin được giữ nguyên theo nội dung ghi nhận ban đầu.\n\nPHỤ LỤC BỔ SUNG HỒ SƠ (HƯ CẤU)\n- Biên bản lập tại phòng nhạc tư gia Trần Minh Kha, TP. Huế vào sáng 25/11/2025.\n- Hiện trạng “phòng nhạc khóa từ bên trong, cửa sổ đóng chặt, không có dấu hiệu cạy phá” được ghi nhận tại thời điểm khám nghiệm.\n- Các vật dụng trên đàn (bản nhạc viết tay dở dang, cốc trà đã nguội) được chụp ảnh hiện trạng trước khi thu giữ mẫu.\n- Tài liệu này là cơ sở đối chiếu với báo cáo pháp y, lời khai và báo cáo kiểm tra hệ thống âm thanh.",
         evidenceIds: ["e1", "e2"],
       },
+            {
+        id: "d1p1",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/tieng-dan-luc-nua-dem/doc-d1.png",
+        content: "-",
+      },
       {
+        id: "d1p2",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/tieng-dan-luc-nua-dem/doc-d1b.png",
+        content: "-",
+      },
+{
         id: "d2",
+        image: "/img/tieng-dan-luc-nua-dem/doc-d2.png",
         code: "C06-TL02",
         title: "Báo cáo pháp y",
         type: "report",
@@ -3982,7 +4133,7 @@ Bản ghi âm được tạo vào 21:15 cùng ngày.
       role: "Nhiếp ảnh gia chuyên nghiệp",
       bio: "Chủ studio Ánh Bạc, từng thực hiện nhiều dự án quảng cáo lớn. Gần đây anh phát hiện một vụ làm giả ảnh và chuẩn bị công bố bằng chứng.",
       cause: "Chấn thương vùng đầu do một vật cứng gây ra. Thời gian tử vong ước tính từ 21:10 đến 21:40.",
-      image: "",
+      image: "/img/case7/Nguyễn Đức Thành.png",
     },
 
     chapters: [
@@ -3997,16 +4148,16 @@ Bản ghi âm được tạo vào 21:15 cùng ngày.
           role: "Đội trọng án",
           text: "Nạn nhân để lại một bức ảnh trước khi chết. Nhưng dữ liệu trên ảnh đang khiến toàn bộ giả thuyết ban đầu trở nên vô lý.",
         },
-        fileBundles: [{ id: "b1", code: "C07-HS01", label: "Hồ sơ hiện trường", docIds: ["d1", "d2"] }],
+        fileBundles: [{ id: "b1", code: "C07-HS01", label: "Hồ sơ hiện trường", docIds: ["d1", "d1p1", "d1p2", "d2"] }],
         unlocks: {
-          docIds: ["d1", "d2"],
+          docIds: ["d1", "d1p1", "d1p2", "d2"],
           suspectIds: [],
           board: true,
           notebook: true,
           hints: true,
         },
         gate: {
-          readDocIds: ["d1", "d2"],
+          readDocIds: ["d1", "d1p1", "d1p2", "d2"],
           assessment: {
             id: "c1_a1",
             prompt: "Hãy xác định tính xác thực của các dữ kiện.",
@@ -4213,12 +4364,12 @@ Bản ghi âm được tạo vào 21:15 cùng ngày.
             hint: "Báo cáo d10 ghi rõ USB cá nhân của ai được cắm vào laptop lúc 20:38.",
             penalty: 10,
             options: [
-              { id: "o0", label: "USB cá nhân của Mỹ Dung." },
-              { id: "o1", label: "Thẻ nhớ máy ảnh của Thành." },
-              { id: "o2", label: "Ổ cứng ngoài của Quang." },
-              { id: "o3", label: "Điện thoại của Hải." },
-            ],
-            answer: "o0",
+            { id: "o1", label: "Thẻ nhớ máy ảnh của Thành." },
+            { id: "o2", label: "Ổ cứng ngoài của Quang." },
+            { id: "o0", label: "USB cá nhân của Mỹ Dung." },
+            { id: "o3", label: "Điện thoại của Hải." }
+          ],
+          answer: "o0",
           },
         },
       },
@@ -4274,6 +4425,7 @@ Bản ghi âm được tạo vào 21:15 cùng ngày.
     documents: [
       {
         id: "d1",
+        
         code: "C07-TL01",
         title: "Biên bản hiện trường studio",
         type: "report",
@@ -4283,7 +4435,25 @@ Bản ghi âm được tạo vào 21:15 cùng ngày.
           "CƠ QUAN CẢNH SÁT ĐIỀU TRA (HƯ CẤU)\nĐƠN VỊ LẬP HỒ SƠ\nBIÊN BẢN HIỆN TRƯỜNG STUDIO\nSố: CASE-007-HS (hư cấu)\nThời gian lập: 05/10/2025\nĐịa điểm: Studio Nguyễn Đức Thành (hư cấu)\nCán bộ lập biên bản: Tổ hiện trường (hư cấu)\n\nNỘI DUNG GHI NHẬN:\nMáy tính vẫn đang hoạt động, màn hình hiển thị một thư mục ảnh mang tên FINAL_08.\nKhông có dấu hiệu cửa bị phá.\nNạn nhân: Nguyễn Đức Thành (nam, 34 tuổi), tử vong trong phòng chụp.\nTrên bàn có laptop đang mở phần mềm chỉnh sửa ảnh.\nMáy ảnh đặt trên tripod, thẻ nhớ đã bị tháo.\nĐèn studio còn bật.\nCửa chính mở, cửa sau khóa từ bên trong.\n\nGHI CHÚ:\n- Tài liệu phục vụ công tác điều tra/giảng dạy (hư cấu).\n- Thông tin được giữ nguyên theo nội dung ghi nhận ban đầu.\n\nPHỤ LỤC BỔ SUNG HỒ SƠ (HƯ CẤU)\n- Biên bản lập tại studio Nguyễn Đức Thành, ghi nhận hiện trạng phòng chụp và thiết bị tại chỗ.\n- Các chi tiết “laptop đang mở phần mềm chỉnh sửa ảnh”, “máy ảnh đặt trên tripod, thẻ nhớ đã bị tháo”, “đèn studio còn bật” được chụp ảnh hiện trạng.\n- Tình trạng cửa (“cửa chính mở, cửa sau khóa từ bên trong”) được ghi nhận để đối chiếu với lời khai và camera.\n- Tài liệu này là cơ sở cho các bước phân tích EXIF, nhật ký máy chủ và truy vết máy hậu kỳ.",
         evidenceIds: ["e1", "e2"],
       },
+            {
+        id: "d1p1",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/nguoi-chet-trong-buc-anh/doc-d1.png",
+        content: "-",
+      },
       {
+        id: "d1p2",
+        title: "Ảnh hiện trường",
+        type: "photo",
+        chapter: 1,
+        description: "",
+        image: "/img/nguoi-chet-trong-buc-anh/doc-d1b.png",
+        content: "-",
+      },
+{
         id: "d2",
         code: "C07-TL02",
         title: "Bức ảnh cuối cùng",
